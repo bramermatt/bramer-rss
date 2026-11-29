@@ -1,86 +1,142 @@
 {
-  "lastUpdated": "2026-11-29T02:44:52.607Z",
+  "lastUpdated": "2026-11-29T18:25:12.073Z",
   "articleCount": 39,
   "articles": [
     {
       "category": "AI",
-      "title": "Aschenbrenner's Situational Awareness Tells Investors It Lost 65% in 3rd Quarter",
-      "source": "Hacker News: Front Page",
-      "date": "Sun, 29 Nov 2026 00:57:07 +0000",
-      "summary": "Article URL: https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797\nComments URL: https://news.ycombinator.com/item?id=50683882\nPoints: 34\n# Comments: 10",
-      "url": "https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797"
+      "title": "Review: VisionQuest is a satisfying end to WandaVision trilogy",
+      "source": "Ars Technica",
+      "date": "Sun, 29 Nov 2026 18:23:27 +0000",
+      "summary": "Clever production design, wry humor, and stellar performances make this a worthy MCU addition.",
+      "url": "https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy/"
+    },
+    {
+      "category": "Science",
+      "title": "A distant galaxy may host two supermassive black holes merging into one",
+      "source": "Phys.org - latest science and technology news stories",
+      "date": "Sun, 29 Nov 2026 13:20:01 EST",
+      "summary": "Galaxy mergers are common in the early universe. Many large galaxies that we see now were assembled through mergers. When two galaxies merge, their central supermassive black holes can sink toward the new center and end up in a binary system, orbiting each other. Astronomers have found possible evidence for one such pair of supermassive black holes in AzTEC-1, a massive galaxy observed as it appeared about 1.4 billion years after the Big Bang. The paper was published in The Astrophysical Journal Letters on Oct. 30.",
+      "url": "https://phys.org/news/2026-11-distant-galaxy-host-supermassive-black.html"
     },
     {
       "category": "AI",
-      "title": "Lua as a Query Language",
+      "title": "Microplastics in Household Dust",
       "source": "Hacker News: Front Page",
-      "date": "Sun, 29 Nov 2026 00:09:06 +0000",
-      "summary": "Article URL: https://remy.wang/blog/lua-ql.html\nComments URL: https://news.ycombinator.com/item?id=50683565\nPoints: 27\n# Comments: 7",
-      "url": "https://remy.wang/blog/lua-ql.html"
+      "date": "Sun, 29 Nov 2026 17:48:42 +0000",
+      "summary": "Article URL: https://idw-online.de/en/news881452\nComments URL: https://news.ycombinator.com/item?id=50690267\nPoints: 20\n# Comments: 4",
+      "url": "https://idw-online.de/en/news881452"
     },
     {
       "category": "AI",
-      "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
+      "title": "Nearly 2B credentials exposed in a publicly accessible database",
       "source": "Hacker News: Front Page",
-      "date": "Sat, 28 Nov 2026 22:39:20 +0000",
-      "summary": "Article URL: https://github.com/Zabaca/peat\nComments URL: https://news.ycombinator.com/item?id=50682897\nPoints: 42\n# Comments: 8",
-      "url": "https://github.com/Zabaca/peat"
+      "date": "Sun, 29 Nov 2026 17:26:09 +0000",
+      "summary": "Article URL: https://www.expressvpn.com/research/2billion-credentials-exposed\nComments URL: https://news.ycombinator.com/item?id=50690043\nPoints: 19\n# Comments: 8",
+      "url": "https://www.expressvpn.com/research/2billion-credentials-exposed"
     },
     {
-      "category": "Science",
-      "title": "Lab experiment shows how electrons gain energy during magnetic reconnection",
-      "source": "Phys.org - latest science and technology news stories",
-      "date": "Sat, 28 Nov 2026 15:00:01 EST",
-      "summary": "Within a plasma, magnetic field lines can break apart and join up again in a new arrangement, releasing huge amounts of stored magnetic energy in the process. Named magnetic reconnection, this phenomenon is known to power dramatic solar flares and has also been recreated in lab experiments on Earth.",
-      "url": "https://phys.org/news/2026-11-lab-electrons-gain-energy-magnetic.html"
-    },
-    {
-      "category": "Space",
-      "title": " Every sci-fi Blu-ray Black Friday deal at Amazon that I want ",
-      "source": " Latest from Space.com ",
-      "date": "Sat, 28 Nov 2026 20:00:00 +0000",
-      "summary": "From Interstellar to Star Trek, here are the best Black Friday Blu-ray deals available on Amazon right now.",
-      "url": "https://www.space.com/entertainment/space-movies-shows/every-sci-fi-blu-ray-on-offer-at-amazon-for-black-friday"
-    },
-    {
-      "category": "Science",
-      "title": "Symmetry shortcut narrows the search for hidden magnetic patterns",
-      "source": "Phys.org - latest science and technology news stories",
-      "date": "Sat, 28 Nov 2026 13:20:01 EST",
-      "summary": "In some magnetic materials, the spins of individual atoms line up in highly ordered patterns but point in directions that almost completely cancel out, leaving the material unmagnetized. The exact arrangement of these spins can strongly affect how electrons move through a material, shaping both its electrical and magnetic properties. But because a single crystal can support such a huge number of plausible spin patterns, it would be impossible to test them one at a time.",
-      "url": "https://phys.org/news/2026-11-symmetry-shortcut-narrows-hidden-magnetic.html"
-    },
-    {
-      "category": "Science",
-      "title": "How learning on the land is bringing back traditional food knowledge and healing",
-      "source": "Phys.org - latest science and technology news stories",
-      "date": "Sat, 28 Nov 2026 12:40:01 EST",
-      "summary": "A viral 2017 poll claimed that 7% of American adults believe chocolate milk comes from brown cows. The results drew a lot of laughs, along with criticism of the poll's accuracy. But nearly a decade later, the results still raise an important question: How much do people really know about where their food comes from and how it's grown?",
-      "url": "https://phys.org/news/2026-11-traditional-food-knowledge.html"
+      "category": "AI",
+      "title": "Building an Unpopular World",
+      "source": "Hacker News: Front Page",
+      "date": "Sun, 29 Nov 2026 17:19:13 +0000",
+      "summary": "Article URL: https://www.writingruxandrabio.com/p/building-an-unpopular-world\nComments URL: https://news.ycombinator.com/item?id=50689977\nPoints: 16\n# Comments: 11",
+      "url": "https://www.writingruxandrabio.com/p/building-an-unpopular-world"
     },
     {
       "category": "Space",
-      "title": " Tired of spending all your money on Black Friday deals? Our free giveaway gives you the chance to win a Dwarf Mini smart telescope ",
+      "title": " This Disney+ deal is your chance to catch up on the MCU's wildest movies and shows ahead of Avengers: Doomsday ",
       "source": " Latest from Space.com ",
-      "date": "Sat, 28 Nov 2026 17:35:14 +0000",
-      "summary": "Space+ has launched its first members-only contest with two Dwarflab Dwarf Mini smart telescopes up for grabs. Get amazing photos of the night sky wherever you go!",
-      "url": "https://www.space.com/stargazing/skywatching-kit/skip-black-friday-shopping-win-a-dwarf-mini-telescope"
-    },
-    {
-      "category": "Space",
-      "title": " A serious drone shortage is brewing. These are the six Black Friday drone deals you'll want to grab now ",
-      "source": " Latest from Space.com ",
-      "date": "Sat, 28 Nov 2026 15:52:43 +0000",
-      "summary": "Black Friday may be over but you can still snap up major drone savings before Cyber Monday hits. And with the U.S. drone import ban impacting stock levels, you'll want to grab these drone deals before they're gone.",
-      "url": "https://www.space.com/technology/drones/a-serious-drone-shortage-is-brewing-these-are-the-six-black-friday-drone-deals-youll-want-to-grab-now"
+      "date": "Sun, 29 Nov 2026 17:00:00 +0000",
+      "summary": "Could Avengers: Doomsday give us live-action Marvel Zombies? I'm hoping against hope and with this $4.99 Disney+ / Hulu Black Friday deal you can explore a whole multiverse of MCU weirdness.",
+      "url": "https://www.space.com/entertainment/space-movies-shows/this-disney-deal-is-your-chance-to-catch-up-on-the-mcus-wildest-movies-and-shows-ahead-of-avengers-doomsday"
     },
     {
       "category": "Science",
-      "title": "Yale scientists may have found a shortcut to the anti-aging benefits of eating less",
+      "title": "Bumblebee workers housed alone lived three times longer than their nestmates",
+      "source": "Phys.org - latest science and technology news stories",
+      "date": "Sun, 29 Nov 2026 11:40:01 EST",
+      "summary": "While earlier experiments have shown that ant and honeybee workers die sooner when separated from their nestmates, buff-tailed bumblebees appear to buck this trend. In a new laboratory study, bumblebee workers that were given a box of their own typically lived three times as long as those that stayed in the nest. Many of the bees in these boxes even raised sons.",
+      "url": "https://phys.org/news/2026-11-bumblebee-workers-housed-longer-nestmates.html"
+    },
+    {
+      "category": "Science",
+      "title": "Tiny black holes could have heated the early universe more quietly than expected",
+      "source": "Phys.org - latest science and technology news stories",
+      "date": "Sun, 29 Nov 2026 10:30:02 EST",
+      "summary": "A team of astrophysicists has determined that a population of tiny black holes could have heated the early universe as they evaporated, leaving a much fainter gravitational-wave trace than some models have predicted. The new calculations weaken a constraint that had ruled out some versions of this proposed chapter in cosmic history.",
+      "url": "https://phys.org/news/2026-11-tiny-black-holes-early-universe.html"
+    },
+    {
+      "category": "Space",
+      "title": " Streaming price hikes are out of control. Watch more for less for longer with these five Black Friday streaming deals ",
+      "source": " Latest from Space.com ",
+      "date": "Sun, 29 Nov 2026 15:00:00 +0000",
+      "summary": "From Alien and the Avengers through to Severance and Star Trek, these Black Friday streaming deals will protect you from next year's inevitable streaming price rises.",
+      "url": "https://www.space.com/entertainment/space-movies-shows/streaming-price-hikes-are-out-of-control-watch-more-for-less-for-longer-with-these-five-black-friday-streaming-deals"
+    },
+    {
+      "category": "Space",
+      "title": " On this day in space! Nov. 29, 1969: Australia launches its 1st spacecraft, the Weapons Research Establishment Satellite, on a Redstone rocket ",
+      "source": " Latest from Space.com ",
+      "date": "Sun, 29 Nov 2026 14:35:32 +0000",
+      "summary": "On Nov. 29, 1969, the first Australian satellite launched. It was called the Weapons Research Establishment Satellite. Here's why it mattered.",
+      "url": "https://www.space.com/space-exploration/on-this-day-in-space-november-29-2026"
+    },
+    {
+      "category": "Science",
+      "title": "Early humans collected strange stones 500,000 years ago. Scientists may know why",
       "source": "All Top News -- ScienceDaily",
-      "date": "Sat, 28 Nov 2026 08:44:12 EST",
-      "summary": "Yale researchers have discovered that moderate calorie restriction reduces an immune protein linked to aging and chronic inflammation, apparently independently of weight loss. Blocking this protein could potentially mimic some of the benefits of eating less and help people stay healthier for longer.",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261128010416.htm"
+      "date": "Sun, 29 Nov 2026 08:37:04 EST",
+      "summary": "Prehistoric humans may have collected colorful stones, fossils, and ancient tools as personal keepsakes as far back as 500,000 years ago. Scientists propose that this seemingly ordinary behavior helped shape the evolution of human memory, social relationships, and our sense of identity.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261128014244.htm"
+    },
+    {
+      "category": "Science",
+      "title": " New images reveal stadium-size crater on asteroid flattened by NASA's DART mission ",
+      "source": " Latest from Live Science ",
+      "date": "Sun, 29 Nov 2026 11:00:00 +0000",
+      "summary": "Debut images from ESA's Hera mission show a stadium-size crater and hundreds of new boulders in orbit around asteroid Dimorphos, which NASA attacked with its DART spacecraft in 2022.",
+      "url": "https://www.livescience.com/space/asteroids/nasa-flattened-half-of-asteroid-dimorphos-and-left-a-big-surprise-in-space-long-awaited-images-reveal-space-photo-of-the-week"
+    },
+    {
+      "category": "Science",
+      "title": " Why does holding a magnet near a candle make the flame move? ",
+      "source": " Latest from Live Science ",
+      "date": "Sun, 29 Nov 2026 10:00:00 +0000",
+      "summary": "How can a magnet influence a flame? It's less to do with chemistry and more the surrounding air.",
+      "url": "https://www.livescience.com/physics-mathematics/why-does-holding-a-magnet-near-a-candle-make-the-flame-move"
+    },
+    {
+      "category": "Science",
+      "title": "LSD and psilocybin leave surprisingly different marks on the brain",
+      "source": "All Top News -- ScienceDaily",
+      "date": "Sun, 29 Nov 2026 04:13:43 EST",
+      "summary": "Psychedelic drugs may have far more distinct effects on the brain than scientists previously realized. Researchers from the University of Southern Denmark compared LSD, psilocybin, and 2C-B using brain scans in rats, discovering that each drug produced a unique pattern of brain activity, with differences still detectable a week later.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261129014716.htm"
+    },
+    {
+      "category": "Space",
+      "title": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
+      "source": "NASA",
+      "date": "Sun, 29 Nov 2026 05:05:00 +0000",
+      "summary": "APOD Science APOD APOD: 2026 November 29 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Barnard 68: Dark […]",
+      "url": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/"
+    },
+    {
+      "category": "Theology",
+      "title": "Let the Chinese Church Strengthen Your Prayer Life",
+      "source": "The Gospel Coalition",
+      "date": "Sun, 29 Nov 2026 05:00:00 +0000",
+      "summary": "A new collection of prayers from historic and contemporary Chinese house churches is an invitation to pray with our brothers and sisters in China.",
+      "url": "https://www.thegospelcoalition.org/article/chinese-church-strengthen-prayer/"
+    },
+    {
+      "category": "Science",
+      "title": "Earth’s tectonic engine may have switched on 2.5 billion years ago",
+      "source": "All Top News -- ScienceDaily",
+      "date": "Sat, 28 Nov 2026 23:15:58 EST",
+      "summary": "A mysterious chemical fingerprint hidden in ancient rocks has revealed a fundamental transformation in Earth’s geological history about 2.5 billion years ago. Scientists discovered that traces of the planet’s earliest crust abruptly disappeared from the geological record, signaling a dramatic change in how Earth’s surface evolved.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261128193114.htm"
     },
     {
       "category": "AI",
@@ -97,14 +153,6 @@
       "date": "Sat, 28 Nov 2026 11:00:00 +0000",
       "summary": "In this excerpt from \"Bird on the Street: The Unnatural History of Starlings,\" author Julia Zichello recounts the start of her research into starling evolution — when she received a box of five dead birds ready to study.",
       "url": "https://www.livescience.com/animals/birds/it-was-evolution-in-a-garbage-bag-how-a-box-of-dead-starlings-began-to-unravel-the-secret-to-their-extraordinary-success"
-    },
-    {
-      "category": "Science",
-      "title": " Is it dangerous to mix cleaning products? ",
-      "source": " Latest from Live Science ",
-      "date": "Sat, 28 Nov 2026 10:00:00 +0000",
-      "summary": "Mixing chemicals can be harmful to health, with the dangers worsening exposure depending on the chemicals and concentrations involved.",
-      "url": "https://www.livescience.com/chemistry/is-it-dangerous-to-mix-cleaning-products"
     },
     {
       "category": "Space",
@@ -131,30 +179,6 @@
       "url": "https://www.thegospelcoalition.org/article/generous-giving-industry/"
     },
     {
-      "category": "Science",
-      "title": "Facing extinction, the world’s largest sea turtle is making a surprising move",
-      "source": "All Top News -- ScienceDaily",
-      "date": "Fri, 27 Nov 2026 23:03:17 EST",
-      "summary": "The world’s largest sea turtle may be adapting to climate change by establishing new nesting grounds along Ecuador’s cooler coastline, where researchers have recorded unprecedented nesting activity and promising hatching rates. The discovery offers a rare glimmer of hope for a critically endangered population that has declined by more than 90% since the 1980s.",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261127203623.htm"
-    },
-    {
-      "category": "Science",
-      "title": "James Webb discovers a nearly pristine galaxy from 13 billion years ago",
-      "source": "All Top News -- ScienceDaily",
-      "date": "Fri, 27 Nov 2026 20:30:16 EST",
-      "summary": "Astronomers have discovered an extraordinarily primitive galaxy from 13 billion years ago that may carry the chemical fingerprints of the universe’s first stars. The discovery could solve a decades-old mystery surrounding ancient galaxies near the Milky Way and reveal how the building blocks of life first spread across the cosmos.",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261126063322.htm"
-    },
-    {
-      "category": "Science",
-      "title": " Why are we the last humans standing? What interbreeding with Neanderthals reveals about the differences between us. ",
-      "source": " Latest from Live Science ",
-      "date": "Fri, 27 Nov 2026 17:27:33 +0000",
-      "summary": "In this exclusive video, Live Science explores what ancient DNA reveals about the relationships between Neanderthals and modern humans.",
-      "url": "https://www.livescience.com/archaeology/neanderthals/why-are-we-the-last-humans-standing-what-interbreeding-with-neanderthals-reveals-about-the-differences-between-us"
-    },
-    {
       "category": "AI",
       "title": "The best Black Friday deals Ars could find",
       "source": "Ars Technica",
@@ -171,22 +195,6 @@
       "url": "https://www.nasa.gov/image-article/artemis-iii-astronaut-andre-douglas-visits-vab/"
     },
     {
-      "category": "Space",
-      "title": "NASA’s NG-25 Mission to Launch Pioneering Space Crops Research",
-      "source": "NASA",
-      "date": "Fri, 27 Nov 2026 14:22:00 +0000",
-      "summary": "NASA experiments, including a first-of-its-kind space crop production system, will travel to the International Space Station aboard Northrop Grumman’s 25th Commercial Resupply Services mission for the agency. Investigations from NASA’s Biological and Physical Sciences Division will advance research that benefits life on Earth and future exploration, expanding knowledge of space crops and human health. Groundbreaking […]",
-      "url": "https://science.nasa.gov/science-research/biological-physical-sciences/nasas-ng-25-mission-to-launch-pioneering-space-crops-research/"
-    },
-    {
-      "category": "AI",
-      "title": "Intel faced a choice: Give Trump 10% or face the consequences",
-      "source": "Ars Technica",
-      "date": "Fri, 27 Nov 2026 12:05:01 +0000",
-      "summary": "Intel faced pressure to surrender a 10% stake to unlock billions in promised grants.",
-      "url": "https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/"
-    },
-    {
       "category": "Biblical Studies",
       "title": "Where Aristotle Taught Alexander",
       "source": "Biblical Archaeology Society",
@@ -201,14 +209,6 @@
       "date": "Fri, 27 Nov 2026 11:00:54 +0000",
       "summary": "For some, the first thing the name “Troy” brings to mind is the 2004 Brad Pitt film, if not the ancient Homeric epic, the Iliad, […]\nThe post Mapping Troy’s Luwian Context appeared first on Biblical Archaeology Society.",
       "url": "https://www.biblicalarchaeology.org/daily/ancient-cultures/ancient-near-eastern-world/mapping-troys-luwian-context/"
-    },
-    {
-      "category": "Theology",
-      "title": "Is It Revival?",
-      "source": "The Gospel Coalition",
-      "date": "Fri, 27 Nov 2026 05:04:00 +0000",
-      "summary": "We’ve heard dramatic reports from around the United States of spiritual movements, especially among young adults. Is this a biblical revival?",
-      "url": "https://www.thegospelcoalition.org/podcasts/tgc-podcast/is-it-revival/"
     },
     {
       "category": "Biblical Studies",
