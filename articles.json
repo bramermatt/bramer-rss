@@ -1,7 +1,55 @@
 {
-  "lastUpdated": "2026-11-28T17:53:17.428Z",
+  "lastUpdated": "2026-11-29T02:44:52.607Z",
   "articleCount": 39,
   "articles": [
+    {
+      "category": "AI",
+      "title": "Aschenbrenner's Situational Awareness Tells Investors It Lost 65% in 3rd Quarter",
+      "source": "Hacker News: Front Page",
+      "date": "Sun, 29 Nov 2026 00:57:07 +0000",
+      "summary": "Article URL: https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797\nComments URL: https://news.ycombinator.com/item?id=50683882\nPoints: 34\n# Comments: 10",
+      "url": "https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797"
+    },
+    {
+      "category": "AI",
+      "title": "Lua as a Query Language",
+      "source": "Hacker News: Front Page",
+      "date": "Sun, 29 Nov 2026 00:09:06 +0000",
+      "summary": "Article URL: https://remy.wang/blog/lua-ql.html\nComments URL: https://news.ycombinator.com/item?id=50683565\nPoints: 27\n# Comments: 7",
+      "url": "https://remy.wang/blog/lua-ql.html"
+    },
+    {
+      "category": "AI",
+      "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
+      "source": "Hacker News: Front Page",
+      "date": "Sat, 28 Nov 2026 22:39:20 +0000",
+      "summary": "Article URL: https://github.com/Zabaca/peat\nComments URL: https://news.ycombinator.com/item?id=50682897\nPoints: 42\n# Comments: 8",
+      "url": "https://github.com/Zabaca/peat"
+    },
+    {
+      "category": "Science",
+      "title": "Lab experiment shows how electrons gain energy during magnetic reconnection",
+      "source": "Phys.org - latest science and technology news stories",
+      "date": "Sat, 28 Nov 2026 15:00:01 EST",
+      "summary": "Within a plasma, magnetic field lines can break apart and join up again in a new arrangement, releasing huge amounts of stored magnetic energy in the process. Named magnetic reconnection, this phenomenon is known to power dramatic solar flares and has also been recreated in lab experiments on Earth.",
+      "url": "https://phys.org/news/2026-11-lab-electrons-gain-energy-magnetic.html"
+    },
+    {
+      "category": "Space",
+      "title": " Every sci-fi Blu-ray Black Friday deal at Amazon that I want ",
+      "source": " Latest from Space.com ",
+      "date": "Sat, 28 Nov 2026 20:00:00 +0000",
+      "summary": "From Interstellar to Star Trek, here are the best Black Friday Blu-ray deals available on Amazon right now.",
+      "url": "https://www.space.com/entertainment/space-movies-shows/every-sci-fi-blu-ray-on-offer-at-amazon-for-black-friday"
+    },
+    {
+      "category": "Science",
+      "title": "Symmetry shortcut narrows the search for hidden magnetic patterns",
+      "source": "Phys.org - latest science and technology news stories",
+      "date": "Sat, 28 Nov 2026 13:20:01 EST",
+      "summary": "In some magnetic materials, the spins of individual atoms line up in highly ordered patterns but point in directions that almost completely cancel out, leaving the material unmagnetized. The exact arrangement of these spins can strongly affect how electrons move through a material, shaping both its electrical and magnetic properties. But because a single crystal can support such a huge number of plausible spin patterns, it would be impossible to test them one at a time.",
+      "url": "https://phys.org/news/2026-11-symmetry-shortcut-narrows-hidden-magnetic.html"
+    },
     {
       "category": "Science",
       "title": "How learning on the land is bringing back traditional food knowledge and healing",
@@ -19,60 +67,12 @@
       "url": "https://www.space.com/stargazing/skywatching-kit/skip-black-friday-shopping-win-a-dwarf-mini-telescope"
     },
     {
-      "category": "AI",
-      "title": "Computer Disease",
-      "source": "Hacker News: Front Page",
-      "date": "Sat, 28 Nov 2026 17:12:25 +0000",
-      "summary": "Article URL: https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/\nComments URL: https://news.ycombinator.com/item?id=50679708\nPoints: 18\n# Comments: 8",
-      "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/"
-    },
-    {
-      "category": "Science",
-      "title": "Plant-inspired adhesive joins tiny blood vessels without stitches",
-      "source": "Phys.org - latest science and technology news stories",
-      "date": "Sat, 28 Nov 2026 12:00:01 EST",
-      "summary": "Sewing together a blood vessel just a millimeter wide is delicate work. The connection must withstand each pulse while limiting damage to the vessel's inner lining. A new adhesive inspired by plant roots offers another approach. In rats, it cut the average joining time from about 39 minutes to less than nine while preserving a smoother passage for blood.",
-      "url": "https://phys.org/news/2026-11-adhesive-tiny-blood-vessels.html"
-    },
-    {
-      "category": "AI",
-      "title": "10x faster than Spark on a laptop",
-      "source": "Hacker News: Front Page",
-      "date": "Sat, 28 Nov 2026 16:48:03 +0000",
-      "summary": "Article URL: https://krishiv.ai/blog/krishiv-0-2-10x-faster-than-spark\nComments URL: https://news.ycombinator.com/item?id=50679459\nPoints: 13\n# Comments: 7",
-      "url": "https://krishiv.ai/blog/krishiv-0-2-10x-faster-than-spark"
-    },
-    {
-      "category": "AI",
-      "title": "The Last Thing They Said",
-      "source": "Hacker News: Front Page",
-      "date": "Sat, 28 Nov 2026 16:20:35 +0000",
-      "summary": "Article URL: https://socialhome.network/content/31594834\nComments URL: https://news.ycombinator.com/item?id=50679130\nPoints: 5\n# Comments: 0",
-      "url": "https://socialhome.network/content/31594834"
-    },
-    {
-      "category": "Science",
-      "title": "Snapping shrimp without their 'helmets' show signs of disorientation after a blast from a nearby neighbor",
-      "source": "Phys.org - latest science and technology news stories",
-      "date": "Sat, 28 Nov 2026 11:00:01 EST",
-      "summary": "Snapping shrimp wield weapons powerful enough to endanger their own nervous systems. By quickly closing an oversized claw, they create a bubble whose collapse releases a shock wave. During fights, rivals can fire these blasts within a centimeter (0.4 inches) of each other's eyes and brains.",
-      "url": "https://phys.org/news/2026-11-snapping-shrimp-helmets-disorientation-blast.html"
-    },
-    {
       "category": "Space",
       "title": " A serious drone shortage is brewing. These are the six Black Friday drone deals you'll want to grab now ",
       "source": " Latest from Space.com ",
       "date": "Sat, 28 Nov 2026 15:52:43 +0000",
       "summary": "Black Friday may be over but you can still snap up major drone savings before Cyber Monday hits. And with the U.S. drone import ban impacting stock levels, you'll want to grab these drone deals before they're gone.",
       "url": "https://www.space.com/technology/drones/a-serious-drone-shortage-is-brewing-these-are-the-six-black-friday-drone-deals-youll-want-to-grab-now"
-    },
-    {
-      "category": "Space",
-      "title": " How moon dust and recycled cardboard could help NASA build its lunar base ",
-      "source": " Latest from Space.com ",
-      "date": "Sat, 28 Nov 2026 15:00:00 +0000",
-      "summary": "The high cost of building on the moon has led to wide-ranging research on how to make use of the moon's most plentiful resource: the dusty regolith that covers its surface.",
-      "url": "https://www.space.com/astronomy/moon/how-moon-dust-and-recycled-cardboard-could-help-nasa-build-its-lunar-base"
     },
     {
       "category": "Science",
