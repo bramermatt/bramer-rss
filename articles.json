@@ -1,102 +1,246 @@
 {
-  "lastUpdated": "2026-11-30T03:03:09.241Z",
+  "lastUpdated": "2026-11-30T23:01:16.725Z",
   "articleCount": 39,
   "articles": [
     {
-      "category": "AI",
-      "title": "Lessons from Charlie Munger's Harvard School Commencement Speech",
-      "source": "Hacker News: Front Page",
-      "date": "Mon, 30 Nov 2026 01:40:11 +0000",
-      "summary": "Article URL: https://www.umr.io/blog/charlie-munger-harvard-speech\nComments URL: https://news.ycombinator.com/item?id=50694650\nPoints: 10\n# Comments: 1",
-      "url": "https://www.umr.io/blog/charlie-munger-harvard-speech"
-    },
-    {
-      "category": "AI",
-      "title": "Researchers make AI text generation up to 7.5x faster without changing output",
-      "source": "Hacker News: Front Page",
-      "date": "Mon, 30 Nov 2026 01:08:47 +0000",
-      "summary": "Article URL: https://arxiv.org/abs/2611.33896\nComments URL: https://news.ycombinator.com/item?id=50694426\nPoints: 10\n# Comments: 0",
-      "url": "https://arxiv.org/abs/2611.33896"
-    },
-    {
       "category": "Science",
-      "title": "Scientists discover something unexpected in 1,000-year-old melon seeds",
-      "source": "All Top News -- ScienceDaily",
-      "date": "Sun, 29 Nov 2026 20:02:24 EST",
-      "summary": "Ancient melon seeds recovered from a medieval Chinese port reveal that melons grown centuries ago were likely far less sweet than modern varieties and originated in South Asia. Their jade-green flesh also hints at a remarkable connection between the evolution of crops and ancient Chinese artistic traditions.",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261128014306.htm"
-    },
-    {
-      "category": "Science",
-      "title": "Artificial lighting causes extensive genetic changes in bats, increasing risk of decline",
+      "title": "Financial security may matter more than owning a home for young Europeans' well-being",
       "source": "Phys.org - latest science and technology news stories",
-      "date": "Sun, 29 Nov 2026 20:00:02 EST",
-      "summary": "A new study has revealed for the first time why light pollution is so harmful to bats, finding that it changes the way genes behave in the moment and in the longer term.",
-      "url": "https://phys.org/news/2026-11-artificial-extensive-genetic-decline.html"
-    },
-    {
-      "category": "AI",
-      "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
-      "source": "Hacker News: Front Page",
-      "date": "Mon, 30 Nov 2026 00:53:27 +0000",
-      "summary": "Article URL: https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4\nComments URL: https://news.ycombinator.com/item?id=50694304\nPoints: 52\n# Comments: 16",
-      "url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4"
-    },
-    {
-      "category": "Space",
-      "title": " Pakistani astronaut returns to Earth after historic stay aboard China's Tiangong space station (video) ",
-      "source": " Latest from Space.com ",
-      "date": "Sun, 29 Nov 2026 22:40:57 +0000",
-      "summary": "Pakistan's Muhammad Zeeshan Ali, the first international astronaut ever to visit China's Tiangong space station, returned to Earth today (Nov. 29), along with two Chinese colleagues.",
-      "url": "https://www.space.com/space-exploration/human-spaceflight/pakistan-astronaut-returns-earth-from-tiangong-space-station-china-shenzhou-23-mission"
-    },
-    {
-      "category": "Space",
-      "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
-      "source": "NASA",
-      "date": "Sun, 29 Nov 2026 20:17:39 +0000",
-      "summary": "NASA is sending more science investigations, technology demonstrations, and crew supplies to the International Space Station following the successful launch of the agency’s Northrop Grumman Commercial Resupply Services 25 mission, or Northrop Grumman CRS-25. The company’s Cygnus XL spacecraft, carrying approximately 11,000 pounds of cargo to the orbiting laboratory, launched at 10:47 a.m. EST Sunday […]",
-      "url": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/"
+      "date": "Mon, 30 Nov 2026 18:00:04 EST",
+      "summary": "The long-assumed well-being advantage of owning a home rather than renting has faded for young adults across Europe, a wide-ranging new study suggests. The findings suggest that access to affordable housing is more closely tied to life satisfaction than whether people own or rent.",
+      "url": "https://phys.org/news/2026-11-financial-home-young-europeans.html"
     },
     {
       "category": "Science",
-      "title": "Two experiments extend qubit lifetime without repeated error syndrome measurements",
+      "title": "Sinking Sargassum brings unexpected amounts of carbon to the deep seafloor",
       "source": "Phys.org - latest science and technology news stories",
-      "date": "Sun, 29 Nov 2026 15:00:01 EST",
-      "summary": "Quantum technologies, systems that process, store or collect data leveraging quantum mechanical effects, may outperform their classical counterparts in some tasks. However, the delicate quantum states they use to encode and process information can be easily disrupted by disturbances or changes in their surroundings, which can lead to errors.",
-      "url": "https://phys.org/news/2026-11-qubit-lifetime-error-syndrome.html"
+      "date": "Mon, 30 Nov 2026 18:00:01 EST",
+      "summary": "In the densest parts of the Great Atlantic Sargassum Belt, sinking Sargassum seaweed leaves much higher quantities of carbon on the seafloor than previously found. An international team led by Linda Amaral-Zettler (NIOZ) tracked the seaweed from the surface to the seafloor and published the results in PNAS. Their findings show that Sargassum is an important link in the Atlantic carbon cycle and a rich but still poorly understood resource influencing life on the deep-sea floor.",
+      "url": "https://phys.org/news/2026-11-sargassum-unexpected-amounts-carbon-deep.html"
     },
     {
       "category": "Space",
-      "title": " Looking to explore our solar system for less? Save $39 on our best budget telescope for planet-spotting ",
+      "title": " Private Cygnus XL spacecraft delivering 11,000 pounds of cargo to the ISS early on Dec. 1: Watch it live ",
       "source": " Latest from Space.com ",
-      "date": "Sun, 29 Nov 2026 20:00:00 +0000",
-      "summary": "Our expert ranks this Celestron StarSense Explorer LT 114AZ as the best budget telescope for observing our planetary neighbors and it's just $221 this Cyber Monday but you'll have to hurry.",
-      "url": "https://www.space.com/stargazing/skywatching-kit/looking-to-explore-our-solar-system-for-less-save-39-dollars-on-our-best-budget-telescope-for-planet-spotting"
+      "date": "Mon, 30 Nov 2026 23:00:00 +0000",
+      "summary": "Northrop Grumman's robotic Cygnus XL freighter will arrive at the International Space Station early Tuesday morning (Dec. 1), and you can watch the rendezvous live.",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/northrop-grumman-cyngus-xl-25-arrive-iss"
     },
     {
-      "category": "Space",
-      "title": " The best telescopes we've ever tested on last-minute Cyber Monday deals ",
-      "source": " Latest from Space.com ",
-      "date": "Sun, 29 Nov 2026 18:30:00 +0000",
-      "summary": "From investment telescopes that will last you years and are fully customizable to perfectly portable beginner telescopes, these are the best telescopes we've ever tested, now on offer over Black Friday and Cyber Monday",
-      "url": "https://www.space.com/entertainment/space-movies-shows/the-best-telescopes-weve-ever-tested-on-last-minute-cyber-monday-deals"
+      "category": "Science",
+      "title": "AI tutor kept students working on difficult math—but real teachers made it feel easier",
+      "source": "Phys.org - latest science and technology news stories",
+      "date": "Mon, 30 Nov 2026 17:40:04 EST",
+      "summary": "An AI tutor pushed students to put more effort into solving difficult math problems but failed to match the wider benefits of human teaching in a study published in the British Journal of Educational Technology. University of Cambridge researchers studied how 149 students in their final two years of secondary school handled a series of math problems they had never been taught to solve. The students received different types of support: a human teacher, an AI chatbot or an internet search engine.",
+      "url": "https://phys.org/news/2026-11-ai-students-difficult-math-real.html"
     },
     {
       "category": "AI",
-      "title": "Review: VisionQuest is a satisfying end to WandaVision trilogy",
+      "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
       "source": "Ars Technica",
-      "date": "Sun, 29 Nov 2026 18:23:27 +0000",
-      "summary": "Clever production design, wry humor, and stellar performances make this a worthy MCU addition.",
-      "url": "https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy/"
+      "date": "Mon, 30 Nov 2026 22:19:21 +0000",
+      "summary": "Platform review process can't keep up with \"the recent substantial increase in games.\"",
+      "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/"
+    },
+    {
+      "category": "AI",
+      "title": "China’s new export rules may block US access to robotics hardware",
+      "source": "Ars Technica",
+      "date": "Mon, 30 Nov 2026 22:07:30 +0000",
+      "summary": "US companies like Tesla still depend heavily on China’s robotics supply chain.",
+      "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/"
+    },
+    {
+      "category": "Space",
+      "title": " The Phantom Galaxy doubled its size in record time and, astronomers may finally know why ",
+      "source": " Latest from Space.com ",
+      "date": "Mon, 30 Nov 2026 22:00:00 +0000",
+      "summary": "Scientists are reconstructing a cosmic crime scene to detect the fingerprints of a very unusual suspect: dark matter, the universe's most ubiquitous.",
+      "url": "https://www.space.com/astronomy/galaxies/the-phantom-galaxy-doubled-its-size-in-record-time-and-astronomers-may-finally-know-why"
+    },
+    {
+      "category": "Theology",
+      "title": "Why Christians Regularly Need to Hear the Gospel Preached",
+      "source": "9Marks",
+      "date": "Mon, 30 Nov 2026 21:47:24 +0000",
+      "summary": "The gospel is “the power of God for salvation” (Rom. 1:16), but it’s also the power of God for sanctification.\nThe post Why Christians Regularly Need to Hear the Gospel Preached appeared first on 9Marks.",
+      "url": "https://www.9marks.org/article/why-christians-regularly-need-to-hear-the-gospel-preached/?utm_source=rss&utm_medium=rss&utm_campaign=why-christians-regularly-need-to-hear-the-gospel-preached"
+    },
+    {
+      "category": "Space",
+      "title": " Beginner binoculars are great for exploring the night sky for less — only hours left on these Cyber Monday deals ",
+      "source": " Latest from Space.com ",
+      "date": "Mon, 30 Nov 2026 21:30:00 +0000",
+      "summary": "Cyber Monday binocular deals are now as low as under $30 on the models we've tested and rate highly.",
+      "url": "https://www.space.com/stargazing/skywatching-kit/beginner-binoculars-are-great-for-exploring-the-night-sky-for-less-only-hours-left-on-these-cyber-monday-deals"
+    },
+    {
+      "category": "AI",
+      "title": "Writing a paper is no longer a signal",
+      "source": "Hacker News: Front Page",
+      "date": "Mon, 30 Nov 2026 21:27:13 +0000",
+      "summary": "Article URL: https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/\nComments URL: https://news.ycombinator.com/item?id=50706635\nPoints: 79\n# Comments: 59",
+      "url": "https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/"
+    },
+    {
+      "category": "AI",
+      "title": "Apple launches its first (RED) products in three years",
+      "source": "Ars Technica",
+      "date": "Mon, 30 Nov 2026 21:27:12 +0000",
+      "summary": "(RED) Apple products return for World AIDS day.",
+      "url": "https://arstechnica.com/gadgets/2026/11/apple-launches-its-first-red-products-in-three-years/"
+    },
+    {
+      "category": "AI",
+      "title": "Usb2shell: Root on Linux from a USB Plug-In",
+      "source": "Hacker News: Front Page",
+      "date": "Mon, 30 Nov 2026 21:26:04 +0000",
+      "summary": "Article URL: https://usb2shell.com/\nComments URL: https://news.ycombinator.com/item?id=50706614\nPoints: 40\n# Comments: 4",
+      "url": "https://usb2shell.com/"
+    },
+    {
+      "category": "AI",
+      "title": "Behringer shuts down its German development center after 37 Years",
+      "source": "Hacker News: Front Page",
+      "date": "Mon, 30 Nov 2026 20:35:08 +0000",
+      "summary": "Article URL: https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html\nComments URL: https://news.ycombinator.com/item?id=50705876\nPoints: 176\n# Comments: 86",
+      "url": "https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html"
+    },
+    {
+      "category": "Space",
+      "title": "Hubble Studies Galaxy Similar to Milky Way",
+      "source": "NASA",
+      "date": "Mon, 30 Nov 2026 16:16:57 +0000",
+      "summary": "A brilliant galaxy with a distinct galactic bar called NGC 4394 takes center stage in this NASA/ESA Hubble Space Telescope image released Nov. 24, 2026. With its graceful spiral arms and central bar of stars, NGC 4394 closely resembles what astronomers think our home galaxy, the Milky Way, would look like if we were able […]",
+      "url": "https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way/"
+    },
+    {
+      "category": "History",
+      "title": "The American Revolution on the Jersey Shore",
+      "source": "Journal of the American Revolution",
+      "date": "Mon, 30 Nov 2026 14:12:56 +0000",
+      "summary": "BOOK REVIEW: The American Revolution on the Jersey Shore by Michael S. Adelberg (The History Press, 2026). The long coastline that is known to many as simply the “Jersey Shore” has an interesting history, especially when it comes to the American Revolution. It was the setting for many actions committed by Patriots, Loyalists, and the […]\nThe post The American Revolution on the Jersey Shore appeared first on Journal of the American Revolution.",
+      "url": "https://allthingsliberty.com/2026/11/the-american-revolution-on-the-jersey-shore/"
     },
     {
       "category": "Science",
-      "title": "A distant galaxy may host two supermassive black holes merging into one",
-      "source": "Phys.org - latest science and technology news stories",
-      "date": "Sun, 29 Nov 2026 13:20:01 EST",
-      "summary": "Galaxy mergers are common in the early universe. Many large galaxies that we see now were assembled through mergers. When two galaxies merge, their central supermassive black holes can sink toward the new center and end up in a binary system, orbiting each other. Astronomers have found possible evidence for one such pair of supermassive black holes in AzTEC-1, a massive galaxy observed as it appeared about 1.4 billion years after the Big Bang. The paper was published in The Astrophysical Journal Letters on Oct. 30.",
-      "url": "https://phys.org/news/2026-11-distant-galaxy-host-supermassive-black.html"
+      "title": "This bullet-stopping metal foam could make cars dramatically safer",
+      "source": "All Top News -- ScienceDaily",
+      "date": "Mon, 30 Nov 2026 07:45:40 EST",
+      "summary": "A lightweight metal foam could revolutionize automotive safety, with simulations showing reductions in crash severity of up to 94% compared with conventional designs. The material absorbs impact energy more effectively without adding weight and could also help protect electric vehicle batteries from damage and fire.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130004225.htm"
+    },
+    {
+      "category": "Science",
+      "title": "600 years of collective happiness research points to one surprisingly simple secret",
+      "source": "All Top News -- ScienceDaily",
+      "date": "Mon, 30 Nov 2026 07:25:06 EST",
+      "summary": "Drawing on 600 years of collective research, leading happiness scientists have identified strong personal relationships as one of the most powerful ingredients of a happy life. Their findings suggest that happiness can be cultivated through meaningful activities, gratitude, generosity, and conscious everyday choices.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130004241.htm"
+    },
+    {
+      "category": "Biblical Studies",
+      "title": "Burial Chamber and Tunnels Found Under Hagia Sophia",
+      "source": "Biblical Archaeology Society",
+      "date": "Mon, 30 Nov 2026 11:45:08 +0000",
+      "summary": "The Hagia Sophia (Greek for “Holy Wisdom”) is famous for its layered history, unique construction, art, and location in Istanbul, where “east” meets “west.” Following […]\nThe post Burial Chamber and Tunnels Found Under Hagia Sophia appeared first on Biblical Archaeology Society.",
+      "url": "https://www.biblicalarchaeology.org/daily/burial-chamber-and-tunnels-found-under-hagia-sophia/"
+    },
+    {
+      "category": "Biblical Studies",
+      "title": "The Birth of Writing",
+      "source": "Biblical Archaeology Society",
+      "date": "Mon, 30 Nov 2026 11:00:58 +0000",
+      "summary": "Undoubtedly, writing is one of humanity’s most significant inventions, emerging in the ancient Near East, in both Mesopotamia and Egypt, nearly simultaneously. In Mesopotamia, the […]\nThe post The Birth of Writing appeared first on Biblical Archaeology Society.",
+      "url": "https://www.biblicalarchaeology.org/daily/ancient-cultures/ancient-near-eastern-world/birth-of-writing/"
+    },
+    {
+      "category": "Science",
+      "title": " Mokumanamana stone figurines: 500-year-old naked male statues used in mysterious rituals on abandoned Hawaiian island ",
+      "source": " Latest from Live Science ",
+      "date": "Mon, 30 Nov 2026 11:00:00 +0000",
+      "summary": "The exact meaning of the centuries-old Hawaiian figurines is debated, but it may be related to local chiefs' need for power.",
+      "url": "https://www.livescience.com/archaeology/americas/mokumanamana-stone-figurines-500-year-old-naked-male-statues-used-in-mysterious-rituals-on-abandoned-hawaiian-island"
+    },
+    {
+      "category": "Science",
+      "title": " 'It would look like the collapse of civilization': Catastrophic shifts in Earth's frozen regions are here, says climate scientist ",
+      "source": " Latest from Live Science ",
+      "date": "Mon, 30 Nov 2026 10:41:40 +0000",
+      "summary": "Live Science spoke with climate scientist Helen Millman about the dire state of Earth's cryosphere and the imminent danger of crossing several major tipping points.",
+      "url": "https://www.livescience.com/planet-earth/climate-change/it-would-look-like-the-collapse-of-civilization-catastrophic-shifts-in-earths-frozen-regions-are-here-says-climate-scientist"
+    },
+    {
+      "category": "AI",
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "source": "OpenAI News",
+      "date": "Mon, 30 Nov 2026 08:00:00 GMT",
+      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+      "url": "https://openai.com/business/customer-stories/netomi-2026"
+    },
+    {
+      "category": "Theology",
+      "title": "This Season’s Brightest Light",
+      "source": "The Gospel Coalition",
+      "date": "Mon, 30 Nov 2026 05:06:00 +0000",
+      "summary": "Jesus rose, proving darkness doesn’t have the final word in his life. By faith in Jesus, neither will it in ours.",
+      "url": "https://www.thegospelcoalition.org/article/season-brightest-light/"
+    },
+    {
+      "category": "Space",
+      "title": "APOD: 2026 November 30 – Supermoon Before Star Cluster",
+      "source": "NASA",
+      "date": "Mon, 30 Nov 2026 05:05:00 +0000",
+      "summary": "APOD Science APOD APOD: 2026 November 30 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Supermoon Before Star […]",
+      "url": "https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/"
+    },
+    {
+      "category": "Theology",
+      "title": "On My Shelf: Life and Books with Derek Rishmawy",
+      "source": "The Gospel Coalition",
+      "date": "Mon, 30 Nov 2026 05:02:00 +0000",
+      "summary": "Derek Rishmawy talks about what’s on his bedside table, favorite fiction, favorite rereads, and more.",
+      "url": "https://www.thegospelcoalition.org/article/on-my-shelf-derek-rishmawy/"
+    },
+    {
+      "category": "Space",
+      "title": "Alpenglow Bathes Himalayas in Gold",
+      "source": "NASA",
+      "date": "Mon, 30 Nov 2026 05:01:00 +0000",
+      "summary": "Low-angle sunlight illuminated the highest peaks while the surrounding valleys fell into shadow.",
+      "url": "https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold/"
+    },
+    {
+      "category": "Theology",
+      "title": "Bring Back the Dinner Party",
+      "source": "The Gospel Coalition",
+      "date": "Mon, 30 Nov 2026 05:00:00 +0000",
+      "summary": "For the last 50 years, the American dinner party has been slowly dying. As believers, we have good reason to keep it alive.",
+      "url": "https://www.thegospelcoalition.org/article/bring-back-dinner-party/"
+    },
+    {
+      "category": "AI",
+      "title": "People must remain in control of the future",
+      "source": "OpenAI News",
+      "date": "Mon, 30 Nov 2026 00:00:00 GMT",
+      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future"
+    },
+    {
+      "category": "AI",
+      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "source": "OpenAI News",
+      "date": "Mon, 30 Nov 2026 00:00:00 GMT",
+      "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots"
+    },
+    {
+      "category": "Biblical Studies",
+      "title": "The Nicea Church: Where Did the Council of Nicea Meet?",
+      "source": "Biblical Archaeology Society",
+      "date": "Sun, 29 Nov 2026 12:00:02 +0000",
+      "summary": "Off the shores of Nicea, archaeologists have uncovered a basilica, which stands over what appears to be an earlier church. Could this church be where the famous Council of Nicea first met in 325 C.E.?\nThe post The Nicea Church: Where Did the Council of Nicea Meet? appeared first on Biblical Archaeology Society.",
+      "url": "https://www.biblicalarchaeology.org/daily/biblical-sites-places/biblical-archaeology-sites/nicea-church-council-of-nicea/"
     },
     {
       "category": "Science",
@@ -108,115 +252,11 @@
     },
     {
       "category": "Science",
-      "title": " Why does holding a magnet near a candle make the flame move? ",
-      "source": " Latest from Live Science ",
-      "date": "Sun, 29 Nov 2026 10:00:00 +0000",
-      "summary": "How can a magnet influence a flame? It's less to do with chemistry and more the surrounding air.",
-      "url": "https://www.livescience.com/physics-mathematics/why-does-holding-a-magnet-near-a-candle-make-the-flame-move"
-    },
-    {
-      "category": "Science",
       "title": "LSD and psilocybin leave surprisingly different marks on the brain",
       "source": "All Top News -- ScienceDaily",
       "date": "Sun, 29 Nov 2026 04:13:43 EST",
       "summary": "Psychedelic drugs may have far more distinct effects on the brain than scientists previously realized. Researchers from the University of Southern Denmark compared LSD, psilocybin, and 2C-B using brain scans in rats, discovering that each drug produced a unique pattern of brain activity, with differences still detectable a week later.",
       "url": "https://www.sciencedaily.com/releases/2026/11/261129014716.htm"
-    },
-    {
-      "category": "Space",
-      "title": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
-      "source": "NASA",
-      "date": "Sun, 29 Nov 2026 05:05:00 +0000",
-      "summary": "APOD Science APOD APOD: 2026 November 29 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Barnard 68: Dark […]",
-      "url": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/"
-    },
-    {
-      "category": "Theology",
-      "title": "Let the Chinese Church Strengthen Your Prayer Life",
-      "source": "The Gospel Coalition",
-      "date": "Sun, 29 Nov 2026 05:00:00 +0000",
-      "summary": "A new collection of prayers from historic and contemporary Chinese house churches is an invitation to pray with our brothers and sisters in China.",
-      "url": "https://www.thegospelcoalition.org/article/chinese-church-strengthen-prayer/"
-    },
-    {
-      "category": "Science",
-      "title": "Earth’s tectonic engine may have switched on 2.5 billion years ago",
-      "source": "All Top News -- ScienceDaily",
-      "date": "Sat, 28 Nov 2026 23:15:58 EST",
-      "summary": "A mysterious chemical fingerprint hidden in ancient rocks has revealed a fundamental transformation in Earth’s geological history about 2.5 billion years ago. Scientists discovered that traces of the planet’s earliest crust abruptly disappeared from the geological record, signaling a dramatic change in how Earth’s surface evolved.",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261128193114.htm"
-    },
-    {
-      "category": "AI",
-      "title": "2026 Kindle Paperwhite review: Page-turn buttons are back, for a price",
-      "source": "Ars Technica",
-      "date": "Sat, 28 Nov 2026 12:00:20 +0000",
-      "summary": "Kindles are getting costlier faster than they're getting better.",
-      "url": "https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/"
-    },
-    {
-      "category": "Science",
-      "title": " 'It was evolution in a garbage bag': How a box of dead starlings began to unravel the secret to their extraordinary success ",
-      "source": " Latest from Live Science ",
-      "date": "Sat, 28 Nov 2026 11:00:00 +0000",
-      "summary": "In this excerpt from \"Bird on the Street: The Unnatural History of Starlings,\" author Julia Zichello recounts the start of her research into starling evolution — when she received a box of five dead birds ready to study.",
-      "url": "https://www.livescience.com/animals/birds/it-was-evolution-in-a-garbage-bag-how-a-box-of-dead-starlings-began-to-unravel-the-secret-to-their-extraordinary-success"
-    },
-    {
-      "category": "Space",
-      "title": "APOD: 2026 November 28 – Apollo 17 VIP Site Anaglyph",
-      "source": "NASA",
-      "date": "Sat, 28 Nov 2026 05:05:00 +0000",
-      "summary": "APOD Science APOD APOD: 2026 November 28 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Apollo 17 VIP […]",
-      "url": "https://science.nasa.gov/image-article/apod-2026-november-28-apollo-17-vip-site-anaglyph/"
-    },
-    {
-      "category": "Theology",
-      "title": "The Word Made Flesh: New 75-Song Advent Playlist",
-      "source": "The Gospel Coalition",
-      "date": "Sat, 28 Nov 2026 05:02:00 +0000",
-      "summary": "Brett McCracken curates a low-key collection of songs meant to draw you into doctrinal reflection this Advent.",
-      "url": "https://www.thegospelcoalition.org/article/advent-playlist-2026/"
-    },
-    {
-      "category": "Theology",
-      "title": "How to Be Generous When Giving Is an Industry",
-      "source": "The Gospel Coalition",
-      "date": "Sat, 28 Nov 2026 05:00:00 +0000",
-      "summary": "God sees and knows our generosity, and that should be enough. And he sees and knows our lack of generosity, so public acclaim isn’t enough.",
-      "url": "https://www.thegospelcoalition.org/article/generous-giving-industry/"
-    },
-    {
-      "category": "AI",
-      "title": "The best Black Friday deals Ars could find",
-      "source": "Ars Technica",
-      "date": "Fri, 27 Nov 2026 17:05:37 +0000",
-      "summary": "Perhaps some commerce, to help all the Turkey Day leftovers go down easier?",
-      "url": "https://arstechnica.com/shopping/2026/11/the-best-black-friday-deals-ars-could-find/"
-    },
-    {
-      "category": "Biblical Studies",
-      "title": "Where Aristotle Taught Alexander",
-      "source": "Biblical Archaeology Society",
-      "date": "Fri, 27 Nov 2026 11:45:02 +0000",
-      "summary": "The royal gymnasium at Mieza in northern Greece is, according to Greece’s Minister of Culture Lina Mendoni, “one of the most important monuments of Macedonian antiquity.” […]\nThe post Where Aristotle Taught Alexander appeared first on Biblical Archaeology Society.",
-      "url": "https://www.biblicalarchaeology.org/daily/ancient-cultures/where-aristotle-taught-alexander/"
-    },
-    {
-      "category": "Biblical Studies",
-      "title": "Mapping Troy’s Luwian Context",
-      "source": "Biblical Archaeology Society",
-      "date": "Fri, 27 Nov 2026 11:00:54 +0000",
-      "summary": "For some, the first thing the name “Troy” brings to mind is the 2004 Brad Pitt film, if not the ancient Homeric epic, the Iliad, […]\nThe post Mapping Troy’s Luwian Context appeared first on Biblical Archaeology Society.",
-      "url": "https://www.biblicalarchaeology.org/daily/ancient-cultures/ancient-near-eastern-world/mapping-troys-luwian-context/"
-    },
-    {
-      "category": "Biblical Studies",
-      "title": "When Was the Bible Written?",
-      "source": "Biblical Archaeology Society",
-      "date": "Thu, 26 Nov 2026 12:00:55 +0000",
-      "summary": "Also known as the Old Testament, the Hebrew Bible was composed over a long span of time. Numerous opinions exist as to when the earliest […]\nThe post When Was the Bible Written? appeared first on Biblical Archaeology Society.",
-      "url": "https://www.biblicalarchaeology.org/daily/ancient-cultures/ancient-israel/when-was-the-bible-written/"
     },
     {
       "category": "Theology",
@@ -227,36 +267,12 @@
       "url": "https://www.9marks.org/article/does-your-preaching-have-the-tincture-of-christ-in-it/?utm_source=rss&utm_medium=rss&utm_campaign=does-your-preaching-have-the-tincture-of-christ-in-it"
     },
     {
-      "category": "AI",
-      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-      "source": "OpenAI News",
-      "date": "Tue, 24 Nov 2026 13:00:00 GMT",
-      "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
-      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities"
-    },
-    {
-      "category": "AI",
-      "title": "Searching for distant planets with Astra",
-      "source": "OpenAI News",
-      "date": "Tue, 24 Nov 2026 11:00:00 GMT",
-      "summary": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
-      "url": "https://openai.com/index/searching-for-distant-planets-with-astra"
-    },
-    {
       "category": "History",
       "title": "Richard Oswald—War Advisor and Treaty Negotiator",
       "source": "Journal of the American Revolution",
       "date": "Tue, 24 Nov 2026 09:00:24 +0000",
       "summary": "By 1782, the American Revolution was reaching the point where negotiations needed to begin between the weary combatants. To this end, the Americans assembled their A-Team. They started with Benjamin Franklin and shortly thereafter added John Jay and John Adams, with Henry Laurens, recently released from imprisonment in the Tower of London, arriving the day […]\nThe post Richard Oswald—War Advisor and Treaty Negotiator appeared first on Journal of the American Revolution.",
       "url": "https://allthingsliberty.com/2026/11/richard-oswald-war-advisor-and-treaty-negotiator/"
-    },
-    {
-      "category": "AI",
-      "title": "How Intentful uses dots to make more time for growth",
-      "source": "OpenAI News",
-      "date": "Tue, 24 Nov 2026 00:00:00 GMT",
-      "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
-      "url": "https://openai.com/business/customer-stories/intentful-dots"
     },
     {
       "category": "History",
@@ -267,28 +283,12 @@
       "url": "https://allthingsliberty.com/2026/11/john-adams-thomas-jefferson-and-the-founding-of-america/"
     },
     {
-      "category": "History",
-      "title": "The Americans Who Reached Mobile Too Late",
-      "source": "Journal of the American Revolution",
-      "date": "Thu, 19 Nov 2026 01:00:42 +0000",
-      "summary": "At ten o’clock on the morning of March 14, 1780, the British garrison of Fort Charlotte marched out with drums beating and surrendered Mobile to Spain. Bernardo de Gálvez, the governor of Spanish Louisiana, led his troops into the fort, raised Spanish colors and began the inventories that turned conquest into possession. Only then did […]\nThe post The Americans Who Reached Mobile Too Late appeared first on Journal of the American Revolution.",
-      "url": "https://allthingsliberty.com/2026/11/the-americans-who-reached-mobile-too-late/"
-    },
-    {
       "category": "Theology",
       "title": "The Word Creates the People: A Biblical Theology of God’s Word for the Life of the Church",
       "source": "9Marks",
       "date": "Wed, 18 Nov 2026 19:49:58 +0000",
       "summary": "The gathered church, then, isn’t just important at the start of the Christian life; it remains essential to our ongoing discipleship. Week by week, our earthly gatherings reflect the heavenly reality we’re being prepared for.\nThe post The Word Creates the People: A Biblical Theology of God’s Word for the Life of the Church appeared first on 9Marks.",
       "url": "https://www.9marks.org/article/the-word-creates-the-people-a-biblical-theology-of-gods-word-for-the-life-of-the-church/?utm_source=rss&utm_medium=rss&utm_campaign=the-word-creates-the-people-a-biblical-theology-of-gods-word-for-the-life-of-the-church"
-    },
-    {
-      "category": "Theology",
-      "title": "You Can’t Make It Happen: The Spirit and the Doctrine of Conversion",
-      "source": "9Marks",
-      "date": "Mon, 16 Nov 2026 02:56:20 +0000",
-      "summary": "The divine aid necessary to overcome this stubborn hostility to divine grace comes from the Holy Spirit: he prompts repentance.\nThe post You Can’t Make It Happen: The Spirit and the Doctrine of Conversion appeared first on 9Marks.",
-      "url": "https://www.9marks.org/article/you-cant-make-it-happen-the-spirit-and-the-doctrine-of-conversion/?utm_source=rss&utm_medium=rss&utm_campaign=you-cant-make-it-happen-the-spirit-and-the-doctrine-of-conversion"
     },
     {
       "category": "History",
