@@ -1,166 +1,246 @@
 {
-  "lastUpdated": "2026-12-02T07:26:46.693Z",
-  "articleCount": 36,
+  "lastUpdated": "2026-12-03T12:10:43.555Z",
+  "articleCount": 39,
   "articles": [
     {
-      "category": "Space",
-      "title": " Watch live: Europe unveils Gaia space telescope's largest 'goldmine of cosmic data' today ",
-      "source": " Latest from Space.com ",
-      "date": "Wed, 02 Dec 2026 05:05:00 +0000",
-      "summary": "While the European Space Agency's Gaia star-mapping mission ceased in 2025, science continues with its largest-ever science release on Dec. 2.",
-      "url": "https://www.space.com/astronomy/watch-live-europe-unveils-gaia-space-telescopes-largest-goldmine-of-cosmic-data-today"
-    },
-    {
-      "category": "Theology",
-      "title": "Lessons from a Life in Leadership (with Bob Doll)",
-      "source": "The Gospel Coalition",
-      "date": "Wed, 02 Dec 2026 05:04:18 +0000",
-      "summary": "Bob Doll has held top leadership positions at Merrill Lynch, BlackRock, and now Crossmark. He shares how he’s come to see that Sunday and Monday aren’t separate worlds and why that makes all the difference.",
-      "url": "https://www.thegospelcoalition.org/podcasts/your-corner-of-the-world/lessons-life-leadership/"
-    },
-    {
-      "category": "Theology",
-      "title": "Christian College, Trade School, or a Combination?",
-      "source": "The Gospel Coalition",
-      "date": "Wed, 02 Dec 2026 05:03:00 +0000",
-      "summary": "Christians see service as more than a word that precedes ‘technician.’",
-      "url": "https://www.thegospelcoalition.org/article/christian-college-trade-school/"
+      "category": "Science",
+      "title": "'Tis the season for tricky conversations: Make CIVIL D your holiday mantra",
+      "source": "Phys.org - latest science and technology news stories",
+      "date": "Thu, 03 Dec 2026 07:00:03 EST",
+      "summary": "It's the most wonderful time of the year. But bringing family members together over the holidays can come with a side dish of misunderstandings, apprehension and hurt feelings, especially if loved ones clash over politics, football teams or even who deserves the last slice of pie.",
+      "url": "https://phys.org/news/2026-12-tis-season-tricky-conversations-civil.html"
     },
     {
       "category": "Science",
-      "title": "Climate change could make your cup of coffee taste less good",
+      "title": "Physicists transfer the angular momentum of light to a superconductor",
       "source": "Phys.org - latest science and technology news stories",
-      "date": "Wed, 02 Dec 2026 00:00:01 EST",
-      "summary": "The consensus among climate scientists is that limiting human-caused global warming to 1.5°C is no longer feasible, at least in the short term. Climate change is slated to affect many aspects of our daily lives, even the most unexpected. For example, it could worsen the taste of your daily cup of joe, according to a study in Frontiers in Plant Science.",
-      "url": "https://phys.org/news/2026-12-climate-cup-coffee-good.html"
-    },
-    {
-      "category": "Theology",
-      "title": "AI Shouldn’t Be Your Congregation’s Go-To for Spiritual Formation",
-      "source": "The Gospel Coalition",
-      "date": "Wed, 02 Dec 2026 05:00:00 +0000",
-      "summary": "The Holy Spirit isn’t as powerfully present when someone searches ChatGPT as he is when that person gathers with other Christians.",
-      "url": "https://www.thegospelcoalition.org/article/ai-spiritual-formation/"
+      "date": "Thu, 03 Dec 2026 06:40:01 EST",
+      "summary": "Beams of light with a twisting wave pattern can carry orbital angular momentum, a property linked to a physical system's rotational motion. This property could potentially influence matter and alter its underlying characteristics.",
+      "url": "https://phys.org/news/2026-12-physicists-angular-momentum-superconductor.html"
     },
     {
       "category": "Science",
-      "title": "Scrubbing bubbles: A review of sonolysis of CCl₄ in water and its applications to water treatment",
+      "title": "Greek astronaut shoots for the stars with first space foray",
       "source": "Phys.org - latest science and technology news stories",
-      "date": "Tue, 01 Dec 2026 23:00:01 EST",
-      "summary": "Researchers have investigated sonochemical degradation as a technique that uses sound waves to treat water containing hazardous organic pollutants. The team, from Osaka Metropolitan University reviewed the fundamental reactions involved in the sonolysis of carbon tetrachloride (CCl₄) in water from the perspectives of I⁻ oxidation in the presence of CCl₄, CCl₄ degradation, degradation of hazardous organic compounds in the presence of CCl₄, and reductive degradation of CCl₄.",
-      "url": "https://phys.org/news/2026-12-sonolysis-ccl-applications-treatment.html"
-    },
-    {
-      "category": "AI",
-      "title": "Cognitive Surrender – Addyosmani.com",
-      "source": "Hacker News: Front Page",
-      "date": "Wed, 02 Dec 2026 03:58:22 +0000",
-      "summary": "Article URL: https://addyosmani.com/blog/cognitive-surrender/\nComments URL: https://news.ycombinator.com/item?id=50724820\nPoints: 70\n# Comments: 41",
-      "url": "https://addyosmani.com/blog/cognitive-surrender/"
-    },
-    {
-      "category": "AI",
-      "title": "TinyGo 0.45.0 Released",
-      "source": "Hacker News: Front Page",
-      "date": "Wed, 02 Dec 2026 03:49:59 +0000",
-      "summary": "Article URL: https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0\nComments URL: https://news.ycombinator.com/item?id=50724771\nPoints: 91\n# Comments: 10",
-      "url": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0"
-    },
-    {
-      "category": "Science",
-      "title": "Carbon pricing: A new market signal for vessel valuation",
-      "source": "Phys.org - latest science and technology news stories",
-      "date": "Tue, 01 Dec 2026 22:00:04 EST",
-      "summary": "As carbon regulations on international shipping tighten, the economic value of energy-efficient vessels is attracting renewed attention. Technologies that reduce carbon emissions can do more than help shipowners comply with environmental regulations: They may also enhance the market value of their vessels. Ships require substantial capital investment and remain in service for decades, making vessel purchases and newbuilding orders major long-term commitments. Eco-vessels generally cost more to acquire than conventional ships, so an important question is whether investment in cleaner technologies can yield not only lower operating costs but also higher resale values.",
-      "url": "https://phys.org/news/2026-12-carbon-pricing-vessel-valuation.html"
-    },
-    {
-      "category": "AI",
-      "title": "OpenMono: The open-source mono font",
-      "source": "Hacker News: Front Page",
-      "date": "Wed, 02 Dec 2026 02:50:06 +0000",
-      "summary": "Article URL: https://openmono.com/\nComments URL: https://news.ycombinator.com/item?id=50724381\nPoints: 108\n# Comments: 32",
-      "url": "https://openmono.com/"
-    },
-    {
-      "category": "AI",
-      "title": "FAA's root cause analysis of nationwide ground stop may neglect bigger problem",
-      "source": "Ars Technica",
-      "date": "Tue, 01 Dec 2026 22:51:08 +0000",
-      "summary": "The FAA head flagged a tech issue without committing to a better process.",
-      "url": "https://arstechnica.com/gadgets/2026/12/us-plan-to-fix-root-cause-of-air-traffic-ground-stop-misses-need-for-oversight/"
+      "date": "Thu, 03 Dec 2026 06:00:01 EST",
+      "summary": "When he was little, the man destined to become Greece's first astronaut would ask his parents to wake him at night so he wouldn't miss shooting stars over the family home.",
+      "url": "https://phys.org/news/2026-12-greek-astronaut-stars-space-foray.html"
     },
     {
       "category": "Space",
-      "title": " Robert Pattinson is the new James Bond, and we think it's high time that 007 went back to space with a 'Moonraker' reboot ",
+      "title": " NASA's Europa Clipper slingshots around Earth today on its way to the Jupiter system ",
       "source": " Latest from Space.com ",
-      "date": "Tue, 01 Dec 2026 22:00:00 +0000",
-      "summary": "The name's Raker. Moonraker.",
-      "url": "https://www.space.com/entertainment/space-movies-shows/robert-pattinson-is-the-new-james-bond-and-we-think-its-high-time-that-007-went-back-to-space-with-a-moonraker-reboot"
-    },
-    {
-      "category": "Science",
-      "title": " 3,600-year-old skeleton with arrowhead lodged in ribs is a 'highly remarkable and rare' Bronze Age burial, archaeologists say ",
-      "source": " Latest from Live Science ",
-      "date": "Tue, 01 Dec 2026 21:42:57 +0000",
-      "summary": "Archaeologists have unearthed a rare Bronze Age burial of a man who likely died from the arrowhead still embedded in his chest.",
-      "url": "https://www.livescience.com/archaeology/3-600-year-old-skeleton-with-arrowhead-lodged-in-ribs-is-a-highly-remarkable-and-rare-bronze-age-burial-archaeologists-say"
+      "date": "Thu, 03 Dec 2026 11:00:00 +0000",
+      "summary": "Europa Clipper will fly by Earth on Thursday (Dec. 3) and test out its instruments ahead of its historic arrival at Jupiter’s moon.",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/nasas-europa-clipper-slingshots-around-earth-today-on-its-way-to-the-jupiter-system"
     },
     {
       "category": "AI",
-      "title": "German company sets its sights on super heavy rocket after historic launch",
+      "title": "Amazon just broke its own record for the largest launch contract in history",
       "source": "Ars Technica",
-      "date": "Tue, 01 Dec 2026 21:21:33 +0000",
-      "summary": "European VC firms must break free of restraints for Isar's Spectrum Super Heavy to reach the launch pad.",
-      "url": "https://arstechnica.com/space/2026/12/germanys-isar-aerospace-unveils-plan-for-europes-first-super-heavy-rocket/"
-    },
-    {
-      "category": "Science",
-      "title": " New tumor-freezing procedure may be as effective as surgery for early breast cancer ",
-      "source": " Latest from Live Science ",
-      "date": "Tue, 01 Dec 2026 21:20:00 +0000",
-      "summary": "A late-stage trial is still underway, but early results suggest that a procedure called cryoablation can help some breast-cancer patients avoid surgery.",
-      "url": "https://www.livescience.com/health/cancer/new-tumor-freezing-procedure-may-be-as-effective-as-surgery-for-early-breast-cancer"
+      "date": "Thu, 03 Dec 2026 10:31:08 +0000",
+      "summary": "Blue Origin will supplant United Launch Alliance as Amazon Leo's leading launch provider.",
+      "url": "https://arstechnica.com/space/2026/12/amazon-just-broke-its-own-record-for-the-largest-launch-contract-in-history/"
     },
     {
       "category": "AI",
-      "title": "Xerox printers’ QR codes send UK users to Chinese porn",
-      "source": "Ars Technica",
-      "date": "Tue, 01 Dec 2026 21:10:04 +0000",
-      "summary": "Xerox is making new QR code stickers for the affected devices in the UK.",
-      "url": "https://arstechnica.com/gadgets/2026/12/xerox-printers-qr-codes-send-uk-users-to-chinese-porn/"
-    },
-    {
-      "category": "Space",
-      "title": " The heart of Starmind: NVIDIA announces new computing platform for SpaceX AI satellites ",
-      "source": " Latest from Space.com ",
-      "date": "Tue, 01 Dec 2026 21:00:00 +0000",
-      "summary": "NVIDIA just unveiled a new orbital-compute platform, which will be integrated into SpaceX's Starmind satellites and, potentially, other AI spacecraft as well.",
-      "url": "https://www.space.com/space-exploration/satellites/the-heart-of-starmind-nvidia-announces-new-computing-platform-for-spacex-ai-satellites"
+      "title": "Free weekly UK online supermarket shelf-price index (CC BY 4.0 CSV)",
+      "source": "Hacker News: Front Page",
+      "date": "Thu, 03 Dec 2026 10:23:15 +0000",
+      "summary": "Article URL: https://data.yappman.com/shelf-price-index/\nComments URL: https://news.ycombinator.com/item?id=50743564\nPoints: 26\n# Comments: 14",
+      "url": "https://data.yappman.com/shelf-price-index/"
     },
     {
       "category": "Science",
-      "title": " Alexander the Great's tomb complex has been found in Alexandria, archaeologist claims ",
-      "source": " Latest from Live Science ",
-      "date": "Tue, 01 Dec 2026 18:44:53 +0000",
-      "summary": "An archaeologist in Egypt claims to have found the burial complex of Alexander the Great, but others want to see more evidence.",
-      "url": "https://www.livescience.com/archaeology/ancient-egyptians/alexander-the-greats-tomb-complex-has-been-found-in-alexandria-archaeologist-claims"
-    },
-    {
-      "category": "AI",
-      "title": "OpenAI and AWS expand partnership at re:Invent",
-      "source": "OpenAI News",
-      "date": "Tue, 01 Dec 2026 16:30:00 GMT",
-      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
-      "url": "https://openai.com/index/openai-aws-reinvent-2026"
-    },
-    {
-      "category": "Science",
-      "title": "A star exploded nearly 850 years ago but somehow survived",
+      "title": "Astronomers discover a triple-star system that should not exist just 28 light-years away",
       "source": "All Top News -- ScienceDaily",
-      "date": "Tue, 01 Dec 2026 08:26:31 EST",
-      "summary": "Astronomers have captured the most detailed view yet of a mysterious supernova remnant created by a stellar explosion witnessed in 1181. Its spectacular, firework-like streaks are actually chains of enormous gas knots resembling pearls on a string, each spanning several times the width of our solar system’s planetary region. A surviving “zombie star” sits almost perfectly at its center, providing intriguing clues about the rare explosion.",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261130004243.htm"
+      "date": "Thu, 03 Dec 2026 04:34:08 EST",
+      "summary": "Astronomers hunting for exoplanets have discovered a bizarre triple-star system just 28 light-years from Earth that seemingly should not exist. The system contains two dead stars and a red dwarf that somehow survived the dramatic transformation of its closest stellar companion. Its unexpected orbital arrangement challenges existing theories of stellar evolution.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130075004.htm"
+    },
+    {
+      "category": "AI",
+      "title": "Anatomy of an AI Kill Chain",
+      "source": "Hacker News: Front Page",
+      "date": "Thu, 03 Dec 2026 08:18:38 +0000",
+      "summary": "Article URL: https://ai-killchain.airwars.org\nComments URL: https://news.ycombinator.com/item?id=50742477\nPoints: 233\n# Comments: 144",
+      "url": "https://ai-killchain.airwars.org"
+    },
+    {
+      "category": "AI",
+      "title": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",
+      "source": "Hacker News: Front Page",
+      "date": "Thu, 03 Dec 2026 08:07:51 +0000",
+      "summary": "Article URL: https://github.com/welcome-to-the-sunny-side/misa77/tree/main\nComments URL: https://news.ycombinator.com/item?id=50742379\nPoints: 85\n# Comments: 18",
+      "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main"
+    },
+    {
+      "category": "Space",
+      "title": "Curiosity Blog, Sols 5084–5090: A Thanksgiving Plan Overflowing With Great Science",
+      "source": "NASA",
+      "date": "Thu, 03 Dec 2026 07:56:43 +0000",
+      "summary": "Written by Catherine O’Connell-Cooper, Research Scientist, APXS Strategic Planner and Payload Uplink/Downlink Lead, University New Brunswick, NB, Canada Earth planning date: Monday, Nov. 23, 2026 This Thursday, our American colleagues will celebrate Thanksgiving, a chance to stop, relax with friends and family, and to give thanks for the year so far. The MSL team certainly […]",
+      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5084-5090-a-thanksgiving-plan-overflowing-with-great-science/"
+    },
+    {
+      "category": "Space",
+      "title": "Curiosity Blog, Sols 5077-5083: Investigating the Layers",
+      "source": "NASA",
+      "date": "Thu, 03 Dec 2026 07:12:31 +0000",
+      "summary": "Written by Amelie Roberts, Research Scientist at Johns Hopkins University  Earth planning date: Friday, Nov. 19, 2026 This week, Curiosity dedicated a large portion of its dedicated science time to image these beautifully striped buttes towering hundreds of meters above the rover. Our observations included a 360-degree Mastcam panorama providing broader context of the buttes […]",
+      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5077-5083-investigating-the-layers/"
+    },
+    {
+      "category": "Space",
+      "title": "APOD: 2026 December 3 – The Dragon’s Egg",
+      "source": "NASA",
+      "date": "Thu, 03 Dec 2026 05:05:00 +0000",
+      "summary": "APOD Science APOD APOD: 2026 December 3 – The… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. The Dragon’s […]",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-3-the-dragons-egg/"
+    },
+    {
+      "category": "Theology",
+      "title": "You Can Trust the Gospels",
+      "source": "The Gospel Coalition",
+      "date": "Thu, 03 Dec 2026 05:02:00 +0000",
+      "summary": "Craig Keener has written an accessible yet insightful new volume on why we can trust the Gospels, designed specifically for the nonspecialist.",
+      "url": "https://www.thegospelcoalition.org/reviews/gospels-reliable-history/"
+    },
+    {
+      "category": "Theology",
+      "title": "Pastors, Mobilize Your Church for Homebound Ministry",
+      "source": "The Gospel Coalition",
+      "date": "Thu, 03 Dec 2026 05:00:00 +0000",
+      "summary": "When homebound members can’t gather with the church, we can commit to gathering with them.",
+      "url": "https://www.thegospelcoalition.org/article/homebound-ministry/"
+    },
+    {
+      "category": "Theology",
+      "title": "How to Become a Doomsday Prepper for Your Neighbors",
+      "source": "The Gospel Coalition",
+      "date": "Thu, 03 Dec 2026 05:00:00 +0000",
+      "summary": "Christians should be among the best-prepared and least-panicked people in an increasingly uncertain world.",
+      "url": "https://www.thegospelcoalition.org/article/become-doomsday-prepper-neighbors/"
+    },
+    {
+      "category": "AI",
+      "title": "Here's what we know about China's recent test of a space weapon",
+      "source": "Ars Technica",
+      "date": "Thu, 03 Dec 2026 00:54:35 +0000",
+      "summary": "The test unfolded several hundred miles above Earth in late October.",
+      "url": "https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/"
+    },
+    {
+      "category": "Theology",
+      "title": "How Church Administration Serves the Church’s Spiritual Health",
+      "source": "9Marks",
+      "date": "Wed, 02 Dec 2026 22:33:32 +0000",
+      "summary": "Next time you want to mentally check out at the thought of church administration, remember its quiet but essential role in strengthening the church’s health. It serves the very things that give the church life.\nThe post How Church Administration Serves the Church’s Spiritual Health appeared first on 9Marks.",
+      "url": "https://www.9marks.org/article/how-church-administration-serves-the-churchs-spiritual-health/?utm_source=rss&utm_medium=rss&utm_campaign=how-church-administration-serves-the-churchs-spiritual-health"
+    },
+    {
+      "category": "AI",
+      "title": "Our 24 favorite Michael Caine performances",
+      "source": "Ars Technica",
+      "date": "Wed, 02 Dec 2026 21:59:12 +0000",
+      "summary": "The beloved actor and two-time Oscar winner died at the age of 93.",
+      "url": "https://arstechnica.com/features/2026/12/our-24-favorite-michael-caine-performances/"
+    },
+    {
+      "category": "Science",
+      "title": " 1,000-year-old 'magic' bowls discovered in Israel are covered with pseudo-Arabic writing meant to ward off the evil eye ",
+      "source": " Latest from Live Science ",
+      "date": "Wed, 02 Dec 2026 21:26:21 +0000",
+      "summary": "Two 1,000-year-old \"magic\" bowls were found in the ruins of a spacious Islamic-period home in Israel. They were likely meant to ward off the evil eye.",
+      "url": "https://www.livescience.com/archaeology/middle-east/1-000-year-old-magic-bowls-discovered-in-israel-are-covered-with-pseudo-arabic-writing-meant-to-ward-off-the-evil-eye"
+    },
+    {
+      "category": "Space",
+      "title": " Apple TV's 'Fraggle Rock: A Holiday Gift' has the Fraggles exploring NASA's Kennedy Space Center (video) ",
+      "source": " Latest from Space.com ",
+      "date": "Wed, 02 Dec 2026 21:00:00 +0000",
+      "summary": "'I am enjoying my travels in outer space, dazzling new friends with my natural charisma'",
+      "url": "https://www.space.com/entertainment/space-movies-shows/apple-tvs-fraggle-rock-a-holiday-gift-has-the-fraggles-exploring-nasas-kennedy-space-center-video"
+    },
+    {
+      "category": "Space",
+      "title": " Dark energy may emerge from the same force that holds the universe together ",
+      "source": " Latest from Space.com ",
+      "date": "Wed, 02 Dec 2026 20:00:00 +0000",
+      "summary": "For decades, scientists have hunted new physics to explain dark energy, the mysterious force driving the universe's accelerated expansion, but the answer could have been under their noses the whole time.",
+      "url": "https://www.space.com/astronomy/dark-universe/dark-energy-may-emerge-from-the-same-force-that-holds-the-universe-together"
+    },
+    {
+      "category": "AI",
+      "title": "The demand for frontier intelligence",
+      "source": "OpenAI News",
+      "date": "Wed, 02 Dec 2026 20:00:00 GMT",
+      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence"
+    },
+    {
+      "category": "AI",
+      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "source": "OpenAI News",
+      "date": "Wed, 02 Dec 2026 20:00:00 GMT",
+      "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+      "url": "https://openai.com/business/customer-stories/leave-a-nest"
+    },
+    {
+      "category": "History",
+      "title": "Philip Mazzei and the American Revolution—Virginia’s Agent in Europe",
+      "source": "Journal of the American Revolution",
+      "date": "Wed, 02 Dec 2026 19:19:27 +0000",
+      "summary": "Upon establishing himself in Nantes in 1779 as Virginia’s agent in Europe, Philip Mazzei’s first step was to open correspondence with Virginia, particularly with Thomas Jefferson. He explained that, lacking official documentation—having disposed of his papers at the time of his capture by the British, with no duplicates yet forwarded from Virginia—he was unable to […]\nThe post Philip Mazzei and the American Revolution—Virginia’s Agent in Europe appeared first on Journal of the American Revolution.",
+      "url": "https://allthingsliberty.com/2026/12/philip-mazzei-and-the-american-revolution-virginias-agent-in-europe/"
+    },
+    {
+      "category": "Science",
+      "title": " Gaia spacecraft reveals largest-ever map of the Milky Way, charting billions of stars, planets and black holes ",
+      "source": " Latest from Live Science ",
+      "date": "Wed, 02 Dec 2026 18:59:43 +0000",
+      "summary": "The European Space Agency's Gaia spacecraft is changing our view of the Milky Way. Its latest data release, charting 2.8 billion stars, is its greatest work yet.",
+      "url": "https://www.livescience.com/space/astronomy/gaia-spacecrafts-largest-ever-map-of-the-milky-way-reveals-billions-of-stars-planets-and-black-holes-never-seen-before"
+    },
+    {
+      "category": "Science",
+      "title": " 23,000-year-old skeleton of woman found in France reveals genetic ties with Siberians — and Neanderthals ",
+      "source": " Latest from Live Science ",
+      "date": "Wed, 02 Dec 2026 16:00:00 +0000",
+      "summary": "A study of six ice age skeletons from France shows that people were both more connected and more isolated than previously thought.",
+      "url": "https://www.livescience.com/archaeology/human-evolution/23-000-year-old-skeleton-of-woman-found-in-france-reveals-genetic-ties-with-siberians-and-neanderthals"
+    },
+    {
+      "category": "Biblical Studies",
+      "title": "Getting “Canceled” in Ancient Rome",
+      "source": "Biblical Archaeology Society",
+      "date": "Wed, 02 Dec 2026 11:45:34 +0000",
+      "summary": "“Cancel Culture” is a term familiar to most of us. Stories of public figures losing jobs, platforms, and reputations after falling afoul of the prevailing […]\nThe post Getting “Canceled” in Ancient Rome appeared first on Biblical Archaeology Society.",
+      "url": "https://www.biblicalarchaeology.org/daily/ancient-cultures/ancient-rome/getting-canceled-in-ancient-rome/"
+    },
+    {
+      "category": "Biblical Studies",
+      "title": "Back to Ugarit",
+      "source": "Biblical Archaeology Society",
+      "date": "Wed, 02 Dec 2026 11:00:22 +0000",
+      "summary": "After nearly a decade and a half, archaeologists have returned to northwestern Syria, digging in the shadow of the important Late Bronze Age (c. 1550–1200 […]\nThe post Back to Ugarit appeared first on Biblical Archaeology Society.",
+      "url": "https://www.biblicalarchaeology.org/daily/ancient-cultures/ancient-near-eastern-world/back-to-ugarit/"
+    },
+    {
+      "category": "Science",
+      "title": "Scientists grow potatoes in simulated Moon soil with remarkable results",
+      "source": "All Top News -- ScienceDaily",
+      "date": "Tue, 01 Dec 2026 22:25:23 EST",
+      "summary": "Future astronauts could grow their own potatoes on the Moon using little more than lunar soil and recycled organic waste. NASA-funded researchers discovered that adding 30% vermicompost to simulated lunar soil allowed potatoes to grow just as successfully as those cultivated in Earth soil. The potatoes maintained their nutritional quality and showed no significant increase in naturally occurring toxins.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm"
+    },
+    {
+      "category": "AI",
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "source": "OpenAI News",
+      "date": "Wed, 02 Dec 2026 01:05:00 GMT",
+      "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership"
     },
     {
       "category": "Science",
@@ -177,14 +257,6 @@
       "date": "Tue, 01 Dec 2026 12:00:58 +0000",
       "summary": "With a commercial empire that lasted a millennium, the Phoenicians were major players in the ancient Mediterranean world. Spreading their culture and goods, they came into contact with many different groups, but their relationship with the Israelites was distinct. \nThe post Who Were the Phoenicians? appeared first on Biblical Archaeology Society.",
       "url": "https://www.biblicalarchaeology.org/daily/ancient-cultures/ancient-near-eastern-world/who-were-the-phoenicians/"
-    },
-    {
-      "category": "Biblical Studies",
-      "title": "Madaba: The World’s Oldest Holy Land Map",
-      "source": "Biblical Archaeology Society",
-      "date": "Tue, 01 Dec 2026 12:00:51 +0000",
-      "summary": "In 1884, the local community in Madaba, Jordan, made an incredible discovery, the oldest Holy Land map in the world. The now-famous Madaba Map, however, […]\nThe post Madaba: The World’s Oldest Holy Land Map appeared first on Biblical Archaeology Society.",
-      "url": "https://www.biblicalarchaeology.org/daily/biblical-artifacts/artifacts-and-the-bible/madaba-the-worlds-oldest-holy-land-map/"
     },
     {
       "category": "History",
@@ -211,60 +283,12 @@
       "url": "https://allthingsliberty.com/2026/11/the-american-revolution-on-the-jersey-shore/"
     },
     {
-      "category": "Science",
-      "title": "600 years of collective happiness research points to one surprisingly simple secret",
-      "source": "All Top News -- ScienceDaily",
-      "date": "Mon, 30 Nov 2026 07:25:06 EST",
-      "summary": "Drawing on 600 years of collective research, leading happiness scientists have identified strong personal relationships as one of the most powerful ingredients of a happy life. Their findings suggest that happiness can be cultivated through meaningful activities, gratitude, generosity, and conscious everyday choices.",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261130004241.htm"
-    },
-    {
-      "category": "Biblical Studies",
-      "title": "Burial Chamber and Tunnels Found Under Hagia Sophia",
-      "source": "Biblical Archaeology Society",
-      "date": "Mon, 30 Nov 2026 11:45:08 +0000",
-      "summary": "The Hagia Sophia (Greek for “Holy Wisdom”) is famous for its layered history, unique construction, art, and location in Istanbul, where “east” meets “west.” Following […]\nThe post Burial Chamber and Tunnels Found Under Hagia Sophia appeared first on Biblical Archaeology Society.",
-      "url": "https://www.biblicalarchaeology.org/daily/burial-chamber-and-tunnels-found-under-hagia-sophia/"
-    },
-    {
-      "category": "AI",
-      "title": "Netomi unlocks the agentic web for the enterprise",
-      "source": "OpenAI News",
-      "date": "Mon, 30 Nov 2026 08:00:00 GMT",
-      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
-      "url": "https://openai.com/business/customer-stories/netomi-2026"
-    },
-    {
-      "category": "AI",
-      "title": "People must remain in control of the future",
-      "source": "OpenAI News",
-      "date": "Mon, 30 Nov 2026 00:00:00 GMT",
-      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
-      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future"
-    },
-    {
       "category": "Theology",
       "title": "Does Your Preaching Have the Tincture of Christ in It?",
       "source": "9Marks",
       "date": "Wed, 25 Nov 2026 06:15:52 +0000",
       "summary": "We want the tincture of Jesus Christ to diffuse throughout the whole of our preaching.\nThe post Does Your Preaching Have the Tincture of Christ in It? appeared first on 9Marks.",
       "url": "https://www.9marks.org/article/does-your-preaching-have-the-tincture-of-christ-in-it/?utm_source=rss&utm_medium=rss&utm_campaign=does-your-preaching-have-the-tincture-of-christ-in-it"
-    },
-    {
-      "category": "History",
-      "title": "Richard Oswald—War Advisor and Treaty Negotiator",
-      "source": "Journal of the American Revolution",
-      "date": "Tue, 24 Nov 2026 09:00:24 +0000",
-      "summary": "By 1782, the American Revolution was reaching the point where negotiations needed to begin between the weary combatants. To this end, the Americans assembled their A-Team. They started with Benjamin Franklin and shortly thereafter added John Jay and John Adams, with Henry Laurens, recently released from imprisonment in the Tower of London, arriving the day […]\nThe post Richard Oswald—War Advisor and Treaty Negotiator appeared first on Journal of the American Revolution.",
-      "url": "https://allthingsliberty.com/2026/11/richard-oswald-war-advisor-and-treaty-negotiator/"
-    },
-    {
-      "category": "Theology",
-      "title": "The Word Creates the People: A Biblical Theology of God’s Word for the Life of the Church",
-      "source": "9Marks",
-      "date": "Wed, 18 Nov 2026 19:49:58 +0000",
-      "summary": "The gathered church, then, isn’t just important at the start of the Christian life; it remains essential to our ongoing discipleship. Week by week, our earthly gatherings reflect the heavenly reality we’re being prepared for.\nThe post The Word Creates the People: A Biblical Theology of God’s Word for the Life of the Church appeared first on 9Marks.",
-      "url": "https://www.9marks.org/article/the-word-creates-the-people-a-biblical-theology-of-gods-word-for-the-life-of-the-church/?utm_source=rss&utm_medium=rss&utm_campaign=the-word-creates-the-people-a-biblical-theology-of-gods-word-for-the-life-of-the-church"
     },
     {
       "category": "History",
