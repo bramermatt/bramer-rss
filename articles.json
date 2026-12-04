@@ -1,22 +1,174 @@
 {
-  "lastUpdated": "2026-12-04T08:49:10.442Z",
+  "lastUpdated": "2026-12-04T18:35:10.713Z",
   "articleCount": 39,
   "articles": [
     {
       "category": "Science",
-      "title": "New calculations overturn a 50-year-old assumption about how sensors measure chemical concentrations",
+      "title": "First known recording of a deep-sea anglerfish feeding reveals how it devours its prey",
       "source": "Phys.org - latest science and technology news stories",
-      "date": "Fri, 04 Dec 2026 03:40:01 EST",
-      "summary": "While preparing his lecture notes, Farshid Jafarpour stumbled upon something he had long taken for granted. But this time, he began to question it. He soon realized that an assumption he had been teaching his students was wrong. He waited until the end of the semester, put his findings on paper and submitted his calculations just two weeks later. The results suggest that physicists may have been teaching something fundamentally wrong for nearly half a century. His paper is published in Physical Review Letters.",
-      "url": "https://phys.org/news/2026-12-overturn-year-assumption-sensors-chemical.html"
+      "date": "Fri, 04 Dec 2026 13:30:03 EST",
+      "summary": "Deep-sea anglerfish are canny creatures. Females are ambush predators that use a glowing lure to draw unsuspecting prey within reach of their jaws. But much of what we know about how they catch and swallow their meals comes from studies of their anatomy and the feeding behavior of their shallow-water relatives.",
+      "url": "https://phys.org/news/2026-12-deep-sea-anglerfish-reveals-devours.html"
+    },
+    {
+      "category": "AI",
+      "title": "The European Space Agency is seeking its own human spaceflight program",
+      "source": "Ars Technica",
+      "date": "Fri, 04 Dec 2026 18:27:06 +0000",
+      "summary": "\"There's a huge uncertainty for Europe if we want to continue exploring space with humans.\"",
+      "url": "https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program/"
     },
     {
       "category": "Science",
-      "title": "Random thermal fluctuations can enhance superconductivity, theoretical study finds",
+      "title": "New AI tool can reveal the functions of unknown bacterial proteins",
       "source": "Phys.org - latest science and technology news stories",
-      "date": "Fri, 04 Dec 2026 03:13:10 EST",
-      "summary": "Random thermal fluctuations—the disorderly motion of atoms and molecules—do not necessarily disrupt an ordered quantum state such as superconductivity and may even enhance it. Researchers at Heidelberg University and ETH Zurich (Switzerland) have demonstrated this in a theoretical study published in the journal Physical Review Letters. They found that, under the right conditions, coupling a superconductor to a gas of thermally moving particles can substantially raise the critical temperature at which a material becomes superconducting. The study, conducted at the Institute for Theoretical Physics, explored the potential and limitations of this approach.",
-      "url": "https://phys.org/news/2026-12-random-thermal-fluctuations-superconductivity-theoretical.html"
+      "date": "Fri, 04 Dec 2026 13:20:08 EST",
+      "summary": "Up to 60% of all bacterial proteins have completely unknown functions. This represents a major gap in our knowledge, making it more difficult to understand how bacteria survive, adapt and cause infections.",
+      "url": "https://phys.org/news/2026-12-ai-tool-reveal-functions-unknown.html"
+    },
+    {
+      "category": "Science",
+      "title": "Scientists help member of 500-million-year-old group join the IUCN Red List",
+      "source": "Phys.org - latest science and technology news stories",
+      "date": "Fri, 04 Dec 2026 13:20:04 EST",
+      "summary": "Crinoids—distant relatives of sea urchins, sea cucumbers and starfish—have been a constant feature of our planet for almost 500 million years.",
+      "url": "https://phys.org/news/2026-12-scientists-member-million-year-group.html"
+    },
+    {
+      "category": "Science",
+      "title": " Do you need a measles booster? Experts say some adults should get one. ",
+      "source": " Latest from Live Science ",
+      "date": "Fri, 04 Dec 2026 18:20:00 +0000",
+      "summary": "Experts say that some U.S. adults should consider an additional dose of the measles vaccine in the face of recent outbreaks.",
+      "url": "https://www.livescience.com/health/viruses-infections-disease/do-you-need-a-measles-booster-experts-say-some-adults-should-get-one"
+    },
+    {
+      "category": "Science",
+      "title": " CERN physicists glimpse first evidence of bizarre 'quantum tunneling' events predicted 50 years ago ",
+      "source": " Latest from Live Science ",
+      "date": "Fri, 04 Dec 2026 18:14:36 +0000",
+      "summary": "Physicists at CERN have just found the first experimental evidence that instantons, rare events in which quantum particles can tunnel through space, may really exist.",
+      "url": "https://www.livescience.com/physics-mathematics/particle-physics/cern-physicists-glimpse-first-evidence-of-instantons-bizarre-quantum-tunneling-events-predicted-50-years-ago"
+    },
+    {
+      "category": "AI",
+      "title": "Anthropic's Claude Still Falls for Old Jailbreak Exploits",
+      "source": "Hacker News: Front Page",
+      "date": "Fri, 04 Dec 2026 18:03:19 +0000",
+      "summary": "Article URL: https://spectrum.ieee.org/anthropic-ipo-security\nComments URL: https://news.ycombinator.com/item?id=50764475\nPoints: 39\n# Comments: 5",
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security"
+    },
+    {
+      "category": "AI",
+      "title": "Open Source Volumetric Capture",
+      "source": "Hacker News: Front Page",
+      "date": "Fri, 04 Dec 2026 18:01:59 +0000",
+      "summary": "Article URL: https://ritmps.github.io/chumps/\nComments URL: https://news.ycombinator.com/item?id=50764457\nPoints: 3\n# Comments: 0",
+      "url": "https://ritmps.github.io/chumps/"
+    },
+    {
+      "category": "AI",
+      "title": "Google, Mozilla kicking out P-256 in wake of mystery cryptographic algo weakness",
+      "source": "Hacker News: Front Page",
+      "date": "Fri, 04 Dec 2026 17:59:22 +0000",
+      "summary": "Article URL: https://www.theregister.com/security/2026/12/04/google-mozilla-kicking-out-p-256-in-wake-of-mystery-cryptographic-algo-weakness/5314707\nComments URL: https://news.ycombinator.com/item?id=50764421\nPoints: 11\n# Comments: 1",
+      "url": "https://www.theregister.com/security/2026/12/04/google-mozilla-kicking-out-p-256-in-wake-of-mystery-cryptographic-algo-weakness/5314707"
+    },
+    {
+      "category": "AI",
+      "title": "Robot dogs and drones win DARPA's disaster triage challenge",
+      "source": "Ars Technica",
+      "date": "Fri, 04 Dec 2026 17:37:42 +0000",
+      "summary": "How a university team mixed people and tech to decide who needs treatment fast.",
+      "url": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/"
+    },
+    {
+      "category": "Space",
+      "title": "Artemis III Crew Inspects Orion",
+      "source": "NASA",
+      "date": "Fri, 04 Dec 2026 17:19:39 +0000",
+      "summary": "In this Nov. 17, 2026, photo, NASA astronauts Randy Bresnick (left) and Frank Rubio (middle left), ESA (European Space Agency) astronaut Luca Parmitano (middle right), and NASA astronaut Andre Douglas (right) smile as they inspect an Orion spacecraft window panel. During the Artemis III mission, the crew members will conduct critical rendezvous and docking tests […]",
+      "url": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/"
+    },
+    {
+      "category": "AI",
+      "title": "Research roundup: 6 cool science stories we almost missed",
+      "source": "Ars Technica",
+      "date": "Fri, 04 Dec 2026 17:10:18 +0000",
+      "summary": "Plus: a bull and a donkey find forbidden love, Iron Age king was really a queen, and more.",
+      "url": "https://arstechnica.com/science/2026/12/research-roundup-6-cool-science-stories-we-almost-missed-8/"
+    },
+    {
+      "category": "AI",
+      "title": "Expanding AI access for California’s public servants",
+      "source": "OpenAI News",
+      "date": "Fri, 04 Dec 2026 16:00:00 GMT",
+      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "url": "https://openai.com/index/expanding-ai-access-california-government"
+    },
+    {
+      "category": "Space",
+      "title": " A stolen NASA moon rover wheel ended up for sale on Facebook — and landed a contractor in handcuffs ",
+      "source": " Latest from Space.com ",
+      "date": "Fri, 04 Dec 2026 15:23:43 +0000",
+      "summary": "A former NASA contractor pleaded guilty after a wheel from the NASA VIPER mission was listed on Facebook, according to the U.S. Justice Department.",
+      "url": "https://www.space.com/space-exploration/a-stolen-nasa-moon-rover-wheel-ended-up-for-sale-on-facebook-and-landed-a-contractor-in-handcuffs"
+    },
+    {
+      "category": "Space",
+      "title": "NASA, Italy to Provide Update on Moon Base Plans",
+      "source": "NASA",
+      "date": "Fri, 04 Dec 2026 15:22:27 +0000",
+      "summary": "NASA will participate in Italian Space Day, hosted by the Embassy of Italy in Washington on Tuesday, Dec. 8, to share progress toward a sustained presence on the lunar surface with international and commercial partners. The agency’s delegation, led by NASA Administrator Jared Isaacman, will take part in the following activities during the day (all […]",
+      "url": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/"
+    },
+    {
+      "category": "Space",
+      "title": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
+      "source": "NASA",
+      "date": "Fri, 04 Dec 2026 15:01:22 +0000",
+      "summary": "As NASA prepares for future Artemis missions and a sustained human presence on the Moon, the agency is evaluating new ways to expand the capabilities that keep spacecraft connected to Earth. An analysis of data collected during the Artemis II volunteer tracking campaign shows organizations around the world can successfully track crewed spacecraft traveling beyond […]",
+      "url": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/"
+    },
+    {
+      "category": "Space",
+      "title": " 'Alien Trilogy: Definitive Edition' is bringing the classic 90s sci-fi shooter to modern consoles and PC in 2027 ",
+      "source": " Latest from Space.com ",
+      "date": "Fri, 04 Dec 2026 14:00:00 +0000",
+      "summary": "The retro FPS experts at Nightdive Studios are visiting LV-426 next with a snazzy remaster of 1996's bug hunt.",
+      "url": "https://www.space.com/entertainment/space-games/alien-trilogy-definitive-edition-is-bringing-the-classic-90s-sci-fi-shooter-to-modern-consoles-and-pc-in-2027"
+    },
+    {
+      "category": "Space",
+      "title": " SpaceX launches 4 Earth-observing radar satellites, and 1 mystery spacecraft, to orbit from Florida (video) ",
+      "source": " Latest from Space.com ",
+      "date": "Fri, 04 Dec 2026 13:41:46 +0000",
+      "summary": "SpaceX launched five satellites to orbit from Florida this morning (Dec. 4). Four will study Earth in radar wavelengths, but little is known about the fifth.",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-4-earth-observing-radar-satellites-and-1-mystery-spacecraft-to-orbit-from-florida-video"
+    },
+    {
+      "category": "Biblical Studies",
+      "title": "Antiochus IV Elephant Coin Unearthed in Israel",
+      "source": "Biblical Archaeology Society",
+      "date": "Fri, 04 Dec 2026 11:45:18 +0000",
+      "summary": "The Israel Antiquities Authority (IAA) announced the discovery of a Hellenistic-period farmstead in Ness Ziona in central Israel, where a bronze coin was found that […]\nThe post Antiochus IV Elephant Coin Unearthed in Israel appeared first on Biblical Archaeology Society.",
+      "url": "https://www.biblicalarchaeology.org/daily/archaeology-today/antiochus-iv-elephant-coin-unearthed-in-israel/"
+    },
+    {
+      "category": "Science",
+      "title": " Reed Timmer on 30 years chasing storms, the last frontier of tornado science — and why he wants to ride out the most violent twisters inside a 'flying saucer' ",
+      "source": " Latest from Live Science ",
+      "date": "Fri, 04 Dec 2026 11:16:21 +0000",
+      "summary": "Live Science spoke with America's most famous storm chaser Reed Timmer about his career.",
+      "url": "https://www.livescience.com/planet-earth/weather/reed-timmer-on-30-years-chasing-storms-the-last-frontier-of-tornado-science-and-why-he-wants-to-ride-out-the-most-violent-twisters-inside-a-flying-saucer"
+    },
+    {
+      "category": "Biblical Studies",
+      "title": "Paul, the Superhero",
+      "source": "Biblical Archaeology Society",
+      "date": "Fri, 04 Dec 2026 11:00:01 +0000",
+      "summary": "There are lots of miracles in the Book of Acts. To be fair, we find many “signs and wonders” in other parts of the New […]\nThe post Paul, the Superhero appeared first on Biblical Archaeology Society.",
+      "url": "https://www.biblicalarchaeology.org/daily/people-cultures-in-the-bible/people-in-the-bible/paul-the-superhero/"
     },
     {
       "category": "Science",
@@ -27,44 +179,12 @@
       "url": "https://www.sciencedaily.com/releases/2026/12/261202040430.htm"
     },
     {
-      "category": "AI",
-      "title": "Intellectual Debt After Generative AI",
-      "source": "Hacker News: Front Page",
-      "date": "Fri, 04 Dec 2026 07:24:44 +0000",
-      "summary": "Article URL: https://www.noemamag.com/intellectual-debt-after-generative-ai/\nComments URL: https://news.ycombinator.com/item?id=50757517\nPoints: 50\n# Comments: 13",
-      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/"
-    },
-    {
-      "category": "AI",
-      "title": "Future of Software Is Open Source",
-      "source": "Hacker News: Front Page",
-      "date": "Fri, 04 Dec 2026 06:34:56 +0000",
-      "summary": "Article URL: https://bexx.io/post/future-of-software-is-open-source/\nComments URL: https://news.ycombinator.com/item?id=50757204\nPoints: 33\n# Comments: 15",
-      "url": "https://bexx.io/post/future-of-software-is-open-source/"
-    },
-    {
-      "category": "AI",
-      "title": "Keeping HTTPS Connections Safe in Chrome",
-      "source": "Hacker News: Front Page",
-      "date": "Fri, 04 Dec 2026 05:16:56 +0000",
-      "summary": "Article URL: https://blog.google/security/keeping-https-connections-safe-in-chrome/\nComments URL: https://news.ycombinator.com/item?id=50756729\nPoints: 175\n# Comments: 88",
-      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/"
-    },
-    {
       "category": "Theology",
       "title": "How to Have a Peaceful Holiday Season",
       "source": "The Gospel Coalition",
       "date": "Fri, 04 Dec 2026 05:06:03 +0000",
       "summary": "The Prince of Peace would rule as the rightful heir to David’s throne, but the peace he brings isn’t temporary.",
       "url": "https://www.thegospelcoalition.org/article/how-peaceful-holiday/"
-    },
-    {
-      "category": "Space",
-      "title": "APOD: 2026 December 4 – Northern Mercury from BepiColombo",
-      "source": "NASA",
-      "date": "Fri, 04 Dec 2026 05:05:00 +0000",
-      "summary": "APOD Science APOD APOD: 2026 December 4 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Northern Mercury from […]",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/"
     },
     {
       "category": "Theology",
@@ -83,108 +203,12 @@
       "url": "https://www.thegospelcoalition.org/article/bibles-good-news-hindus/"
     },
     {
-      "category": "Space",
-      "title": "Major Storm Soaks Southern California",
-      "source": "NASA",
-      "date": "Fri, 04 Dec 2026 05:01:00 +0000",
-      "summary": "A low-pressure system intensified over record-warm coastal waters and delivered extreme rainfall to coastal, mountain, and desert regions.",
-      "url": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/"
-    },
-    {
-      "category": "Science",
-      "title": "New assessment reveals gaps in Brazil's local disaster planning and warning systems",
-      "source": "Phys.org - latest science and technology news stories",
-      "date": "Thu, 03 Dec 2026 23:20:06 EST",
-      "summary": "When floods, severe droughts or storms hit Brazil, a large part of the population is left unprotected: at least 30% of the country's municipalities have no contingency plan at all for these disasters. In addition, 37% do not have their own alert system for such events.",
-      "url": "https://phys.org/news/2026-12-reveals-gaps-brazil-local-disaster.html"
-    },
-    {
-      "category": "AI",
-      "title": "The NSA's six steps to prepare for post-quantum cryptography",
-      "source": "Ars Technica",
-      "date": "Thu, 03 Dec 2026 22:46:16 +0000",
-      "summary": "Preparing for quantum-safe encryption means securing today's systems.",
-      "url": "https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/"
-    },
-    {
-      "category": "AI",
-      "title": "Man dies after eating cheesesteak, deepening mystery of tick-linked allergy",
-      "source": "Ars Technica",
-      "date": "Thu, 03 Dec 2026 22:27:30 +0000",
-      "summary": "Researcher still don't know why tick bites sometimes spark deadly allergic reactions.",
-      "url": "https://arstechnica.com/health/2026/12/killed-by-a-cheesesteak-man-dies-from-mysterious-tick-linked-allergy/"
-    },
-    {
-      "category": "Science",
-      "title": " 'An episode of immense violence': Nearly 400 human skulls found under ancient Roman amphitheater in Spain may be from Punic Wars ",
-      "source": " Latest from Live Science ",
-      "date": "Thu, 03 Dec 2026 22:18:39 +0000",
-      "summary": "Casualties of a possible Second Punic War battle between Rome and Carthage were discovered under an amphitheater in Spain and include the remains of 390 young men and 22 horses.",
-      "url": "https://www.livescience.com/archaeology/romans/an-episode-of-immense-violence-nearly-400-human-skulls-found-under-ancient-roman-amphitheater-in-spain-may-be-from-punic-wars"
-    },
-    {
-      "category": "Space",
-      "title": " Tiny tardigrades could survive on Mars for 1,000 years, scientists say ",
-      "source": " Latest from Space.com ",
-      "date": "Thu, 03 Dec 2026 22:00:00 +0000",
-      "summary": "Tardigrades, which are gummy-bear-like microscopic creatures, could persist for a millennium on Mars as long as they face favorable conditions.",
-      "url": "https://www.space.com/astronomy/mars/tiny-tardigrades-could-survive-on-mars-for-1-000-years-scientists-say"
-    },
-    {
-      "category": "AI",
-      "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
-      "source": "Ars Technica",
-      "date": "Thu, 03 Dec 2026 21:38:30 +0000",
-      "summary": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.",
-      "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/"
-    },
-    {
-      "category": "Space",
-      "title": "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years",
-      "source": "NASA",
-      "date": "Thu, 03 Dec 2026 21:14:28 +0000",
-      "summary": "Dr. Lori Glaze, associate administrator for the Human Spaceflight Mission Directorate (HSMD) at NASA Headquarters in Washington, will retire, effective Thursday, Dec. 31. She has served the agency for more than 19 years. Glaze has led NASA’s human spaceflight endeavors during a pivotal time for the nation, as NASA returned Americans to the lunar environment […]",
-      "url": "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/"
-    },
-    {
-      "category": "Space",
-      "title": " On this day in space! Dec. 3, 2014: Japan launches Hayabusa2 to grab samples of asteroid Ryugu and return them to Earth ",
-      "source": " Latest from Space.com ",
-      "date": "Thu, 03 Dec 2026 20:54:01 +0000",
-      "summary": "On Dec. 3, 2014, Japan launched the Hayabusa2 spacecraft on a mission to fetch a sample from an asteroid. Here's why it mattered.",
-      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-3-2026"
-    },
-    {
-      "category": "Science",
-      "title": " The brain cells of baby squid grow in an unexpected place, study finds ",
-      "source": " Latest from Live Science ",
-      "date": "Thu, 03 Dec 2026 20:41:30 +0000",
-      "summary": "Young squid brain cells come from somewhere unexpected, a new study finds.",
-      "url": "https://www.livescience.com/animals/squids/the-brain-cells-of-baby-squid-grow-in-an-unexpected-place-study-finds"
-    },
-    {
-      "category": "Space",
-      "title": " Rocket megadeal: Amazon buys 120 launches on Blue Origin's powerful New Glenn ",
-      "source": " Latest from Space.com ",
-      "date": "Thu, 03 Dec 2026 20:00:00 +0000",
-      "summary": "Amazon has ordered 120 launches on Blue Origin's New Glenn rocket, which will help build and maintain the Amazon Leo broadband constellation in low Earth orbit.",
-      "url": "https://www.space.com/space-exploration/launches-spacecraft/rocket-megadeal-amazon-buys-120-launches-on-blue-origins-powerful-new-glenn"
-    },
-    {
       "category": "Science",
       "title": "Eagles hunting human-sized baboons could rewrite the story of our evolution",
       "source": "All Top News -- ScienceDaily",
       "date": "Thu, 03 Dec 2026 14:37:21 EST",
       "summary": "Researchers have discovered that eagles prey on adult baboons large enough to rival some of our early human ancestors, overturning long-held assumptions about primate predators. The findings suggest that deadly threats from above may have helped shape the evolution of human cooperation and communication.",
       "url": "https://www.sciencedaily.com/releases/2026/12/261202080908.htm"
-    },
-    {
-      "category": "Science",
-      "title": " 42,000 years ago, humans brought wallabies to a remote Indonesian island as 'a supply of fresh meat,' unearthed bones reveal ",
-      "source": " Latest from Live Science ",
-      "date": "Thu, 03 Dec 2026 19:00:00 +0000",
-      "summary": "The discovery of 42,000-year-old wallaby bones on a remote Indonesian island reveals humans deliberately brought animals when island-hopping around Oceania.",
-      "url": "https://www.livescience.com/archaeology/42-000-years-ago-humans-brought-wallabies-to-a-remote-indonesian-island-as-a-supply-of-fresh-meat-unearthed-bones-reveal"
     },
     {
       "category": "AI",
@@ -195,20 +219,20 @@
       "url": "https://openai.com/business/customer-stories/intuit"
     },
     {
+      "category": "Biblical Studies",
+      "title": "What Does the Mesha Stele Say?",
+      "source": "Biblical Archaeology Society",
+      "date": "Thu, 03 Dec 2026 12:00:54 +0000",
+      "summary": "The Mesha Stele details the victories of King Mesha of Moab over the kingdoms of Israel and Judah. It was found at Dibon, the capital […]\nThe post What Does the Mesha Stele Say? appeared first on Biblical Archaeology Society.",
+      "url": "https://www.biblicalarchaeology.org/daily/biblical-artifacts/inscriptions/what-does-the-mesha-stele-say/"
+    },
+    {
       "category": "AI",
       "title": "How we measure alignment",
       "source": "OpenAI News",
       "date": "Thu, 03 Dec 2026 12:00:00 GMT",
       "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
       "url": "https://openai.com/index/how-we-measure-alignment"
-    },
-    {
-      "category": "AI",
-      "title": "Pillsbury is rethinking access to its collective legal knowledge",
-      "source": "OpenAI News",
-      "date": "Thu, 03 Dec 2026 08:00:00 GMT",
-      "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
-      "url": "https://openai.com/business/customer-stories/pillsbury"
     },
     {
       "category": "Theology",
@@ -227,36 +251,12 @@
       "url": "https://allthingsliberty.com/2026/12/philip-mazzei-and-the-american-revolution-virginias-agent-in-europe/"
     },
     {
-      "category": "Biblical Studies",
-      "title": "Getting “Canceled” in Ancient Rome",
-      "source": "Biblical Archaeology Society",
-      "date": "Wed, 02 Dec 2026 11:45:34 +0000",
-      "summary": "“Cancel Culture” is a term familiar to most of us. Stories of public figures losing jobs, platforms, and reputations after falling afoul of the prevailing […]\nThe post Getting “Canceled” in Ancient Rome appeared first on Biblical Archaeology Society.",
-      "url": "https://www.biblicalarchaeology.org/daily/ancient-cultures/ancient-rome/getting-canceled-in-ancient-rome/"
-    },
-    {
-      "category": "Biblical Studies",
-      "title": "Back to Ugarit",
-      "source": "Biblical Archaeology Society",
-      "date": "Wed, 02 Dec 2026 11:00:22 +0000",
-      "summary": "After nearly a decade and a half, archaeologists have returned to northwestern Syria, digging in the shadow of the important Late Bronze Age (c. 1550–1200 […]\nThe post Back to Ugarit appeared first on Biblical Archaeology Society.",
-      "url": "https://www.biblicalarchaeology.org/daily/ancient-cultures/ancient-near-eastern-world/back-to-ugarit/"
-    },
-    {
       "category": "Science",
       "title": "Scientists grow potatoes in simulated Moon soil with remarkable results",
       "source": "All Top News -- ScienceDaily",
       "date": "Tue, 01 Dec 2026 22:25:23 EST",
       "summary": "Future astronauts could grow their own potatoes on the Moon using little more than lunar soil and recycled organic waste. NASA-funded researchers discovered that adding 30% vermicompost to simulated lunar soil allowed potatoes to grow just as successfully as those cultivated in Earth soil. The potatoes maintained their nutritional quality and showed no significant increase in naturally occurring toxins.",
       "url": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm"
-    },
-    {
-      "category": "Biblical Studies",
-      "title": "Who Were the Phoenicians?",
-      "source": "Biblical Archaeology Society",
-      "date": "Tue, 01 Dec 2026 12:00:58 +0000",
-      "summary": "With a commercial empire that lasted a millennium, the Phoenicians were major players in the ancient Mediterranean world. Spreading their culture and goods, they came into contact with many different groups, but their relationship with the Israelites was distinct. \nThe post Who Were the Phoenicians? appeared first on Biblical Archaeology Society.",
-      "url": "https://www.biblicalarchaeology.org/daily/ancient-cultures/ancient-near-eastern-world/who-were-the-phoenicians/"
     },
     {
       "category": "History",
