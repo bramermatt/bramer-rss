@@ -1,38 +1,118 @@
 {
-  "lastUpdated": "2026-12-04T18:35:10.713Z",
+  "lastUpdated": "2026-12-05T03:15:01.152Z",
   "articleCount": 39,
   "articles": [
     {
       "category": "Science",
-      "title": "First known recording of a deep-sea anglerfish feeding reveals how it devours its prey",
+      "title": "Bird flu infects five dairy workers in Oregon and Washington",
       "source": "Phys.org - latest science and technology news stories",
-      "date": "Fri, 04 Dec 2026 13:30:03 EST",
-      "summary": "Deep-sea anglerfish are canny creatures. Females are ambush predators that use a glowing lure to draw unsuspecting prey within reach of their jaws. But much of what we know about how they catch and swallow their meals comes from studies of their anatomy and the feeding behavior of their shallow-water relatives.",
-      "url": "https://phys.org/news/2026-12-deep-sea-anglerfish-reveals-devours.html"
+      "date": "Fri, 04 Dec 2026 21:00:01 EST",
+      "summary": "In a report, the European Centre for Disease Prevention and Control (ECDC) summarized five recent human cases of H5N1 avian flu in Washington state and Oregon, a cluster that emerged with a spike of infections in dairy cattle in the region.",
+      "url": "https://phys.org/news/2026-12-bird-flu-infects-dairy-workers.html"
     },
     {
       "category": "AI",
-      "title": "The European Space Agency is seeking its own human spaceflight program",
+      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "source": "Hacker News: Front Page",
+      "date": "Sat, 05 Dec 2026 01:56:13 +0000",
+      "summary": "Article URL: https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf\nComments URL: https://news.ycombinator.com/item?id=50769342\nPoints: 74\n# Comments: 16",
+      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf"
+    },
+    {
+      "category": "AI",
+      "title": "Tinybrowser: A browser running directly in the browser",
+      "source": "Hacker News: Front Page",
+      "date": "Sat, 05 Dec 2026 01:48:41 +0000",
+      "summary": "Article URL: https://tinybrowser.ericc.ch/\nComments URL: https://news.ycombinator.com/item?id=50769304\nPoints: 31\n# Comments: 28",
+      "url": "https://tinybrowser.ericc.ch/"
+    },
+    {
+      "category": "AI",
+      "title": "OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false",
+      "source": "Hacker News: Front Page",
+      "date": "Sat, 05 Dec 2026 01:08:51 +0000",
+      "summary": "Article URL: https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026\nComments URL: https://news.ycombinator.com/item?id=50769076\nPoints: 64\n# Comments: 15",
+      "url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026"
+    },
+    {
+      "category": "Science",
+      "title": "4 shark myths Hollywood keeps swimming back to",
+      "source": "Phys.org - latest science and technology news stories",
+      "date": "Fri, 04 Dec 2026 20:00:01 EST",
+      "summary": "Sharks have been swimming in our oceans for more than 400 million years. They survived mass extinctions and ice ages, but in recent decades sharks have had to deal with Hollywood.",
+      "url": "https://phys.org/news/2026-12-shark-myths-hollywood.html"
+    },
+    {
+      "category": "Space",
+      "title": "Sols 5091-5096: The Little Camera That Could",
+      "source": "NASA",
+      "date": "Sat, 05 Dec 2026 00:20:06 +0000",
+      "summary": "Written by Michelle Minitti, MAHLI Deputy Principal Investigator Earth planning date: Friday, Dec. 4, 2026 When Curiosity descended into Gale Crater more than 14 years ago, a small camera on the underbelly of the rover — the Mars Descent Imager (MARDI) — was tasked with creating a movie of the descent. From the time the […]",
+      "url": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/"
+    },
+    {
+      "category": "Science",
+      "title": "Colosseum laser scans suggest lost inscription may have honored an emperor the Senate tried to erase",
+      "source": "Phys.org - latest science and technology news stories",
+      "date": "Fri, 04 Dec 2026 19:20:01 EST",
+      "summary": "A collaboration between an ancient historian and 3D imaging specialists at the University of Warwick has produced new insight into Roman history. In the 1990s, a widely accepted reconstruction of missing letters on Rome's Colosseum suggested that the text credited the emperor Vespasian and his son Titus with building the amphitheater, paid for \"ex manubiis\"—\"from the spoils of war.\" Warwick researchers are now proposing that the text is just as likely to have celebrated the remodeling of the arena by Vespasian's younger son, the emperor Domitian. The findings are published in the Journal of Roman Archaeology.",
+      "url": "https://phys.org/news/2026-12-colosseum-laser-scans-lost-inscription.html"
+    },
+    {
+      "category": "AI",
+      "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
       "source": "Ars Technica",
-      "date": "Fri, 04 Dec 2026 18:27:06 +0000",
-      "summary": "\"There's a huge uncertainty for Europe if we want to continue exploring space with humans.\"",
-      "url": "https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program/"
+      "date": "Fri, 04 Dec 2026 22:52:03 +0000",
+      "summary": "Large companies must offer a real person within 15 minutes or schedule a call.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/"
+    },
+    {
+      "category": "AI",
+      "title": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt",
+      "source": "Ars Technica",
+      "date": "Fri, 04 Dec 2026 22:14:15 +0000",
+      "summary": "LA used 100+ people and 2 helicopters in search for man.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/"
+    },
+    {
+      "category": "Space",
+      "title": " How Brad Bird's 'Ray Gunn' blends Art Deco, film noir, jet packs, and laser guns to build the sci-fi megacity of Metropia (interview) ",
+      "source": " Latest from Space.com ",
+      "date": "Fri, 04 Dec 2026 22:00:00 +0000",
+      "summary": "'The idea of doing a retrofuturistic, Art Deco, film noir combination and the visual possibilities of it was a big draw for me.'",
+      "url": "https://www.space.com/entertainment/space-movies-shows/how-brad-birds-ray-gunn-blends-art-deco-film-noir-jet-packs-and-laser-guns-to-build-the-sci-fi-megacity-of-metropia-interview"
+    },
+    {
+      "category": "Space",
+      "title": " On this day in space! Dec. 4, 1965: NASA launches Gemini 7 astronauts on 2-week test flight to make the 1st-ever orbital rendezvous ",
+      "source": " Latest from Space.com ",
+      "date": "Fri, 04 Dec 2026 21:44:57 +0000",
+      "summary": "On this day in space! Dec. 4, 1965: NASA launches Gemini 7 astronauts on 2-week test flight to make the 1st-ever orbital rendezvous",
+      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-4-2026"
+    },
+    {
+      "category": "AI",
+      "title": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
+      "source": "Ars Technica",
+      "date": "Fri, 04 Dec 2026 21:12:07 +0000",
+      "summary": "Jensen Huang wants to believe Nvidia did nothing wrong.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/"
+    },
+    {
+      "category": "Space",
+      "title": " We chat to Fraggles Gobo and Wembley about rockets, 'outer space', and spreading holiday cheer in Apple TV's 'Fraggle Rock: A Holiday Gift' (video) ",
+      "source": " Latest from Space.com ",
+      "date": "Fri, 04 Dec 2026 21:00:00 +0000",
+      "summary": "'It's frosty magic. We’ve got the glow grapes up here in the Great Hall and the pond is almost frozen'",
+      "url": "https://www.space.com/entertainment/space-movies-shows/we-chat-to-fraggles-gobo-and-wembley-about-rockets-outer-space-and-spreading-holiday-cheer-in-apple-tvs-fraggle-rock-a-holiday-gift-video"
     },
     {
       "category": "Science",
-      "title": "New AI tool can reveal the functions of unknown bacterial proteins",
-      "source": "Phys.org - latest science and technology news stories",
-      "date": "Fri, 04 Dec 2026 13:20:08 EST",
-      "summary": "Up to 60% of all bacterial proteins have completely unknown functions. This represents a major gap in our knowledge, making it more difficult to understand how bacteria survive, adapt and cause infections.",
-      "url": "https://phys.org/news/2026-12-ai-tool-reveal-functions-unknown.html"
-    },
-    {
-      "category": "Science",
-      "title": "Scientists help member of 500-million-year-old group join the IUCN Red List",
-      "source": "Phys.org - latest science and technology news stories",
-      "date": "Fri, 04 Dec 2026 13:20:04 EST",
-      "summary": "Crinoids—distant relatives of sea urchins, sea cucumbers and starfish—have been a constant feature of our planet for almost 500 million years.",
-      "url": "https://phys.org/news/2026-12-scientists-member-million-year-group.html"
+      "title": "Popular joint pain supplement glucosamine linked to faster Alzheimer’s progression",
+      "source": "All Top News -- ScienceDaily",
+      "date": "Fri, 04 Dec 2026 13:28:02 EST",
+      "summary": "Researchers have uncovered a troubling link between glucosamine, a popular joint health supplement, and a 25% higher likelihood of progressing from mild cognitive impairment to dementia. The findings point to a hidden metabolic dysfunction that may contribute to Alzheimer’s progression and could offer a new target for treatment.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261203012316.htm"
     },
     {
       "category": "Science",
@@ -51,52 +131,12 @@
       "url": "https://www.livescience.com/physics-mathematics/particle-physics/cern-physicists-glimpse-first-evidence-of-instantons-bizarre-quantum-tunneling-events-predicted-50-years-ago"
     },
     {
-      "category": "AI",
-      "title": "Anthropic's Claude Still Falls for Old Jailbreak Exploits",
-      "source": "Hacker News: Front Page",
-      "date": "Fri, 04 Dec 2026 18:03:19 +0000",
-      "summary": "Article URL: https://spectrum.ieee.org/anthropic-ipo-security\nComments URL: https://news.ycombinator.com/item?id=50764475\nPoints: 39\n# Comments: 5",
-      "url": "https://spectrum.ieee.org/anthropic-ipo-security"
-    },
-    {
-      "category": "AI",
-      "title": "Open Source Volumetric Capture",
-      "source": "Hacker News: Front Page",
-      "date": "Fri, 04 Dec 2026 18:01:59 +0000",
-      "summary": "Article URL: https://ritmps.github.io/chumps/\nComments URL: https://news.ycombinator.com/item?id=50764457\nPoints: 3\n# Comments: 0",
-      "url": "https://ritmps.github.io/chumps/"
-    },
-    {
-      "category": "AI",
-      "title": "Google, Mozilla kicking out P-256 in wake of mystery cryptographic algo weakness",
-      "source": "Hacker News: Front Page",
-      "date": "Fri, 04 Dec 2026 17:59:22 +0000",
-      "summary": "Article URL: https://www.theregister.com/security/2026/12/04/google-mozilla-kicking-out-p-256-in-wake-of-mystery-cryptographic-algo-weakness/5314707\nComments URL: https://news.ycombinator.com/item?id=50764421\nPoints: 11\n# Comments: 1",
-      "url": "https://www.theregister.com/security/2026/12/04/google-mozilla-kicking-out-p-256-in-wake-of-mystery-cryptographic-algo-weakness/5314707"
-    },
-    {
-      "category": "AI",
-      "title": "Robot dogs and drones win DARPA's disaster triage challenge",
-      "source": "Ars Technica",
-      "date": "Fri, 04 Dec 2026 17:37:42 +0000",
-      "summary": "How a university team mixed people and tech to decide who needs treatment fast.",
-      "url": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/"
-    },
-    {
       "category": "Space",
       "title": "Artemis III Crew Inspects Orion",
       "source": "NASA",
       "date": "Fri, 04 Dec 2026 17:19:39 +0000",
       "summary": "In this Nov. 17, 2026, photo, NASA astronauts Randy Bresnick (left) and Frank Rubio (middle left), ESA (European Space Agency) astronaut Luca Parmitano (middle right), and NASA astronaut Andre Douglas (right) smile as they inspect an Orion spacecraft window panel. During the Artemis III mission, the crew members will conduct critical rendezvous and docking tests […]",
       "url": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/"
-    },
-    {
-      "category": "AI",
-      "title": "Research roundup: 6 cool science stories we almost missed",
-      "source": "Ars Technica",
-      "date": "Fri, 04 Dec 2026 17:10:18 +0000",
-      "summary": "Plus: a bull and a donkey find forbidden love, Iron Age king was really a queen, and more.",
-      "url": "https://arstechnica.com/science/2026/12/research-roundup-6-cool-science-stories-we-almost-missed-8/"
     },
     {
       "category": "AI",
@@ -108,43 +148,11 @@
     },
     {
       "category": "Space",
-      "title": " A stolen NASA moon rover wheel ended up for sale on Facebook — and landed a contractor in handcuffs ",
-      "source": " Latest from Space.com ",
-      "date": "Fri, 04 Dec 2026 15:23:43 +0000",
-      "summary": "A former NASA contractor pleaded guilty after a wheel from the NASA VIPER mission was listed on Facebook, according to the U.S. Justice Department.",
-      "url": "https://www.space.com/space-exploration/a-stolen-nasa-moon-rover-wheel-ended-up-for-sale-on-facebook-and-landed-a-contractor-in-handcuffs"
-    },
-    {
-      "category": "Space",
       "title": "NASA, Italy to Provide Update on Moon Base Plans",
       "source": "NASA",
       "date": "Fri, 04 Dec 2026 15:22:27 +0000",
       "summary": "NASA will participate in Italian Space Day, hosted by the Embassy of Italy in Washington on Tuesday, Dec. 8, to share progress toward a sustained presence on the lunar surface with international and commercial partners. The agency’s delegation, led by NASA Administrator Jared Isaacman, will take part in the following activities during the day (all […]",
       "url": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/"
-    },
-    {
-      "category": "Space",
-      "title": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
-      "source": "NASA",
-      "date": "Fri, 04 Dec 2026 15:01:22 +0000",
-      "summary": "As NASA prepares for future Artemis missions and a sustained human presence on the Moon, the agency is evaluating new ways to expand the capabilities that keep spacecraft connected to Earth. An analysis of data collected during the Artemis II volunteer tracking campaign shows organizations around the world can successfully track crewed spacecraft traveling beyond […]",
-      "url": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/"
-    },
-    {
-      "category": "Space",
-      "title": " 'Alien Trilogy: Definitive Edition' is bringing the classic 90s sci-fi shooter to modern consoles and PC in 2027 ",
-      "source": " Latest from Space.com ",
-      "date": "Fri, 04 Dec 2026 14:00:00 +0000",
-      "summary": "The retro FPS experts at Nightdive Studios are visiting LV-426 next with a snazzy remaster of 1996's bug hunt.",
-      "url": "https://www.space.com/entertainment/space-games/alien-trilogy-definitive-edition-is-bringing-the-classic-90s-sci-fi-shooter-to-modern-consoles-and-pc-in-2027"
-    },
-    {
-      "category": "Space",
-      "title": " SpaceX launches 4 Earth-observing radar satellites, and 1 mystery spacecraft, to orbit from Florida (video) ",
-      "source": " Latest from Space.com ",
-      "date": "Fri, 04 Dec 2026 13:41:46 +0000",
-      "summary": "SpaceX launched five satellites to orbit from Florida this morning (Dec. 4). Four will study Earth in radar wavelengths, but little is known about the fifth.",
-      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-4-earth-observing-radar-satellites-and-1-mystery-spacecraft-to-orbit-from-florida-video"
     },
     {
       "category": "Biblical Studies",
@@ -203,20 +211,20 @@
       "url": "https://www.thegospelcoalition.org/article/bibles-good-news-hindus/"
     },
     {
+      "category": "AI",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "source": "OpenAI News",
+      "date": "Fri, 04 Dec 2026 00:00:00 GMT",
+      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
+    },
+    {
       "category": "Science",
       "title": "Eagles hunting human-sized baboons could rewrite the story of our evolution",
       "source": "All Top News -- ScienceDaily",
       "date": "Thu, 03 Dec 2026 14:37:21 EST",
       "summary": "Researchers have discovered that eagles prey on adult baboons large enough to rival some of our early human ancestors, overturning long-held assumptions about primate predators. The findings suggest that deadly threats from above may have helped shape the evolution of human cooperation and communication.",
       "url": "https://www.sciencedaily.com/releases/2026/12/261202080908.htm"
-    },
-    {
-      "category": "AI",
-      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "source": "OpenAI News",
-      "date": "Thu, 03 Dec 2026 14:00:00 GMT",
-      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-      "url": "https://openai.com/business/customer-stories/intuit"
     },
     {
       "category": "Biblical Studies",
@@ -249,14 +257,6 @@
       "date": "Wed, 02 Dec 2026 19:19:27 +0000",
       "summary": "Upon establishing himself in Nantes in 1779 as Virginia’s agent in Europe, Philip Mazzei’s first step was to open correspondence with Virginia, particularly with Thomas Jefferson. He explained that, lacking official documentation—having disposed of his papers at the time of his capture by the British, with no duplicates yet forwarded from Virginia—he was unable to […]\nThe post Philip Mazzei and the American Revolution—Virginia’s Agent in Europe appeared first on Journal of the American Revolution.",
       "url": "https://allthingsliberty.com/2026/12/philip-mazzei-and-the-american-revolution-virginias-agent-in-europe/"
-    },
-    {
-      "category": "Science",
-      "title": "Scientists grow potatoes in simulated Moon soil with remarkable results",
-      "source": "All Top News -- ScienceDaily",
-      "date": "Tue, 01 Dec 2026 22:25:23 EST",
-      "summary": "Future astronauts could grow their own potatoes on the Moon using little more than lunar soil and recycled organic waste. NASA-funded researchers discovered that adding 30% vermicompost to simulated lunar soil allowed potatoes to grow just as successfully as those cultivated in Earth soil. The potatoes maintained their nutritional quality and showed no significant increase in naturally occurring toxins.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm"
     },
     {
       "category": "History",
