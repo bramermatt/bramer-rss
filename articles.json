@@ -1,62 +1,134 @@
 {
-  "lastUpdated": "2026-12-06T02:54:29.896Z",
-  "articleCount": 39,
+  "lastUpdated": "2026-12-06T18:25:28.136Z",
+  "articleCount": 36,
   "articles": [
     {
+      "category": "Science",
+      "title": "How mega-earthquakes alter the seafloor in the Pacific Northwest",
+      "source": "Phys.org - latest science and technology news stories",
+      "date": "Sun, 06 Dec 2026 13:00:02 EST",
+      "summary": "Extending from Northern California through Oregon and Washington to British Columbia, the Cascadia Subduction Zone has a history of producing large earthquakes. A team of USGS and MBARI researchers combined ship-based, high-resolution seismic imaging with detailed seafloor maps from MBARI's autonomous robots to reveal the geological signs of recent earthquake-related deformation on the seafloor. Understanding the region's seismic history is critical to monitoring future geohazards like tsunamis for coastal communities in the Pacific Northwest. The team recently published its findings in the journal AGU Advances.",
+      "url": "https://phys.org/news/2026-12-mega-earthquakes-seafloor-pacific-northwest.html"
+    },
+    {
+      "category": "AI",
+      "title": "How fast can *you* break an elliptic curve?",
+      "source": "Hacker News: Front Page",
+      "date": "Sun, 06 Dec 2026 17:44:04 +0000",
+      "summary": "Article URL: https://ecdlp.live/\nComments URL: https://news.ycombinator.com/item?id=50785772\nPoints: 38\n# Comments: 3",
+      "url": "https://ecdlp.live/"
+    },
+    {
+      "category": "Science",
+      "title": "Researchers gain rare access near Area 51 to search for Earth's earliest animals",
+      "source": "Phys.org - latest science and technology news stories",
+      "date": "Sun, 06 Dec 2026 12:30:01 EST",
+      "summary": "University of Missouri scientists and collaborators have secured rare access to one of the nation's most restricted landscapes, where they will search for fossil evidence of some of Earth's earliest animals. For nearly 80 years, military operations and weapons testing have limited scientific access to the Nevada National Security Site (NNSS).",
+      "url": "https://phys.org/news/2026-12-gain-rare-access-area-earth.html"
+    },
+    {
+      "category": "AI",
+      "title": "Prime Video drops Vought Rising trailer at CCXP Brazil",
+      "source": "Ars Technica",
+      "date": "Sun, 06 Dec 2026 17:29:12 +0000",
+      "summary": "\"We will transform you from tools of the military into symbols of prosperity.\"",
+      "url": "https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/"
+    },
+    {
+      "category": "AI",
+      "title": "Show HN: Opsh – A terminal AI assistant for Linux servers over SSH",
+      "source": "Hacker News: Front Page",
+      "date": "Sun, 06 Dec 2026 17:20:26 +0000",
+      "summary": "Article URL: https://opsh.dev/\nComments URL: https://news.ycombinator.com/item?id=50785564\nPoints: 7\n# Comments: 2",
+      "url": "https://opsh.dev/"
+    },
+    {
+      "category": "AI",
+      "title": "Mid-conversation system instructions in the Gemini API",
+      "source": "Hacker News: Front Page",
+      "date": "Sun, 06 Dec 2026 17:08:35 +0000",
+      "summary": "Article URL: https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/\nComments URL: https://news.ycombinator.com/item?id=50785466\nPoints: 20\n# Comments: 4",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+    },
+    {
+      "category": "Science",
+      "title": "Peripheral vision allows people to coordinate with bird flocks in VR",
+      "source": "Phys.org - latest science and technology news stories",
+      "date": "Sun, 06 Dec 2026 11:40:02 EST",
+      "summary": "When moving as a group, humans and other animals need to continuously adjust their movements to coordinate with those of others around them. The extent to which central and peripheral vision contribute to this process has so far proved difficult to explore experimentally.",
+      "url": "https://phys.org/news/2026-12-peripheral-vision-people-bird-flocks.html"
+    },
+    {
       "category": "Space",
-      "title": " SpaceX launches classified spy satellites from California for US National Reconnaissance Office (photos) ",
+      "title": " 'Star Trek VI: The Undiscovered Country' at 35: This Cold War allegory was a fitting send-off for the Enterprise crew ",
       "source": " Latest from Space.com ",
-      "date": "Sun, 06 Dec 2026 02:37:57 +0000",
-      "summary": "SpaceX launched another batch of classified satellites for the U.S. National Reconnaissance Office today (Dec. 5), adding to the agency's proliferated satellite intelligence operations.",
-      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-classified-spy-satellites-from-california-for-us-national-reconnaissance-office-photos"
+      "date": "Sun, 06 Dec 2026 15:00:00 +0000",
+      "summary": "The 1991 'Trek' that waved farewell to the original USS Enterprise crew",
+      "url": "https://www.space.com/entertainment/space-movies-shows/star-trek-vi-the-undiscovered-country-at-35-this-cold-war-allegory-was-a-fitting-send-off-for-the-enterprise-crew"
     },
     {
-      "category": "AI",
-      "title": "Open Music Theory",
-      "source": "Hacker News: Front Page",
-      "date": "Sun, 06 Dec 2026 02:03:12 +0000",
-      "summary": "Article URL: https://viva.pressbooks.pub/openmusictheory/\nComments URL: https://news.ycombinator.com/item?id=50780145\nPoints: 10\n# Comments: 1",
-      "url": "https://viva.pressbooks.pub/openmusictheory/"
-    },
-    {
-      "category": "Science",
-      "title": "Simulations reveal what governs particle motion as a liquid approaches the glass transition",
-      "source": "Phys.org - latest science and technology news stories",
-      "date": "Sat, 05 Dec 2026 20:30:01 EST",
-      "summary": "Computer simulations by Dr. Shubham Kumar and professor Shinji Saito at the Institute for Molecular Science show that the local structure that controls when particles escape their \"cage\" of neighbors changes as a model supercooled liquid is tuned by density from \"strong\" to \"fragile\" behavior. In the strong regime, fluctuations in the jump rate were controlled by distance changes among a small group of nearby neighbors. In the fragile regime, they depended on rearrangements reaching farther into the surrounding structure. For the smaller particles at the lowest temperature studied, they also depended on local packing space.",
-      "url": "https://phys.org/news/2026-12-simulations-reveal-particle-motion-liquid.html"
-    },
-    {
-      "category": "AI",
-      "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
-      "source": "Hacker News: Front Page",
-      "date": "Sun, 06 Dec 2026 00:37:45 +0000",
-      "summary": "Article URL: https://github.com/ActionRetro/nugget-linux\nComments URL: https://news.ycombinator.com/item?id=50779630\nPoints: 53\n# Comments: 11",
-      "url": "https://github.com/ActionRetro/nugget-linux"
-    },
-    {
-      "category": "AI",
-      "title": "The bitter lesson for agent memory",
-      "source": "Hacker News: Front Page",
-      "date": "Sun, 06 Dec 2026 00:06:28 +0000",
-      "summary": "Article URL: https://hatchery.build/blog/the-bitter-lesson-for-agent-memory\nComments URL: https://news.ycombinator.com/item?id=50779419\nPoints: 124\n# Comments: 40",
-      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory"
+      "category": "Space",
+      "title": " On this day in space! Dec. 6, 1998: Astronauts officially begin construction of the International Space Station ",
+      "source": " Latest from Space.com ",
+      "date": "Sun, 06 Dec 2026 14:07:22 +0000",
+      "summary": "On Dec. 6, 1998, astronauts on the space shuttle Endeavour officially began the construction of the International Space Station. Here's why it mattered.",
+      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-6-2026"
     },
     {
       "category": "Science",
-      "title": "Ancient brain region reveals an evolutionary home for diverse neural stem cells",
-      "source": "Phys.org - latest science and technology news stories",
-      "date": "Sat, 05 Dec 2026 17:00:06 EST",
-      "summary": "The mammalian brain did not evolve uniformly. While the neocortex expanded in some lineages, older regions such as the hippocampal formation remained comparatively conserved. Basal radial glia (bRG), neural progenitor cells that support neocortical growth, are abundant in primates but rare in the mouse neocortex. However, whether bRG are found in other brain regions and how their abundance and diversity evolved have remained unclear.",
-      "url": "https://phys.org/news/2026-12-ancient-brain-region-reveals-evolutionary.html"
+      "title": " Scientists invent a molecular 'glue' to help restore viability of aging eggs ",
+      "source": " Latest from Live Science ",
+      "date": "Sun, 06 Dec 2026 13:00:00 +0000",
+      "summary": "A new glue called TALhesin aims to prevent chromosomal errors that become more likely in eggs as they age, hindering fertility.",
+      "url": "https://www.livescience.com/health/reproductive-health/scientists-invent-a-molecular-glue-to-help-restore-viability-of-aging-eggs"
+    },
+    {
+      "category": "AI",
+      "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
+      "source": "Ars Technica",
+      "date": "Sun, 06 Dec 2026 12:15:42 +0000",
+      "summary": "Waiting four more months isn't an option for developers “on the cusp of insolvency.\"",
+      "url": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/"
     },
     {
       "category": "Science",
-      "title": "Why do animals investigate their dead? Horse study suggests a surprising answer",
-      "source": "Phys.org - latest science and technology news stories",
-      "date": "Sat, 05 Dec 2026 17:00:01 EST",
-      "summary": "For centuries, accounts of animals' responses to death have captured the public imagination, from elephants investigating the bones of their own kind to primates carrying deceased infants.",
-      "url": "https://phys.org/news/2026-12-animals-dead-horse.html"
+      "title": " Closest black hole to Earth uncovered in Gaia telescope's record-breaking map of Milky Way stars ",
+      "source": " Latest from Live Science ",
+      "date": "Sun, 06 Dec 2026 11:00:00 +0000",
+      "summary": "Hidden in the Gaia space telescope's incredible new map of the Milky Way are 23 newfound \"dormant\" black holes, including the closest black hole to Earth ever detected.",
+      "url": "https://www.livescience.com/space/black-holes/closest-black-hole-to-earth-uncovered-in-record-breaking-map-of-milky-way-stars-space-photo-of-the-week"
+    },
+    {
+      "category": "Space",
+      "title": " Do black holes destroy information? ",
+      "source": " Latest from Space.com ",
+      "date": "Sun, 06 Dec 2026 11:00:00 +0000",
+      "summary": "The universe needs to conserve information to satisfy quantum physics, and the loss of that information down black holes is a paradox that has puzzled theoretical physicists for decades.",
+      "url": "https://www.space.com/astronomy/black-holes/do-black-holes-destroy-information"
+    },
+    {
+      "category": "Science",
+      "title": " How many black holes are in the Milky Way? ",
+      "source": " Latest from Live Science ",
+      "date": "Sun, 06 Dec 2026 10:00:00 +0000",
+      "summary": "Scientists have observed only a tiny fraction of the black holes predicted to exist. How many are there in our galaxy?",
+      "url": "https://www.livescience.com/space/black-holes/how-many-black-holes-are-in-the-milky-way"
+    },
+    {
+      "category": "Theology",
+      "title": "In a Culture of Competition, Embrace the Ministry of Honoring",
+      "source": "The Gospel Coalition",
+      "date": "Sun, 06 Dec 2026 05:00:00 +0000",
+      "summary": "Honoring is one of the most powerful ways to be a light in this dark world.",
+      "url": "https://www.thegospelcoalition.org/article/culture-competition-ministry-honoring/"
+    },
+    {
+      "category": "Science",
+      "title": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth",
+      "source": "All Top News -- ScienceDaily",
+      "date": "Sat, 05 Dec 2026 16:29:51 EST",
+      "summary": "Scientists at EPFL have developed a new theory that could help overcome one of the biggest challenges in nuclear fusion: keeping superheated plasma stable enough to produce energy efficiently. For more than four decades, researchers have known that heating plasma beyond a critical threshold dramatically reduces turbulence and prevents heat from escaping, but predicting that threshold has remained difficult. The new theory explains how plasma flows, magnetic fields, and particle interactions work together to trigger this remarkable transformation.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261202080914.htm"
     },
     {
       "category": "AI",
@@ -67,76 +139,12 @@
       "url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/"
     },
     {
-      "category": "Science",
-      "title": "Nearly 10,000 patients reveal what really works for knee arthritis pain",
-      "source": "All Top News -- ScienceDaily",
-      "date": "Sat, 05 Dec 2026 12:50:11 EST",
-      "summary": "An analysis of 139 clinical trials involving nearly 10,000 people found that knee braces, hydrotherapy, and exercise were the most promising non-drug treatments for knee osteoarthritis. Surprisingly, these simple therapies outperformed several high-tech alternatives, offering a potential way to relieve pain and restore mobility without the risks of common anti-inflammatory drugs.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261202040559.htm"
-    },
-    {
-      "category": "Science",
-      "title": " Astronomers discover what may be the faintest supernova ever — and it's hiding a dead star's ghost ",
-      "source": " Latest from Live Science ",
-      "date": "Sat, 05 Dec 2026 16:30:00 +0000",
-      "summary": "One of the dimmest supernovas ever observed was too weak to destroy its star, new research finds. Astronomers think the blast must have left behind a ghost that they cannot yet see.",
-      "url": "https://www.livescience.com/space/astronomy/the-faintest-supernova-ever-discovered-may-be-hiding-a-dead-stars-ghost-new-study-suggests"
-    },
-    {
-      "category": "Space",
-      "title": " On this day in space! Dec. 5, 2014: NASA's Orion spacecraft for the moon launches on 1st uncrewed test flight ",
-      "source": " Latest from Space.com ",
-      "date": "Sat, 05 Dec 2026 15:50:33 +0000",
-      "summary": "On Dec. 5, 2014, NASA's Orion space capsule launched for the first time. Here's why the Orion test flight mattered, even without its main rocket.",
-      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-5-2026"
-    },
-    {
-      "category": "Space",
-      "title": " Where do fast radio bursts come from? ",
-      "source": " Latest from Space.com ",
-      "date": "Sat, 05 Dec 2026 15:00:00 +0000",
-      "summary": "Fast radio bursts are rapid blasts of radio waves that come from somewhere deep in the universe and are so powerful that they almost defy belief – and explanation.",
-      "url": "https://www.space.com/astronomy/where-do-fast-radio-bursts-come-from"
-    },
-    {
-      "category": "Science",
-      "title": " A rift system in southern Africa was frozen for 100 million years — it just woke up ",
-      "source": " Latest from Live Science ",
-      "date": "Sat, 05 Dec 2026 14:00:00 +0000",
-      "summary": "A rift system that snakes beneath one of the most geologically stable parts of Africa has reawakened after being dormant for 100 million years.",
-      "url": "https://www.livescience.com/planet-earth/geology/a-rift-system-in-southern-africa-was-frozen-for-100-million-years-it-just-woke-up"
-    },
-    {
-      "category": "Science",
-      "title": " 'He's almost remedying a past evil': Archaeologist uses tunnels made by looters to find royal Maya tombs in Guatemala ",
-      "source": " Latest from Live Science ",
-      "date": "Sat, 05 Dec 2026 13:00:00 +0000",
-      "summary": "Two Maya royal tombs and a cremation shaft filled with human remains have been found in Guatemala.",
-      "url": "https://www.livescience.com/archaeology/americas/hes-almost-remedying-a-past-evil-archaeologist-uses-tunnels-made-by-looters-to-find-royal-maya-tombs-in-guatemala"
-    },
-    {
-      "category": "AI",
-      "title": "How TikTok turns teenage insecurity into an algorithmic rabbit hole",
-      "source": "Ars Technica",
-      "date": "Sat, 05 Dec 2026 12:00:40 +0000",
-      "summary": "Researchers say one in four recommended videos violated TikTok's own safety policies.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/"
-    },
-    {
       "category": "AI",
       "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
       "source": "OpenAI News",
       "date": "Sat, 05 Dec 2026 09:00:00 GMT",
       "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
       "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
-    },
-    {
-      "category": "Space",
-      "title": "APOD: 2026 December 5 – MESSENGER’s First Day",
-      "source": "NASA",
-      "date": "Sat, 05 Dec 2026 05:05:00 +0000",
-      "summary": "APOD Science APOD APOD: 2026 December 5 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. MESSENGER’s First Day […]",
-      "url": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/"
     },
     {
       "category": "Theology",
@@ -147,36 +155,12 @@
       "url": "https://www.thegospelcoalition.org/article/hope-gen-z-dating-crisis/"
     },
     {
-      "category": "Space",
-      "title": "Sols 5091-5096: The Little Camera That Could",
-      "source": "NASA",
-      "date": "Sat, 05 Dec 2026 00:20:06 +0000",
-      "summary": "Written by Michelle Minitti, MAHLI Deputy Principal Investigator Earth planning date: Friday, Dec. 4, 2026 When Curiosity descended into Gale Crater more than 14 years ago, a small camera on the underbelly of the rover — the Mars Descent Imager (MARDI) — was tasked with creating a movie of the descent. From the time the […]",
-      "url": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/"
-    },
-    {
-      "category": "AI",
-      "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
-      "source": "Ars Technica",
-      "date": "Fri, 04 Dec 2026 22:52:03 +0000",
-      "summary": "Large companies must offer a real person within 15 minutes or schedule a call.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/"
-    },
-    {
       "category": "Science",
       "title": "Popular joint pain supplement glucosamine linked to faster Alzheimer’s progression",
       "source": "All Top News -- ScienceDaily",
       "date": "Fri, 04 Dec 2026 13:28:02 EST",
       "summary": "Researchers have uncovered a troubling link between glucosamine, a popular joint health supplement, and a 25% higher likelihood of progressing from mild cognitive impairment to dementia. The findings point to a hidden metabolic dysfunction that may contribute to Alzheimer’s progression and could offer a new target for treatment.",
       "url": "https://www.sciencedaily.com/releases/2026/12/261203012316.htm"
-    },
-    {
-      "category": "Space",
-      "title": "Artemis III Crew Inspects Orion",
-      "source": "NASA",
-      "date": "Fri, 04 Dec 2026 17:19:39 +0000",
-      "summary": "In this Nov. 17, 2026, photo, NASA astronauts Randy Bresnick (left) and Frank Rubio (middle left), ESA (European Space Agency) astronaut Luca Parmitano (middle right), and NASA astronaut Andre Douglas (right) smile as they inspect an Orion spacecraft window panel. During the Artemis III mission, the crew members will conduct critical rendezvous and docking tests […]",
-      "url": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/"
     },
     {
       "category": "AI",
@@ -209,14 +193,6 @@
       "date": "Fri, 04 Dec 2026 05:06:03 +0000",
       "summary": "The Prince of Peace would rule as the rightful heir to David’s throne, but the peace he brings isn’t temporary.",
       "url": "https://www.thegospelcoalition.org/article/how-peaceful-holiday/"
-    },
-    {
-      "category": "Theology",
-      "title": "God’s Holiness and Our Response",
-      "source": "The Gospel Coalition",
-      "date": "Fri, 04 Dec 2026 05:04:00 +0000",
-      "summary": "What does it mean that God is holy? And how should our lives look different because of it?",
-      "url": "https://www.thegospelcoalition.org/podcasts/tgc-podcast/gods-holiness-our-response/"
     },
     {
       "category": "AI",
