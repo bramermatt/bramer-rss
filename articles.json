@@ -1,30 +1,54 @@
 {
-  "lastUpdated": "2026-12-06T18:25:28.136Z",
-  "articleCount": 36,
+  "lastUpdated": "2026-12-07T02:57:17.023Z",
+  "articleCount": 39,
   "articles": [
     {
+      "category": "AI",
+      "title": "Anonymous Lean proof of resolution of singularities",
+      "source": "Hacker News: Front Page",
+      "date": "Mon, 07 Dec 2026 01:58:58 +0000",
+      "summary": "Article URL: https://www.math.ias.edu/~bhatt/resolutions/index.html\nComments URL: https://news.ycombinator.com/item?id=50790089\nPoints: 32\n# Comments: 8",
+      "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html"
+    },
+    {
       "category": "Science",
-      "title": "How mega-earthquakes alter the seafloor in the Pacific Northwest",
+      "title": "AI is writing police reports, but studies find it doesn't save time and can introduce errors even when reviewed",
       "source": "Phys.org - latest science and technology news stories",
-      "date": "Sun, 06 Dec 2026 13:00:02 EST",
-      "summary": "Extending from Northern California through Oregon and Washington to British Columbia, the Cascadia Subduction Zone has a history of producing large earthquakes. A team of USGS and MBARI researchers combined ship-based, high-resolution seismic imaging with detailed seafloor maps from MBARI's autonomous robots to reveal the geological signs of recent earthquake-related deformation on the seafloor. Understanding the region's seismic history is critical to monitoring future geohazards like tsunamis for coastal communities in the Pacific Northwest. The team recently published its findings in the journal AGU Advances.",
-      "url": "https://phys.org/news/2026-12-mega-earthquakes-seafloor-pacific-northwest.html"
+      "date": "Sun, 06 Dec 2026 20:30:02 EST",
+      "summary": "In October 2026, Australia's ABC News reported that an AI police report-writing tool claimed that someone with a hidden firearm had \"previously made threats against (a woman's) life.\" On body-camera footage, however, the woman said the opposite: There were \"no threats or anything like that,\" according to the officer who reviewed it. They caught the error while testing the tool on a past case.",
+      "url": "https://phys.org/news/2026-12-ai-police-doesnt-errors.html"
     },
     {
       "category": "AI",
-      "title": "How fast can *you* break an elliptic curve?",
+      "title": "\"ARR\" Stands for \"Fraud\"",
       "source": "Hacker News: Front Page",
-      "date": "Sun, 06 Dec 2026 17:44:04 +0000",
-      "summary": "Article URL: https://ecdlp.live/\nComments URL: https://news.ycombinator.com/item?id=50785772\nPoints: 38\n# Comments: 3",
-      "url": "https://ecdlp.live/"
+      "date": "Sun, 06 Dec 2026 23:45:32 +0000",
+      "summary": "Article URL: https://maddo.xxx/thoughts/arr-stands-for-fraud.html\nComments URL: https://news.ycombinator.com/item?id=50789142\nPoints: 84\n# Comments: 30",
+      "url": "https://maddo.xxx/thoughts/arr-stands-for-fraud.html"
+    },
+    {
+      "category": "AI",
+      "title": "French chateau owner takes Google to court over fake reviews",
+      "source": "Hacker News: Front Page",
+      "date": "Sun, 06 Dec 2026 23:06:06 +0000",
+      "summary": "Article URL: https://www.connexionfrance.com/news/french-chateau-owner-takes-google-to-court-over-fake-reviews/823140\nComments URL: https://news.ycombinator.com/item?id=50788870\nPoints: 68\n# Comments: 29",
+      "url": "https://www.connexionfrance.com/news/french-chateau-owner-takes-google-to-court-over-fake-reviews/823140"
     },
     {
       "category": "Science",
-      "title": "Researchers gain rare access near Area 51 to search for Earth's earliest animals",
+      "title": "Elephant seal tracking suggests birds are more likely to carry bird flu between seal colonies",
       "source": "Phys.org - latest science and technology news stories",
-      "date": "Sun, 06 Dec 2026 12:30:01 EST",
-      "summary": "University of Missouri scientists and collaborators have secured rare access to one of the nation's most restricted landscapes, where they will search for fossil evidence of some of Earth's earliest animals. For nearly 80 years, military operations and weapons testing have limited scientific access to the Nevada National Security Site (NNSS).",
-      "url": "https://phys.org/news/2026-12-gain-rare-access-area-earth.html"
+      "date": "Sun, 06 Dec 2026 17:20:01 EST",
+      "summary": "A new study published in Movement Ecology has drawn on one of the Southern Ocean's longest-running time series to investigate whether southern elephant seals could carry highly pathogenic H5N1 bird flu between breeding colonies. The findings suggest that seals could pass the virus to one another at sea, but that birds remain the most likely carriers over long distances.",
+      "url": "https://phys.org/news/2026-12-elephant-tracking-birds-bird-flu.html"
+    },
+    {
+      "category": "Science",
+      "title": "Gaia observes the movements of galaxies—millions of light-years away",
+      "source": "Phys.org - latest science and technology news stories",
+      "date": "Sun, 06 Dec 2026 16:20:01 EST",
+      "summary": "Two billion stars. Hidden black holes and thousands of new exoplanets. Now the European Space Agency (ESA) is releasing the most detailed map of the Milky Way to date. The measurements even make it possible to study the movements of stars in galaxies millions of light-years away. Behind this mapping effort is Gaia, a European space telescope that, since its launch in 2013, has swept across the sky, measuring the positions, distances and motions of billions of stars.",
+      "url": "https://phys.org/news/2026-12-gaia-movements-galaxies-millions-years.html"
     },
     {
       "category": "AI",
@@ -33,30 +57,6 @@
       "date": "Sun, 06 Dec 2026 17:29:12 +0000",
       "summary": "\"We will transform you from tools of the military into symbols of prosperity.\"",
       "url": "https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/"
-    },
-    {
-      "category": "AI",
-      "title": "Show HN: Opsh – A terminal AI assistant for Linux servers over SSH",
-      "source": "Hacker News: Front Page",
-      "date": "Sun, 06 Dec 2026 17:20:26 +0000",
-      "summary": "Article URL: https://opsh.dev/\nComments URL: https://news.ycombinator.com/item?id=50785564\nPoints: 7\n# Comments: 2",
-      "url": "https://opsh.dev/"
-    },
-    {
-      "category": "AI",
-      "title": "Mid-conversation system instructions in the Gemini API",
-      "source": "Hacker News: Front Page",
-      "date": "Sun, 06 Dec 2026 17:08:35 +0000",
-      "summary": "Article URL: https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/\nComments URL: https://news.ycombinator.com/item?id=50785466\nPoints: 20\n# Comments: 4",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
-    },
-    {
-      "category": "Science",
-      "title": "Peripheral vision allows people to coordinate with bird flocks in VR",
-      "source": "Phys.org - latest science and technology news stories",
-      "date": "Sun, 06 Dec 2026 11:40:02 EST",
-      "summary": "When moving as a group, humans and other animals need to continuously adjust their movements to coordinate with those of others around them. The extent to which central and peripheral vision contribute to this process has so far proved difficult to explore experimentally.",
-      "url": "https://phys.org/news/2026-12-peripheral-vision-people-bird-flocks.html"
     },
     {
       "category": "Space",
@@ -115,6 +115,14 @@
       "url": "https://www.livescience.com/space/black-holes/how-many-black-holes-are-in-the-milky-way"
     },
     {
+      "category": "Space",
+      "title": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
+      "source": "NASA",
+      "date": "Sun, 06 Dec 2026 05:05:00 +0000",
+      "summary": "APOD Science APOD APOD: 2026 December 6: Parker:… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. To view this […]",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/"
+    },
+    {
       "category": "Theology",
       "title": "In a Culture of Competition, Embrace the Ministry of Honoring",
       "source": "The Gospel Coalition",
@@ -147,12 +155,28 @@
       "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
     },
     {
+      "category": "Space",
+      "title": "APOD: 2026 December 5 – MESSENGER’s First Day",
+      "source": "NASA",
+      "date": "Sat, 05 Dec 2026 05:05:00 +0000",
+      "summary": "APOD Science APOD APOD: 2026 December 5 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. MESSENGER’s First Day […]",
+      "url": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/"
+    },
+    {
       "category": "Theology",
       "title": "Hope for Gen-Z’s Dating Crisis",
       "source": "The Gospel Coalition",
       "date": "Sat, 05 Dec 2026 05:00:00 +0000",
       "summary": "The statistics are bleak. An estimated one in three young adults will never marry—the highest rate of permanent singlehood in history. But we have reason for hope.",
       "url": "https://www.thegospelcoalition.org/article/hope-gen-z-dating-crisis/"
+    },
+    {
+      "category": "Space",
+      "title": "Sols 5091-5096: The Little Camera That Could",
+      "source": "NASA",
+      "date": "Sat, 05 Dec 2026 00:20:06 +0000",
+      "summary": "Written by Michelle Minitti, MAHLI Deputy Principal Investigator Earth planning date: Friday, Dec. 4, 2026 When Curiosity descended into Gale Crater more than 14 years ago, a small camera on the underbelly of the rover — the Mars Descent Imager (MARDI) — was tasked with creating a movie of the descent. From the time the […]",
+      "url": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/"
     },
     {
       "category": "Science",
