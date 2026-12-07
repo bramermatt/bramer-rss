@@ -1,150 +1,230 @@
 {
-  "lastUpdated": "2026-12-07T02:57:17.023Z",
+  "lastUpdated": "2026-12-07T23:28:49.844Z",
   "articleCount": 39,
   "articles": [
     {
-      "category": "AI",
-      "title": "Anonymous Lean proof of resolution of singularities",
-      "source": "Hacker News: Front Page",
-      "date": "Mon, 07 Dec 2026 01:58:58 +0000",
-      "summary": "Article URL: https://www.math.ias.edu/~bhatt/resolutions/index.html\nComments URL: https://news.ycombinator.com/item?id=50790089\nPoints: 32\n# Comments: 8",
-      "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html"
-    },
-    {
       "category": "Science",
-      "title": "AI is writing police reports, but studies find it doesn't save time and can introduce errors even when reviewed",
+      "title": "A distant planetary system may resemble our own in its early stages",
       "source": "Phys.org - latest science and technology news stories",
-      "date": "Sun, 06 Dec 2026 20:30:02 EST",
-      "summary": "In October 2026, Australia's ABC News reported that an AI police report-writing tool claimed that someone with a hidden firearm had \"previously made threats against (a woman's) life.\" On body-camera footage, however, the woman said the opposite: There were \"no threats or anything like that,\" according to the officer who reviewed it. They caught the error while testing the tool on a past case.",
-      "url": "https://phys.org/news/2026-12-ai-police-doesnt-errors.html"
-    },
-    {
-      "category": "AI",
-      "title": "\"ARR\" Stands for \"Fraud\"",
-      "source": "Hacker News: Front Page",
-      "date": "Sun, 06 Dec 2026 23:45:32 +0000",
-      "summary": "Article URL: https://maddo.xxx/thoughts/arr-stands-for-fraud.html\nComments URL: https://news.ycombinator.com/item?id=50789142\nPoints: 84\n# Comments: 30",
-      "url": "https://maddo.xxx/thoughts/arr-stands-for-fraud.html"
-    },
-    {
-      "category": "AI",
-      "title": "French chateau owner takes Google to court over fake reviews",
-      "source": "Hacker News: Front Page",
-      "date": "Sun, 06 Dec 2026 23:06:06 +0000",
-      "summary": "Article URL: https://www.connexionfrance.com/news/french-chateau-owner-takes-google-to-court-over-fake-reviews/823140\nComments URL: https://news.ycombinator.com/item?id=50788870\nPoints: 68\n# Comments: 29",
-      "url": "https://www.connexionfrance.com/news/french-chateau-owner-takes-google-to-court-over-fake-reviews/823140"
-    },
-    {
-      "category": "Science",
-      "title": "Elephant seal tracking suggests birds are more likely to carry bird flu between seal colonies",
-      "source": "Phys.org - latest science and technology news stories",
-      "date": "Sun, 06 Dec 2026 17:20:01 EST",
-      "summary": "A new study published in Movement Ecology has drawn on one of the Southern Ocean's longest-running time series to investigate whether southern elephant seals could carry highly pathogenic H5N1 bird flu between breeding colonies. The findings suggest that seals could pass the virus to one another at sea, but that birds remain the most likely carriers over long distances.",
-      "url": "https://phys.org/news/2026-12-elephant-tracking-birds-bird-flu.html"
-    },
-    {
-      "category": "Science",
-      "title": "Gaia observes the movements of galaxies—millions of light-years away",
-      "source": "Phys.org - latest science and technology news stories",
-      "date": "Sun, 06 Dec 2026 16:20:01 EST",
-      "summary": "Two billion stars. Hidden black holes and thousands of new exoplanets. Now the European Space Agency (ESA) is releasing the most detailed map of the Milky Way to date. The measurements even make it possible to study the movements of stars in galaxies millions of light-years away. Behind this mapping effort is Gaia, a European space telescope that, since its launch in 2013, has swept across the sky, measuring the positions, distances and motions of billions of stars.",
-      "url": "https://phys.org/news/2026-12-gaia-movements-galaxies-millions-years.html"
-    },
-    {
-      "category": "AI",
-      "title": "Prime Video drops Vought Rising trailer at CCXP Brazil",
-      "source": "Ars Technica",
-      "date": "Sun, 06 Dec 2026 17:29:12 +0000",
-      "summary": "\"We will transform you from tools of the military into symbols of prosperity.\"",
-      "url": "https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/"
+      "date": "Mon, 07 Dec 2026 18:20:04 EST",
+      "summary": "A Southwest Research Institute–led study has found similarities between PDS 70, a young protoplanetary system 370 light-years from Earth, and our own solar system in its early stages. PDS 70 is a relatively young star in the constellation Centaurus. Its planetary system is the first astronomers have directly imaged in the midst of forming planets, or protoplanets.",
+      "url": "https://phys.org/news/2026-12-distant-planetary-resemble-early-stages.html"
     },
     {
       "category": "Space",
-      "title": " 'Star Trek VI: The Undiscovered Country' at 35: This Cold War allegory was a fitting send-off for the Enterprise crew ",
-      "source": " Latest from Space.com ",
-      "date": "Sun, 06 Dec 2026 15:00:00 +0000",
-      "summary": "The 1991 'Trek' that waved farewell to the original USS Enterprise crew",
-      "url": "https://www.space.com/entertainment/space-movies-shows/star-trek-vi-the-undiscovered-country-at-35-this-cold-war-allegory-was-a-fitting-send-off-for-the-enterprise-crew"
-    },
-    {
-      "category": "Space",
-      "title": " On this day in space! Dec. 6, 1998: Astronauts officially begin construction of the International Space Station ",
-      "source": " Latest from Space.com ",
-      "date": "Sun, 06 Dec 2026 14:07:22 +0000",
-      "summary": "On Dec. 6, 1998, astronauts on the space shuttle Endeavour officially began the construction of the International Space Station. Here's why it mattered.",
-      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-6-2026"
-    },
-    {
-      "category": "Science",
-      "title": " Scientists invent a molecular 'glue' to help restore viability of aging eggs ",
-      "source": " Latest from Live Science ",
-      "date": "Sun, 06 Dec 2026 13:00:00 +0000",
-      "summary": "A new glue called TALhesin aims to prevent chromosomal errors that become more likely in eggs as they age, hindering fertility.",
-      "url": "https://www.livescience.com/health/reproductive-health/scientists-invent-a-molecular-glue-to-help-restore-viability-of-aging-eggs"
-    },
-    {
-      "category": "AI",
-      "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
-      "source": "Ars Technica",
-      "date": "Sun, 06 Dec 2026 12:15:42 +0000",
-      "summary": "Waiting four more months isn't an option for developers “on the cusp of insolvency.\"",
-      "url": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/"
-    },
-    {
-      "category": "Science",
-      "title": " Closest black hole to Earth uncovered in Gaia telescope's record-breaking map of Milky Way stars ",
-      "source": " Latest from Live Science ",
-      "date": "Sun, 06 Dec 2026 11:00:00 +0000",
-      "summary": "Hidden in the Gaia space telescope's incredible new map of the Milky Way are 23 newfound \"dormant\" black holes, including the closest black hole to Earth ever detected.",
-      "url": "https://www.livescience.com/space/black-holes/closest-black-hole-to-earth-uncovered-in-record-breaking-map-of-milky-way-stars-space-photo-of-the-week"
-    },
-    {
-      "category": "Space",
-      "title": " Do black holes destroy information? ",
-      "source": " Latest from Space.com ",
-      "date": "Sun, 06 Dec 2026 11:00:00 +0000",
-      "summary": "The universe needs to conserve information to satisfy quantum physics, and the loss of that information down black holes is a paradox that has puzzled theoretical physicists for decades.",
-      "url": "https://www.space.com/astronomy/black-holes/do-black-holes-destroy-information"
-    },
-    {
-      "category": "Science",
-      "title": " How many black holes are in the Milky Way? ",
-      "source": " Latest from Live Science ",
-      "date": "Sun, 06 Dec 2026 10:00:00 +0000",
-      "summary": "Scientists have observed only a tiny fraction of the black holes predicted to exist. How many are there in our galaxy?",
-      "url": "https://www.livescience.com/space/black-holes/how-many-black-holes-are-in-the-milky-way"
-    },
-    {
-      "category": "Space",
-      "title": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
+      "title": "NASA’s Roman Space Telescope First Images Revealed",
       "source": "NASA",
-      "date": "Sun, 06 Dec 2026 05:05:00 +0000",
-      "summary": "APOD Science APOD APOD: 2026 December 6: Parker:… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. To view this […]",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/"
+      "date": "Mon, 07 Dec 2026 23:12:16 +0000",
+      "summary": "NASA administrator Jared Isaacman presents one of the first images from NASA’s Nancy Grace Roman Space Telescope to the American Geophysical Union (AGU) audience in this Dec. 7, 2026, photo. The billion-pixel image of the Carina Nebula shows how Roman can obtain some of the largest and most detailed views yet of celestial scenes in […]",
+      "url": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/"
+    },
+    {
+      "category": "Science",
+      "title": "Oral history project speeds up with student-made speech recognition model",
+      "source": "Phys.org - latest science and technology news stories",
+      "date": "Mon, 07 Dec 2026 18:00:04 EST",
+      "summary": "In an effort to preserve family history and honor the stories of those affected by the 1975–1979 Khmer Rouge genocide, BYU students, faculty and volunteers have been working since 2016 to record, transcribe, translate and catalog thousands of stories from Cambodia's lost generation. The Cambodian Oral History Project (COHP) now has over 8,000 audio recordings of those affected by the genocide. Most stories have yet to be transcribed into Cambodian and translated into other languages.",
+      "url": "https://phys.org/news/2026-12-oral-history-student-speech-recognition.html"
+    },
+    {
+      "category": "Science",
+      "title": "Ultrafast process turns untreated wood and agricultural materials into cellulose nanocrystals",
+      "source": "Phys.org - latest science and technology news stories",
+      "date": "Mon, 07 Dec 2026 18:00:01 EST",
+      "summary": "Nanomaterials, such as cellulose nanocrystals, combine the renewability of plants with extraordinary strength, stiffness and light weight. Derived from biomass like wood, bamboo and crop stalks, they offer a sustainable, biodegradable alternative to today's plastics. However, current production methods are slow, take several stages and can damage the environment.",
+      "url": "https://phys.org/news/2026-12-ultrafast-untreated-wood-agricultural-materials.html"
+    },
+    {
+      "category": "AI",
+      "title": "Recovered files expose years of bar exam tampering in Arkansas",
+      "source": "Ars Technica",
+      "date": "Mon, 07 Dec 2026 22:30:19 +0000",
+      "summary": "Alleged tampering went on for 5 years.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/shady-spreadsheets-altered-scantrons-arkansas-bar-exam-scandal-blows-wide-open/"
+    },
+    {
+      "category": "Space",
+      "title": " On this day in space! Dec. 7, 1972: NASA launches Apollo 17 astronauts on the last crewed flight to the moon of the 20th century ",
+      "source": " Latest from Space.com ",
+      "date": "Mon, 07 Dec 2026 22:09:30 +0000",
+      "summary": "On Dec. 7, 1972, NASA launched the last crew to land on the moon with the Apollo 17 mission. Here's why it mattered.",
+      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-7-2026"
+    },
+    {
+      "category": "AI",
+      "title": "New obesity drug, retatrutide, confirmed as most powerful yet in head-to-head",
+      "source": "Ars Technica",
+      "date": "Mon, 07 Dec 2026 22:07:54 +0000",
+      "summary": "People on retatrutide lost up to 29% of weight, while those on tirzepatide lost up 23.5%.",
+      "url": "https://arstechnica.com/health/2026/12/new-obesity-drug-retatrutide-confirmed-as-most-powerful-yet-in-head-to-head/"
+    },
+    {
+      "category": "AI",
+      "title": "California orders wireless carriers to publish accurate signal strength maps",
+      "source": "Ars Technica",
+      "date": "Mon, 07 Dec 2026 21:41:12 +0000",
+      "summary": "AT&T, Verizon, and T-Mobile want to keep their internal coverage data secret.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/california-orders-wireless-carriers-to-publish-accurate-signal-strength-maps/"
+    },
+    {
+      "category": "Science",
+      "title": " Gold-covered wreaths discovered in lavish 2,200-year-old burial mound the length of a football field in Romania ",
+      "source": " Latest from Live Science ",
+      "date": "Mon, 07 Dec 2026 21:29:34 +0000",
+      "summary": "Archaeologists have unearthed six gold-covered wreaths crafted to look like myrtle and ivy, likely given to the deceased as grave goods more than two millennia ago.",
+      "url": "https://www.livescience.com/archaeology/gold-covered-wreaths-discovered-in-lavish-2-200-year-old-burial-mound-the-length-of-a-football-field-in-romania"
+    },
+    {
+      "category": "AI",
+      "title": "21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets",
+      "source": "Hacker News: Front Page",
+      "date": "Mon, 07 Dec 2026 21:20:41 +0000",
+      "summary": "Article URL: https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/\nComments URL: https://news.ycombinator.com/item?id=50800830\nPoints: 94\n# Comments: 16",
+      "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/"
+    },
+    {
+      "category": "Space",
+      "title": " NASA unveils stunning 1st images from Nancy Grace Roman Space Telescope to reveal 'just how extraordinarily beautiful the universe really is' ",
+      "source": " Latest from Space.com ",
+      "date": "Mon, 07 Dec 2026 21:17:11 +0000",
+      "summary": "NASA revealed the first science images from its powerful Nancy Grace Roman Space Telescope today (Dec. 7), and they did not disappoint.",
+      "url": "https://www.space.com/astronomy/nasa-unveils-first-photos-nancy-grace-roman-space-telescope-stunning-images"
+    },
+    {
+      "category": "Science",
+      "title": " Nancy Grace Roman telescope shows off its 'superpowers' with stunning debut photos of the universe ",
+      "source": " Latest from Live Science ",
+      "date": "Mon, 07 Dec 2026 21:09:53 +0000",
+      "summary": "On Dec. 7, NASA revealed the debut images from the Nancy Grace Roman Space Telescope. With some spanning 10 billion pixels, \"there is no screen on Earth capable of displaying them at full resolution,\" the agency said.",
+      "url": "https://www.livescience.com/space/astronomy/nancy-grace-roman-telescope-shows-off-its-superpowers-in-stunning-debut-photos-of-the-universe"
+    },
+    {
+      "category": "AI",
+      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "source": "Hacker News: Front Page",
+      "date": "Mon, 07 Dec 2026 21:06:26 +0000",
+      "summary": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/07/3\nComments URL: https://news.ycombinator.com/item?id=50800677\nPoints: 288\n# Comments: 52",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3"
+    },
+    {
+      "category": "Space",
+      "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
+      "source": "NASA",
+      "date": "Mon, 07 Dec 2026 20:37:09 +0000",
+      "summary": "Seven new views from NASA’s Nancy Grace Roman Space Telescope showcase the power of rapidly surveying the universe in high resolution and prove new technologies that ultimately will be used to directly image planets outside our solar system. These first images were unveiled Monday at the American Geophysical Union Annual Meeting in San Francisco. “The […]",
+      "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
+    },
+    {
+      "category": "Space",
+      "title": "NASA’s Roman Image of Orion Nebula Showcases Widespread Star Birth",
+      "source": "NASA",
+      "date": "Mon, 07 Dec 2026 20:36:30 +0000",
+      "summary": "Explore Roman’s Orion image to learn how the observatory extends the patchwork of small, high-res windows from previous telescopes over the entire nebula, revealing more of the star factory’s cosmic ecosystem with crisp detail.",
+      "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/"
+    },
+    {
+      "category": "Space",
+      "title": " 1st trailer for 'The Simpsons vs. The Future' drops, spoofing 'Avengers: Doomsday' with Homer as Captain America and Bart as Thor (video) ",
+      "source": " Latest from Space.com ",
+      "date": "Mon, 07 Dec 2026 19:55:48 +0000",
+      "summary": "Homer's Captain America teams up with Bart's Thor for an electrifying parody",
+      "url": "https://www.space.com/entertainment/space-movies-shows/1st-trailer-for-the-simpsons-vs-the-future-drops-spoofing-avengers-doomsday-with-homer-as-captain-america-and-bart-as-thor-video"
+    },
+    {
+      "category": "AI",
+      "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+      "source": "Hacker News: Front Page",
+      "date": "Mon, 07 Dec 2026 19:49:54 +0000",
+      "summary": "Article URL: https://cohere.com/blog/transcribe-2\nComments URL: https://news.ycombinator.com/item?id=50799662\nPoints: 185\n# Comments: 66",
+      "url": "https://cohere.com/blog/transcribe-2"
     },
     {
       "category": "Theology",
-      "title": "In a Culture of Competition, Embrace the Ministry of Honoring",
-      "source": "The Gospel Coalition",
-      "date": "Sun, 06 Dec 2026 05:00:00 +0000",
-      "summary": "Honoring is one of the most powerful ways to be a light in this dark world.",
-      "url": "https://www.thegospelcoalition.org/article/culture-competition-ministry-honoring/"
+      "title": "More than Procedural Manuals: Principles for Effective Administration",
+      "source": "9Marks",
+      "date": "Mon, 07 Dec 2026 19:40:58 +0000",
+      "summary": "Effective administration aims for faithfulness in light of eternity.\nThe post More than Procedural Manuals: Principles for Effective Administration appeared first on 9Marks.",
+      "url": "https://www.9marks.org/article/more-than-procedural-manuals-principles-for-effective-administration/?utm_source=rss&utm_medium=rss&utm_campaign=more-than-procedural-manuals-principles-for-effective-administration"
     },
     {
       "category": "Science",
-      "title": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth",
-      "source": "All Top News -- ScienceDaily",
-      "date": "Sat, 05 Dec 2026 16:29:51 EST",
-      "summary": "Scientists at EPFL have developed a new theory that could help overcome one of the biggest challenges in nuclear fusion: keeping superheated plasma stable enough to produce energy efficiently. For more than four decades, researchers have known that heating plasma beyond a critical threshold dramatically reduces turbulence and prevents heat from escaping, but predicting that threshold has remained difficult. The new theory explains how plasma flows, magnetic fields, and particle interactions work together to trigger this remarkable transformation.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261202080914.htm"
+      "title": " Glow-in-the-dark scorpion found in the Atacama Desert is a never-before-seen species ",
+      "source": " Latest from Live Science ",
+      "date": "Mon, 07 Dec 2026 19:20:13 +0000",
+      "summary": "Nighttime surveys in Chile's Atacama Desert have revealed a previously undescribed species of scorpion, Brachistosternus ascotan, which was named after a nearby salt flat.",
+      "url": "https://www.livescience.com/animals/spiders-arachnids/glow-in-the-dark-scorpion-found-in-the-atacama-desert-is-a-never-before-seen-species"
     },
     {
-      "category": "AI",
-      "title": "US official: China tested a new kind of space weapon nobody else has",
-      "source": "Ars Technica",
-      "date": "Sat, 05 Dec 2026 20:24:32 +0000",
-      "summary": "\"China appears to have done something the United States has not done.\"",
-      "url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/"
+      "category": "History",
+      "title": "Conquer or Die: The 1776 New York Campaign",
+      "source": "Journal of the American Revolution",
+      "date": "Mon, 07 Dec 2026 16:27:11 +0000",
+      "summary": "BOOK REVIEW: Conquer or Die: The 1776 New York Campaign by Mark Maloy and Dan Welch (El Dorado Hills, CA: Savas Beatie, 2026) $16.39 paperback The New York Campaign of 1776 continues to serve as a reminder of how the early years of the American Revolution unfolded. Victory was by no means guaranteed for Gen. […]\nThe post Conquer or Die: The 1776 New York Campaign appeared first on Journal of the American Revolution.",
+      "url": "https://allthingsliberty.com/2026/12/conquer-or-die-the-1776-new-york-campaign/"
+    },
+    {
+      "category": "Biblical Studies",
+      "title": "Jerusalem Camp of the Tenth Legion Found?",
+      "source": "Biblical Archaeology Society",
+      "date": "Mon, 07 Dec 2026 11:45:54 +0000",
+      "summary": "Many of us are fascinated by the Roman Empire, especially when its story intersects with Jewish and Christian history. One of the most famous such […]\nThe post Jerusalem Camp of the Tenth Legion Found? appeared first on Biblical Archaeology Society.",
+      "url": "https://www.biblicalarchaeology.org/daily/ancient-cultures/ancient-rome/jerusalem-camp-of-tenth-legion-found/"
+    },
+    {
+      "category": "Biblical Studies",
+      "title": "Tomb of Ancient Greek Noblewoman Discovered",
+      "source": "Biblical Archaeology Society",
+      "date": "Mon, 07 Dec 2026 11:00:38 +0000",
+      "summary": "During salvage excavations in central Greece, archaeologists discovered a cemetery dating to the Archaic and Classical periods (c. 800–323 BCE). It was what they discovered […]\nThe post Tomb of Ancient Greek Noblewoman Discovered appeared first on Biblical Archaeology Society.",
+      "url": "https://www.biblicalarchaeology.org/daily/ancient-cultures/tomb-of-ancient-greek-noblewoman-discovered/"
+    },
+    {
+      "category": "Science",
+      "title": "Stretching diamonds unlocks a hidden quantum power",
+      "source": "All Top News -- ScienceDaily",
+      "date": "Mon, 07 Dec 2026 04:43:30 EST",
+      "summary": "Tiny imperfections in diamonds could become the foundation for a new generation of ultra-sensitive quantum sensors. Researchers discovered that stretching or compressing diamond predictably alters the light emitted by these defects, effectively turning them into microscopic measuring instruments.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261202080928.htm"
+    },
+    {
+      "category": "Theology",
+      "title": "Pastoral Internships (with Garrett Kell)",
+      "source": "The Gospel Coalition",
+      "date": "Mon, 07 Dec 2026 05:04:16 +0000",
+      "summary": "Matt Smethurst and Ligon Duncan welcome Garrett Kell and Jason Seville to discuss how to start and structure a pastoral internship, what aspiring pastors need to learn, and how investing in future ministers blesses the wider church.",
+      "url": "https://www.thegospelcoalition.org/podcasts/everyday-pastor/pastoral-internships-garrett-kell/"
+    },
+    {
+      "category": "Theology",
+      "title": "TGC Editorial Staff: Books We Enjoyed in 2026",
+      "source": "The Gospel Coalition",
+      "date": "Mon, 07 Dec 2026 05:02:00 +0000",
+      "summary": "The Gospel Coalition editors share books they especially enjoyed in 2026. Read for recommendations of fiction and nonfiction—both new and old.",
+      "url": "https://www.thegospelcoalition.org/article/editorial-staff-books-enjoyed-2026/"
+    },
+    {
+      "category": "Theology",
+      "title": "My Top 10 Theology Stories of 2026",
+      "source": "The Gospel Coalition",
+      "date": "Mon, 07 Dec 2026 05:01:08 +0000",
+      "summary": "Collin Hansen reviews 2026 and asks what lessons we can learn, for better and worse, from our victories and defeats.",
+      "url": "https://www.thegospelcoalition.org/article/top-theology-stories-2026/"
+    },
+    {
+      "category": "Science",
+      "title": "Popular sleep supplement linked to a 90% higher risk of heart failure",
+      "source": "All Top News -- ScienceDaily",
+      "date": "Sun, 06 Dec 2026 12:27:17 EST",
+      "summary": "Long-term melatonin use has been linked to a substantially higher risk of heart failure, hospitalization, and death in a large preliminary study of adults with chronic insomnia. The surprising findings raise concerns about the long-term safety of one of the world's most popular sleep supplements, although a direct causal link remains unproven.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261203012508.htm"
+    },
+    {
+      "category": "Biblical Studies",
+      "title": "What Does the Parable of the Talents Mean?",
+      "source": "Biblical Archaeology Society",
+      "date": "Sun, 06 Dec 2026 12:00:49 +0000",
+      "summary": "Richard L. Rohrbaugh examines the Parable of the Talents’ meaning in his Biblical Views column “Reading the Bible Through Ancient Eyes” in BAR.\nThe post What Does the Parable of the Talents Mean? appeared first on Biblical Archaeology Society.",
+      "url": "https://www.biblicalarchaeology.org/daily/biblical-topics/bible-interpretation/what-does-the-parable-of-the-talents-mean/"
     },
     {
       "category": "AI",
@@ -153,30 +233,6 @@
       "date": "Sat, 05 Dec 2026 09:00:00 GMT",
       "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
       "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
-    },
-    {
-      "category": "Space",
-      "title": "APOD: 2026 December 5 – MESSENGER’s First Day",
-      "source": "NASA",
-      "date": "Sat, 05 Dec 2026 05:05:00 +0000",
-      "summary": "APOD Science APOD APOD: 2026 December 5 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. MESSENGER’s First Day […]",
-      "url": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/"
-    },
-    {
-      "category": "Theology",
-      "title": "Hope for Gen-Z’s Dating Crisis",
-      "source": "The Gospel Coalition",
-      "date": "Sat, 05 Dec 2026 05:00:00 +0000",
-      "summary": "The statistics are bleak. An estimated one in three young adults will never marry—the highest rate of permanent singlehood in history. But we have reason for hope.",
-      "url": "https://www.thegospelcoalition.org/article/hope-gen-z-dating-crisis/"
-    },
-    {
-      "category": "Space",
-      "title": "Sols 5091-5096: The Little Camera That Could",
-      "source": "NASA",
-      "date": "Sat, 05 Dec 2026 00:20:06 +0000",
-      "summary": "Written by Michelle Minitti, MAHLI Deputy Principal Investigator Earth planning date: Friday, Dec. 4, 2026 When Curiosity descended into Gale Crater more than 14 years ago, a small camera on the underbelly of the rover — the Mars Descent Imager (MARDI) — was tasked with creating a movie of the descent. From the time the […]",
-      "url": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/"
     },
     {
       "category": "Science",
@@ -195,52 +251,12 @@
       "url": "https://openai.com/index/expanding-ai-access-california-government"
     },
     {
-      "category": "Biblical Studies",
-      "title": "Antiochus IV Elephant Coin Unearthed in Israel",
-      "source": "Biblical Archaeology Society",
-      "date": "Fri, 04 Dec 2026 11:45:18 +0000",
-      "summary": "The Israel Antiquities Authority (IAA) announced the discovery of a Hellenistic-period farmstead in Ness Ziona in central Israel, where a bronze coin was found that […]\nThe post Antiochus IV Elephant Coin Unearthed in Israel appeared first on Biblical Archaeology Society.",
-      "url": "https://www.biblicalarchaeology.org/daily/archaeology-today/antiochus-iv-elephant-coin-unearthed-in-israel/"
-    },
-    {
-      "category": "Biblical Studies",
-      "title": "Paul, the Superhero",
-      "source": "Biblical Archaeology Society",
-      "date": "Fri, 04 Dec 2026 11:00:01 +0000",
-      "summary": "There are lots of miracles in the Book of Acts. To be fair, we find many “signs and wonders” in other parts of the New […]\nThe post Paul, the Superhero appeared first on Biblical Archaeology Society.",
-      "url": "https://www.biblicalarchaeology.org/daily/people-cultures-in-the-bible/people-in-the-bible/paul-the-superhero/"
-    },
-    {
-      "category": "Theology",
-      "title": "How to Have a Peaceful Holiday Season",
-      "source": "The Gospel Coalition",
-      "date": "Fri, 04 Dec 2026 05:06:03 +0000",
-      "summary": "The Prince of Peace would rule as the rightful heir to David’s throne, but the peace he brings isn’t temporary.",
-      "url": "https://www.thegospelcoalition.org/article/how-peaceful-holiday/"
-    },
-    {
       "category": "AI",
       "title": "Sierra completes 3 months of work in 2 days with Codex",
       "source": "OpenAI News",
       "date": "Fri, 04 Dec 2026 00:00:00 GMT",
       "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
       "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
-    },
-    {
-      "category": "Science",
-      "title": "Eagles hunting human-sized baboons could rewrite the story of our evolution",
-      "source": "All Top News -- ScienceDaily",
-      "date": "Thu, 03 Dec 2026 14:37:21 EST",
-      "summary": "Researchers have discovered that eagles prey on adult baboons large enough to rival some of our early human ancestors, overturning long-held assumptions about primate predators. The findings suggest that deadly threats from above may have helped shape the evolution of human cooperation and communication.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261202080908.htm"
-    },
-    {
-      "category": "Biblical Studies",
-      "title": "What Does the Mesha Stele Say?",
-      "source": "Biblical Archaeology Society",
-      "date": "Thu, 03 Dec 2026 12:00:54 +0000",
-      "summary": "The Mesha Stele details the victories of King Mesha of Moab over the kingdoms of Israel and Judah. It was found at Dibon, the capital […]\nThe post What Does the Mesha Stele Say? appeared first on Biblical Archaeology Society.",
-      "url": "https://www.biblicalarchaeology.org/daily/biblical-artifacts/inscriptions/what-does-the-mesha-stele-say/"
     },
     {
       "category": "Theology",
@@ -273,22 +289,6 @@
       "date": "Mon, 30 Nov 2026 21:47:24 +0000",
       "summary": "The gospel is “the power of God for salvation” (Rom. 1:16), but it’s also the power of God for sanctification.\nThe post Why Christians Regularly Need to Hear the Gospel Preached appeared first on 9Marks.",
       "url": "https://www.9marks.org/article/why-christians-regularly-need-to-hear-the-gospel-preached/?utm_source=rss&utm_medium=rss&utm_campaign=why-christians-regularly-need-to-hear-the-gospel-preached"
-    },
-    {
-      "category": "History",
-      "title": "The American Revolution on the Jersey Shore",
-      "source": "Journal of the American Revolution",
-      "date": "Mon, 30 Nov 2026 14:12:56 +0000",
-      "summary": "BOOK REVIEW: The American Revolution on the Jersey Shore by Michael S. Adelberg (The History Press, 2026). The long coastline that is known to many as simply the “Jersey Shore” has an interesting history, especially when it comes to the American Revolution. It was the setting for many actions committed by Patriots, Loyalists, and the […]\nThe post The American Revolution on the Jersey Shore appeared first on Journal of the American Revolution.",
-      "url": "https://allthingsliberty.com/2026/11/the-american-revolution-on-the-jersey-shore/"
-    },
-    {
-      "category": "Theology",
-      "title": "Does Your Preaching Have the Tincture of Christ in It?",
-      "source": "9Marks",
-      "date": "Wed, 25 Nov 2026 06:15:52 +0000",
-      "summary": "We want the tincture of Jesus Christ to diffuse throughout the whole of our preaching.\nThe post Does Your Preaching Have the Tincture of Christ in It? appeared first on 9Marks.",
-      "url": "https://www.9marks.org/article/does-your-preaching-have-the-tincture-of-christ-in-it/?utm_source=rss&utm_medium=rss&utm_campaign=does-your-preaching-have-the-tincture-of-christ-in-it"
     },
     {
       "category": "History",
