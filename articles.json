@@ -1,142 +1,222 @@
 {
-  "lastUpdated": "2026-12-07T23:28:49.844Z",
-  "articleCount": 39,
+  "lastUpdated": "2026-12-08T21:39:37.413Z",
+  "articleCount": 36,
   "articles": [
     {
       "category": "Science",
-      "title": "A distant planetary system may resemble our own in its early stages",
+      "title": "NASA's Mars rovers close out the year with new milestones",
       "source": "Phys.org - latest science and technology news stories",
-      "date": "Mon, 07 Dec 2026 18:20:04 EST",
-      "summary": "A Southwest Research Institute–led study has found similarities between PDS 70, a young protoplanetary system 370 light-years from Earth, and our own solar system in its early stages. PDS 70 is a relatively young star in the constellation Centaurus. Its planetary system is the first astronomers have directly imaged in the midst of forming planets, or protoplanets.",
-      "url": "https://phys.org/news/2026-12-distant-planetary-resemble-early-stages.html"
-    },
-    {
-      "category": "Space",
-      "title": "NASA’s Roman Space Telescope First Images Revealed",
-      "source": "NASA",
-      "date": "Mon, 07 Dec 2026 23:12:16 +0000",
-      "summary": "NASA administrator Jared Isaacman presents one of the first images from NASA’s Nancy Grace Roman Space Telescope to the American Geophysical Union (AGU) audience in this Dec. 7, 2026, photo. The billion-pixel image of the Carina Nebula shows how Roman can obtain some of the largest and most detailed views yet of celestial scenes in […]",
-      "url": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/"
+      "date": "Tue, 08 Dec 2026 16:30:06 EST",
+      "summary": "NASA's two Mars rovers are closing out a year of records and new science. Perseverance became the farthest-traveled vehicle on another world, while Curiosity surpassed a vertical kilometer (0.62 miles) in its ascent of Mount Sharp and is set to break a longevity record before the new year. Along the way, Curiosity's team recently came across shiny flakes that offer more insights into the planet's watery past, while Perseverance's team continues to study ancient rocks altered by early impacts.",
+      "url": "https://phys.org/news/2026-12-nasa-mars-rovers-year-milestones.html"
     },
     {
       "category": "Science",
-      "title": "Oral history project speeds up with student-made speech recognition model",
+      "title": "Twisting molecular capsules reveal the hidden handedness of terpenoids with visible light",
       "source": "Phys.org - latest science and technology news stories",
-      "date": "Mon, 07 Dec 2026 18:00:04 EST",
-      "summary": "In an effort to preserve family history and honor the stories of those affected by the 1975–1979 Khmer Rouge genocide, BYU students, faculty and volunteers have been working since 2016 to record, transcribe, translate and catalog thousands of stories from Cambodia's lost generation. The Cambodian Oral History Project (COHP) now has over 8,000 audio recordings of those affected by the genocide. Most stories have yet to be transcribed into Cambodian and translated into other languages.",
-      "url": "https://phys.org/news/2026-12-oral-history-student-speech-recognition.html"
+      "date": "Tue, 08 Dec 2026 16:30:04 EST",
+      "summary": "Helical polyaromatic capsules offer a powerful molecular tool for detecting cryptochiral terpenoids, reports a research team from Institute of Science Tokyo. Using two kinds of capsules with different cavity sizes and shapes to encapsulate terpenoids in their induced helical cavities, the researchers were able to observe intense circular dichroism signals in the visible-light region, more than 140-fold stronger than those of previous systems. The approach offers a new method for sensitive stereochemical analysis.",
+      "url": "https://phys.org/news/2026-12-molecular-capsules-reveal-hidden-handedness.html"
     },
     {
       "category": "Science",
-      "title": "Ultrafast process turns untreated wood and agricultural materials into cellulose nanocrystals",
+      "title": "Anticancer drug's bacterial origins reveal an enzyme that rearranges atoms into a ring",
       "source": "Phys.org - latest science and technology news stories",
-      "date": "Mon, 07 Dec 2026 18:00:01 EST",
-      "summary": "Nanomaterials, such as cellulose nanocrystals, combine the renewability of plants with extraordinary strength, stiffness and light weight. Derived from biomass like wood, bamboo and crop stalks, they offer a sustainable, biodegradable alternative to today's plastics. However, current production methods are slow, take several stages and can damage the environment.",
-      "url": "https://phys.org/news/2026-12-ultrafast-untreated-wood-agricultural-materials.html"
-    },
-    {
-      "category": "AI",
-      "title": "Recovered files expose years of bar exam tampering in Arkansas",
-      "source": "Ars Technica",
-      "date": "Mon, 07 Dec 2026 22:30:19 +0000",
-      "summary": "Alleged tampering went on for 5 years.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/shady-spreadsheets-altered-scantrons-arkansas-bar-exam-scandal-blows-wide-open/"
+      "date": "Tue, 08 Dec 2026 16:30:02 EST",
+      "summary": "The anticancer drug 5-azacytidine, used to treat certain blood cancers, was first chemically synthesized in 1964. Two years later, researchers discovered that it is also naturally produced by a strain of an actinomycete, a type of bacterium. But how that strain produces the compound remained unknown for nearly 60 years until now.",
+      "url": "https://phys.org/news/2026-12-anticancer-drug-bacterial-reveal-enzyme.html"
     },
     {
       "category": "Space",
-      "title": " On this day in space! Dec. 7, 1972: NASA launches Apollo 17 astronauts on the last crewed flight to the moon of the 20th century ",
+      "title": " Ripples in spacetime from black hole collisions fail to reveal the secrets of event horizons ",
       "source": " Latest from Space.com ",
-      "date": "Mon, 07 Dec 2026 22:09:30 +0000",
-      "summary": "On Dec. 7, 1972, NASA launched the last crew to land on the moon with the Apollo 17 mission. Here's why it mattered.",
-      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-7-2026"
+      "date": "Tue, 08 Dec 2026 21:00:00 +0000",
+      "summary": "Ripples in space detected last year aren't a probe of the mysterious outer boundary of a black hole, the point of no return called the event horizon, as was previously hoped.",
+      "url": "https://www.space.com/astronomy/black-holes/ripples-in-spacetime-from-black-hole-collisions-fail-to-reveal-the-secrets-of-event-horizons"
     },
     {
       "category": "AI",
-      "title": "New obesity drug, retatrutide, confirmed as most powerful yet in head-to-head",
-      "source": "Ars Technica",
-      "date": "Mon, 07 Dec 2026 22:07:54 +0000",
-      "summary": "People on retatrutide lost up to 29% of weight, while those on tirzepatide lost up 23.5%.",
-      "url": "https://arstechnica.com/health/2026/12/new-obesity-drug-retatrutide-confirmed-as-most-powerful-yet-in-head-to-head/"
+      "title": "After the Lead Detonation in Iowa",
+      "source": "Hacker News: Front Page",
+      "date": "Tue, 08 Dec 2026 20:58:32 +0000",
+      "summary": "Article URL: https://www.science.org/content/blog-post/after-lead-detonation-iowa\nComments URL: https://news.ycombinator.com/item?id=50814491\nPoints: 66\n# Comments: 11",
+      "url": "https://www.science.org/content/blog-post/after-lead-detonation-iowa"
     },
     {
       "category": "AI",
-      "title": "California orders wireless carriers to publish accurate signal strength maps",
+      "title": "What are OnlyFans creators really selling?",
+      "source": "Hacker News: Front Page",
+      "date": "Tue, 08 Dec 2026 20:38:55 +0000",
+      "summary": "Article URL: https://www.theguardian.com/news/2026/dec/08/what-are-onlyfans-creators-really-selling\nComments URL: https://news.ycombinator.com/item?id=50814242\nPoints: 21\n# Comments: 34",
+      "url": "https://www.theguardian.com/news/2026/dec/08/what-are-onlyfans-creators-really-selling"
+    },
+    {
+      "category": "Space",
+      "title": " 'Zoom in!' Scientists urge you to explore amazing 1st images from the Roman Space Telescope ",
+      "source": " Latest from Space.com ",
+      "date": "Tue, 08 Dec 2026 20:30:00 +0000",
+      "summary": "If there's one thing that scientists want you to do when exploring the first images from NASA's new Nancy Grace Roman Space Telescope, it's this: Zoom in!",
+      "url": "https://www.space.com/astronomy/zoom-in-scientists-urge-you-to-explore-amazing-1st-images-from-the-roman-space-telescope"
+    },
+    {
+      "category": "AI",
+      "title": "US government loosens block on wind power approvals",
       "source": "Ars Technica",
-      "date": "Mon, 07 Dec 2026 21:41:12 +0000",
-      "summary": "AT&T, Verizon, and T-Mobile want to keep their internal coverage data secret.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/california-orders-wireless-carriers-to-publish-accurate-signal-strength-maps/"
+      "date": "Tue, 08 Dec 2026 20:14:43 +0000",
+      "summary": "The recent infrastructure law may be driving the approvals.",
+      "url": "https://arstechnica.com/science/2026/12/us-government-loosens-block-on-wind-power-approvals/"
+    },
+    {
+      "category": "AI",
+      "title": "Trump admin can't block Utah gambling laws, US judge rules in Kalshi case",
+      "source": "Ars Technica",
+      "date": "Tue, 08 Dec 2026 20:04:38 +0000",
+      "summary": "Utah gambling ban survives despite lawsuits filed by Kalshi and US government.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cant-block-utah-gambling-laws-us-judge-rules-in-kalshi-case/"
+    },
+    {
+      "category": "Space",
+      "title": " Earth's 'temporary moon' QQ8 drifts away from our planet into deep space ",
+      "source": " Latest from Space.com ",
+      "date": "Tue, 08 Dec 2026 20:00:00 +0000",
+      "summary": "A small space rock that had become a temporary companion of the Earth and moon has slipped free of our planet's gravitational grip after a seven-month-long visit.",
+      "url": "https://www.space.com/astronomy/earth/earths-temporary-moon-qq8-drifts-away-from-our-planet-into-deep-space"
+    },
+    {
+      "category": "AI",
+      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+      "source": "Hacker News: Front Page",
+      "date": "Tue, 08 Dec 2026 19:57:30 +0000",
+      "summary": "Article URL: https://web.eecs.umich.edu/~paulgrub/essay.html\nComments URL: https://news.ycombinator.com/item?id=50813672\nPoints: 29\n# Comments: 8",
+      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html"
+    },
+    {
+      "category": "AI",
+      "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
+      "source": "Ars Technica",
+      "date": "Tue, 08 Dec 2026 19:53:50 +0000",
+      "summary": "Amazon’s new delivery robots are part of a broader push into robotics, drones.",
+      "url": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/"
     },
     {
       "category": "Science",
-      "title": " Gold-covered wreaths discovered in lavish 2,200-year-old burial mound the length of a football field in Romania ",
+      "title": " NASA's Europa Clipper spacecraft makes final flyby of Earth, locking in 2030 arrival at Jupiter ",
       "source": " Latest from Live Science ",
-      "date": "Mon, 07 Dec 2026 21:29:34 +0000",
-      "summary": "Archaeologists have unearthed six gold-covered wreaths crafted to look like myrtle and ivy, likely given to the deceased as grave goods more than two millennia ago.",
-      "url": "https://www.livescience.com/archaeology/gold-covered-wreaths-discovered-in-lavish-2-200-year-old-burial-mound-the-length-of-a-football-field-in-romania"
-    },
-    {
-      "category": "AI",
-      "title": "21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets",
-      "source": "Hacker News: Front Page",
-      "date": "Mon, 07 Dec 2026 21:20:41 +0000",
-      "summary": "Article URL: https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/\nComments URL: https://news.ycombinator.com/item?id=50800830\nPoints: 94\n# Comments: 16",
-      "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/"
-    },
-    {
-      "category": "Space",
-      "title": " NASA unveils stunning 1st images from Nancy Grace Roman Space Telescope to reveal 'just how extraordinarily beautiful the universe really is' ",
-      "source": " Latest from Space.com ",
-      "date": "Mon, 07 Dec 2026 21:17:11 +0000",
-      "summary": "NASA revealed the first science images from its powerful Nancy Grace Roman Space Telescope today (Dec. 7), and they did not disappoint.",
-      "url": "https://www.space.com/astronomy/nasa-unveils-first-photos-nancy-grace-roman-space-telescope-stunning-images"
+      "date": "Tue, 08 Dec 2026 19:15:59 +0000",
+      "summary": "The Europa Clipper spacecraft just got a final gravity assist from our planet before speeding off toward Jupiter in search of extraterrestrial life.",
+      "url": "https://www.livescience.com/space/jupiter/nasas-europa-clipper-spacecraft-makes-final-flyby-of-earth-locking-in-2030-arrival-at-jupiter"
     },
     {
       "category": "Science",
-      "title": " Nancy Grace Roman telescope shows off its 'superpowers' with stunning debut photos of the universe ",
+      "title": " Scientists unveil a tiny pill that helps the body break down booze — they call it a 'sober-recovery electrocapsule' ",
       "source": " Latest from Live Science ",
-      "date": "Mon, 07 Dec 2026 21:09:53 +0000",
-      "summary": "On Dec. 7, NASA revealed the debut images from the Nancy Grace Roman Space Telescope. With some spanning 10 billion pixels, \"there is no screen on Earth capable of displaying them at full resolution,\" the agency said.",
-      "url": "https://www.livescience.com/space/astronomy/nancy-grace-roman-telescope-shows-off-its-superpowers-in-stunning-debut-photos-of-the-universe"
+      "date": "Tue, 08 Dec 2026 18:20:00 +0000",
+      "summary": "In a proof-of-concept study, scientists showed that a tiny device could help sober up lab rats that had been intoxicated. Could it work for people?",
+      "url": "https://www.livescience.com/health/medicine-drugs/scientists-invent-an-experimental-pill-that-breaks-down-alcohol-in-the-body"
     },
     {
       "category": "AI",
-      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
-      "source": "Hacker News: Front Page",
-      "date": "Mon, 07 Dec 2026 21:06:26 +0000",
-      "summary": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/07/3\nComments URL: https://news.ycombinator.com/item?id=50800677\nPoints: 288\n# Comments: 52",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3"
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "source": "OpenAI News",
+      "date": "Tue, 08 Dec 2026 18:00:00 GMT",
+      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+      "url": "https://openai.com/index/vulnerability-response-with-ai"
     },
     {
-      "category": "Space",
-      "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
-      "source": "NASA",
-      "date": "Mon, 07 Dec 2026 20:37:09 +0000",
-      "summary": "Seven new views from NASA’s Nancy Grace Roman Space Telescope showcase the power of rapidly surveying the universe in high resolution and prove new technologies that ultimately will be used to directly image planets outside our solar system. These first images were unveiled Monday at the American Geophysical Union Annual Meeting in San Francisco. “The […]",
-      "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
+      "category": "Science",
+      "title": " Fearsome Velociraptor may actually be 4 different dinosaur species, study suggests ",
+      "source": " Latest from Live Science ",
+      "date": "Tue, 08 Dec 2026 17:10:26 +0000",
+      "summary": "The famed dinosaur Velociraptor mongoliensis is probably four species, and the technique that revealed this might uncover many other new species of dinosaurs.",
+      "url": "https://www.livescience.com/animals/dinosaurs/fearsome-velociraptor-may-actually-be-4-different-dinosaur-species-study-suggests"
     },
     {
-      "category": "Space",
-      "title": "NASA’s Roman Image of Orion Nebula Showcases Widespread Star Birth",
-      "source": "NASA",
-      "date": "Mon, 07 Dec 2026 20:36:30 +0000",
-      "summary": "Explore Roman’s Orion image to learn how the observatory extends the patchwork of small, high-res windows from previous telescopes over the entire nebula, revealing more of the star factory’s cosmic ecosystem with crisp detail.",
-      "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/"
+      "category": "Science",
+      "title": "Saturn’s icy moon may be making alien life easier to find",
+      "source": "All Top News -- ScienceDaily",
+      "date": "Tue, 08 Dec 2026 08:42:23 EST",
+      "summary": "Saturn’s moon Enceladus may have a natural mechanism that makes searching for alien life significantly easier. Researchers discovered that droplets from its hidden ocean undergo a freezing and fragmentation process that separates and concentrates chemical compounds into individual ice grains. If life exists beneath the moon’s icy crust, its molecular signatures could be concentrated in a small fraction of these particles.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261207182459.htm"
     },
     {
-      "category": "Space",
-      "title": " 1st trailer for 'The Simpsons vs. The Future' drops, spoofing 'Avengers: Doomsday' with Homer as Captain America and Bart as Thor (video) ",
-      "source": " Latest from Space.com ",
-      "date": "Mon, 07 Dec 2026 19:55:48 +0000",
-      "summary": "Homer's Captain America teams up with Bart's Thor for an electrifying parody",
-      "url": "https://www.space.com/entertainment/space-movies-shows/1st-trailer-for-the-simpsons-vs-the-future-drops-spoofing-avengers-doomsday-with-homer-as-captain-america-and-bart-as-thor-video"
+      "category": "Biblical Studies",
+      "title": "Fruit in the Bible",
+      "source": "Biblical Archaeology Society",
+      "date": "Tue, 08 Dec 2026 12:00:48 +0000",
+      "summary": "Seeds and fruit remains are exciting discoveries for archaeologists, and they provide radiocarbon data to help date buried strata. Fruit also plays an important role in the Biblical narrative.\nThe post Fruit in the Bible appeared first on Biblical Archaeology Society.",
+      "url": "https://www.biblicalarchaeology.org/daily/ancient-cultures/daily-life-and-practice/fruit-in-the-bible/"
+    },
+    {
+      "category": "Biblical Studies",
+      "title": "Genesis and Gilgamesh",
+      "source": "Biblical Archaeology Society",
+      "date": "Tue, 08 Dec 2026 12:00:17 +0000",
+      "summary": "What do the Book of Genesis and the Epic of Gilgamesh have in common? Surprisingly, a lot. Chapters 1–11 of Genesis reached their final form […]\nThe post Genesis and Gilgamesh appeared first on Biblical Archaeology Society.",
+      "url": "https://www.biblicalarchaeology.org/daily/ancient-cultures/genesis-and-gilgamesh/"
     },
     {
       "category": "AI",
-      "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
-      "source": "Hacker News: Front Page",
-      "date": "Mon, 07 Dec 2026 19:49:54 +0000",
-      "summary": "Article URL: https://cohere.com/blog/transcribe-2\nComments URL: https://news.ycombinator.com/item?id=50799662\nPoints: 185\n# Comments: 66",
-      "url": "https://cohere.com/blog/transcribe-2"
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "source": "OpenAI News",
+      "date": "Tue, 08 Dec 2026 08:00:00 GMT",
+      "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex"
+    },
+    {
+      "category": "Theology",
+      "title": "Experience God’s Presence in Your Everyday",
+      "source": "The Gospel Coalition",
+      "date": "Tue, 08 Dec 2026 05:06:00 +0000",
+      "summary": "The good news came to these men amid their ordinary faithfulness. I wonder if the same could be true for us.",
+      "url": "https://www.thegospelcoalition.org/article/experience-presence-everyday/"
+    },
+    {
+      "category": "Theology",
+      "title": "Themelios 51.3",
+      "source": "The Gospel Coalition",
+      "date": "Tue, 08 Dec 2026 05:03:24 +0000",
+      "summary": "The new winter 2026 issue of ‘Themelios’ has 179 pages of editorials, articles, and book reviews.",
+      "url": "https://www.thegospelcoalition.org/article/themelios-51-3/"
+    },
+    {
+      "category": "AI",
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "source": "OpenAI News",
+      "date": "Tue, 08 Dec 2026 05:00:00 GMT",
+      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+      "url": "https://openai.com/index/millennium-expands-openai-access"
+    },
+    {
+      "category": "Theology",
+      "title": "View the Apostles’ Creed Through a Fresh Lens",
+      "source": "The Gospel Coalition",
+      "date": "Tue, 08 Dec 2026 05:00:00 +0000",
+      "summary": "Telling yourself the story of God’s goodness in the gospel is essential for the Christian life. The creeds are here to help.",
+      "url": "https://www.thegospelcoalition.org/article/apostles-creed-fresh-lens/"
+    },
+    {
+      "category": "Science",
+      "title": "Scientists discover how to destroy nearly indestructible “forever chemicals”",
+      "source": "All Top News -- ScienceDaily",
+      "date": "Mon, 07 Dec 2026 22:20:21 EST",
+      "summary": "Scientists have developed an innovative technology that uses hydrogen and palladium nanoparticles to break apart notoriously persistent forever chemicals. The system removed more than 90% of six tested PFAS compounds while chemically dismantling much of their extraordinarily durable structure.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261207182504.htm"
+    },
+    {
+      "category": "History",
+      "title": "Loyalist Privateers and Their Voyages Along the Jersey Shore",
+      "source": "Journal of the American Revolution",
+      "date": "Tue, 08 Dec 2026 01:00:38 +0000",
+      "summary": "The last decade has yielded at least nine books on Revolutionary War privateering.[1] While American privateers roamed the Atlantic and even took prizes in distant European waters, the most concentrated area of privateer activity was the sea lanes to and from New York City, including the adjacent New Jersey shore—the hub of British shipping activity […]\nThe post Loyalist Privateers and Their Voyages Along the Jersey Shore appeared first on Journal of the American Revolution.",
+      "url": "https://allthingsliberty.com/2026/12/loyalist-privateers-and-their-voyages-along-the-jersey-shore/"
+    },
+    {
+      "category": "Science",
+      "title": "MIT physicists push a surprisingly large object to the brink of the quantum world",
+      "source": "All Top News -- ScienceDaily",
+      "date": "Mon, 07 Dec 2026 19:42:14 EST",
+      "summary": "MIT physicists have brought a surprisingly large object to the brink of the quantum world simply by measuring its movements. Using laser light and sophisticated data filtering, the researchers stripped away much of the ordinary vibrational noise in a mechanical beam about as long as the width of a human hair. The achievement pushes the boundaries of quantum physics and could help scientists finally determine whether gravity obeys quantum rules.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261207182454.htm"
     },
     {
       "category": "Theology",
@@ -145,14 +225,6 @@
       "date": "Mon, 07 Dec 2026 19:40:58 +0000",
       "summary": "Effective administration aims for faithfulness in light of eternity.\nThe post More than Procedural Manuals: Principles for Effective Administration appeared first on 9Marks.",
       "url": "https://www.9marks.org/article/more-than-procedural-manuals-principles-for-effective-administration/?utm_source=rss&utm_medium=rss&utm_campaign=more-than-procedural-manuals-principles-for-effective-administration"
-    },
-    {
-      "category": "Science",
-      "title": " Glow-in-the-dark scorpion found in the Atacama Desert is a never-before-seen species ",
-      "source": " Latest from Live Science ",
-      "date": "Mon, 07 Dec 2026 19:20:13 +0000",
-      "summary": "Nighttime surveys in Chile's Atacama Desert have revealed a previously undescribed species of scorpion, Brachistosternus ascotan, which was named after a nearby salt flat.",
-      "url": "https://www.livescience.com/animals/spiders-arachnids/glow-in-the-dark-scorpion-found-in-the-atacama-desert-is-a-never-before-seen-species"
     },
     {
       "category": "History",
@@ -171,94 +243,6 @@
       "url": "https://www.biblicalarchaeology.org/daily/ancient-cultures/ancient-rome/jerusalem-camp-of-tenth-legion-found/"
     },
     {
-      "category": "Biblical Studies",
-      "title": "Tomb of Ancient Greek Noblewoman Discovered",
-      "source": "Biblical Archaeology Society",
-      "date": "Mon, 07 Dec 2026 11:00:38 +0000",
-      "summary": "During salvage excavations in central Greece, archaeologists discovered a cemetery dating to the Archaic and Classical periods (c. 800–323 BCE). It was what they discovered […]\nThe post Tomb of Ancient Greek Noblewoman Discovered appeared first on Biblical Archaeology Society.",
-      "url": "https://www.biblicalarchaeology.org/daily/ancient-cultures/tomb-of-ancient-greek-noblewoman-discovered/"
-    },
-    {
-      "category": "Science",
-      "title": "Stretching diamonds unlocks a hidden quantum power",
-      "source": "All Top News -- ScienceDaily",
-      "date": "Mon, 07 Dec 2026 04:43:30 EST",
-      "summary": "Tiny imperfections in diamonds could become the foundation for a new generation of ultra-sensitive quantum sensors. Researchers discovered that stretching or compressing diamond predictably alters the light emitted by these defects, effectively turning them into microscopic measuring instruments.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261202080928.htm"
-    },
-    {
-      "category": "Theology",
-      "title": "Pastoral Internships (with Garrett Kell)",
-      "source": "The Gospel Coalition",
-      "date": "Mon, 07 Dec 2026 05:04:16 +0000",
-      "summary": "Matt Smethurst and Ligon Duncan welcome Garrett Kell and Jason Seville to discuss how to start and structure a pastoral internship, what aspiring pastors need to learn, and how investing in future ministers blesses the wider church.",
-      "url": "https://www.thegospelcoalition.org/podcasts/everyday-pastor/pastoral-internships-garrett-kell/"
-    },
-    {
-      "category": "Theology",
-      "title": "TGC Editorial Staff: Books We Enjoyed in 2026",
-      "source": "The Gospel Coalition",
-      "date": "Mon, 07 Dec 2026 05:02:00 +0000",
-      "summary": "The Gospel Coalition editors share books they especially enjoyed in 2026. Read for recommendations of fiction and nonfiction—both new and old.",
-      "url": "https://www.thegospelcoalition.org/article/editorial-staff-books-enjoyed-2026/"
-    },
-    {
-      "category": "Theology",
-      "title": "My Top 10 Theology Stories of 2026",
-      "source": "The Gospel Coalition",
-      "date": "Mon, 07 Dec 2026 05:01:08 +0000",
-      "summary": "Collin Hansen reviews 2026 and asks what lessons we can learn, for better and worse, from our victories and defeats.",
-      "url": "https://www.thegospelcoalition.org/article/top-theology-stories-2026/"
-    },
-    {
-      "category": "Science",
-      "title": "Popular sleep supplement linked to a 90% higher risk of heart failure",
-      "source": "All Top News -- ScienceDaily",
-      "date": "Sun, 06 Dec 2026 12:27:17 EST",
-      "summary": "Long-term melatonin use has been linked to a substantially higher risk of heart failure, hospitalization, and death in a large preliminary study of adults with chronic insomnia. The surprising findings raise concerns about the long-term safety of one of the world's most popular sleep supplements, although a direct causal link remains unproven.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261203012508.htm"
-    },
-    {
-      "category": "Biblical Studies",
-      "title": "What Does the Parable of the Talents Mean?",
-      "source": "Biblical Archaeology Society",
-      "date": "Sun, 06 Dec 2026 12:00:49 +0000",
-      "summary": "Richard L. Rohrbaugh examines the Parable of the Talents’ meaning in his Biblical Views column “Reading the Bible Through Ancient Eyes” in BAR.\nThe post What Does the Parable of the Talents Mean? appeared first on Biblical Archaeology Society.",
-      "url": "https://www.biblicalarchaeology.org/daily/biblical-topics/bible-interpretation/what-does-the-parable-of-the-talents-mean/"
-    },
-    {
-      "category": "AI",
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "source": "OpenAI News",
-      "date": "Sat, 05 Dec 2026 09:00:00 GMT",
-      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
-      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
-    },
-    {
-      "category": "Science",
-      "title": "Popular joint pain supplement glucosamine linked to faster Alzheimer’s progression",
-      "source": "All Top News -- ScienceDaily",
-      "date": "Fri, 04 Dec 2026 13:28:02 EST",
-      "summary": "Researchers have uncovered a troubling link between glucosamine, a popular joint health supplement, and a 25% higher likelihood of progressing from mild cognitive impairment to dementia. The findings point to a hidden metabolic dysfunction that may contribute to Alzheimer’s progression and could offer a new target for treatment.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261203012316.htm"
-    },
-    {
-      "category": "AI",
-      "title": "Expanding AI access for California’s public servants",
-      "source": "OpenAI News",
-      "date": "Fri, 04 Dec 2026 16:00:00 GMT",
-      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-      "url": "https://openai.com/index/expanding-ai-access-california-government"
-    },
-    {
-      "category": "AI",
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
-      "source": "OpenAI News",
-      "date": "Fri, 04 Dec 2026 00:00:00 GMT",
-      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
-    },
-    {
       "category": "Theology",
       "title": "How Church Administration Serves the Church’s Spiritual Health",
       "source": "9Marks",
@@ -273,14 +257,6 @@
       "date": "Wed, 02 Dec 2026 19:19:27 +0000",
       "summary": "Upon establishing himself in Nantes in 1779 as Virginia’s agent in Europe, Philip Mazzei’s first step was to open correspondence with Virginia, particularly with Thomas Jefferson. He explained that, lacking official documentation—having disposed of his papers at the time of his capture by the British, with no duplicates yet forwarded from Virginia—he was unable to […]\nThe post Philip Mazzei and the American Revolution—Virginia’s Agent in Europe appeared first on Journal of the American Revolution.",
       "url": "https://allthingsliberty.com/2026/12/philip-mazzei-and-the-american-revolution-virginias-agent-in-europe/"
-    },
-    {
-      "category": "History",
-      "title": "Enslaved Agency, Planter Panic, and Dunmore’s Proclamation",
-      "source": "Journal of the American Revolution",
-      "date": "Tue, 01 Dec 2026 03:00:29 +0000",
-      "summary": "In early-mid 1775 the Colonial American air was ripe with tension and revolt. From the cities that grew tired of British oppression, to the Appalachian boundary established by the Royal Proclamation of 1763, to the plantations of the southern colonies, cries for freedom and liberty echoed—but not for all. While American colonists were acting, making […]\nThe post Enslaved Agency, Planter Panic, and Dunmore’s Proclamation appeared first on Journal of the American Revolution.",
-      "url": "https://allthingsliberty.com/2026/11/enslaved-agency-planter-panic-and-dunmores-proclamation/"
     },
     {
       "category": "Theology",
