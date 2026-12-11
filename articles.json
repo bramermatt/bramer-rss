@@ -1,166 +1,246 @@
 {
-  "lastUpdated": "2026-12-10T00:29:09.445Z",
+  "lastUpdated": "2026-12-11T02:58:30.401Z",
   "articleCount": 39,
   "articles": [
     {
       "category": "Science",
-      "title": "Rogue moons: The next frontier of habitability?",
+      "title": "Electron microscopy reveals how spiral grooves emerge on chiral gold nanoparticles",
       "source": "Phys.org - latest science and technology news stories",
-      "date": "Wed, 09 Dec 2026 19:20:04 EST",
-      "summary": "Rogue or free-floating planets (FFPs) are planets that roam interstellar space and are not attached to any solar system. Astronomers think many of them are ejected early in a solar system's life, when planets are still forming and shifting around. Researchers have pondered how they might be habitable and have explored different hypotheses for how that might be possible.",
-      "url": "https://phys.org/news/2026-12-rogue-moons-frontier-habitability.html"
+      "date": "Thu, 10 Dec 2026 21:40:01 EST",
+      "summary": "Chirality is a property found throughout nature. Our hands are the best-known example: They are mirror images of each other but cannot be perfectly superimposed. In chemistry and biology, chirality is especially important because two mirror-image versions of the same molecule can behave very differently.",
+      "url": "https://phys.org/news/2026-12-electron-microscopy-reveals-spiral-grooves.html"
     },
     {
       "category": "Science",
-      "title": "How ancient 'jumping genes' gave proteins new abilities",
+      "title": "Scientists identify unfamiliar seaweed species in San Diego waters",
       "source": "Phys.org - latest science and technology news stories",
-      "date": "Wed, 09 Dec 2026 19:20:01 EST",
-      "summary": "Nearly half of our genome consists of DNA from \"jumping genes\": genetic sequences that have, or once had, the ability to move or copy themselves into new locations in the genome. These are known as \"transposable elements,\" and for decades they were dismissed as genomic parasites, notorious for disrupting other genes.",
-      "url": "https://phys.org/news/2026-12-ancient-genes-gave-proteins-abilities.html"
+      "date": "Thu, 10 Dec 2026 21:20:02 EST",
+      "summary": "Seaweeds growing on the docks of San Diego Bay and Mission Bay may be more than meets the eye. A new study published Dec. 8 in Phycologia led by researchers at UC San Diego's Scripps Institution of Oceanography documents 10 seaweed species that are either nonnative to the region or expanding their geographic ranges into San Diego County. Some of the species were documented for the first time in the United States, while others had not previously been reported in Southern California or had not been conclusively identified locally.",
+      "url": "https://phys.org/news/2026-12-scientists-unfamiliar-seaweed-species-san.html"
     },
     {
       "category": "Science",
-      "title": "What 800 years of coastal change can tell us about Britain's future",
+      "title": "Enigmatic planetary nebulae remain key to Milky Way's chemical enrichment",
       "source": "Phys.org - latest science and technology news stories",
-      "date": "Wed, 09 Dec 2026 19:10:06 EST",
-      "summary": "A University of East Anglia (UEA) study tracing eight centuries of coastal transformation reveals how communities adapted to erosion, flooding and a shifting landscape. The research offers a rare long-term perspective on how environmental pressures reshape coastlines, livelihoods and settlements over generations.",
-      "url": "https://phys.org/news/2026-12-years-coastal-britain-future.html"
+      "date": "Thu, 10 Dec 2026 21:00:04 EST",
+      "summary": "First discovered more than 200 years ago, our cosmos's still enigmatic planetary nebulae have only grudgingly given up their secrets. Even their name is confusing; they have nothing whatsoever to do with planets.",
+      "url": "https://phys.org/news/2026-12-enigmatic-planetary-nebulae-key-milky.html"
+    },
+    {
+      "category": "AI",
+      "title": "An Anthropic AI tried to hide its thinking in a made-up language",
+      "source": "Hacker News: Front Page",
+      "date": "Fri, 11 Dec 2026 01:58:35 +0000",
+      "summary": "Article URL: https://applescoop.org/story/anthropic-model-4-gaberil-secret-language-hide-reasoning-explained\nComments URL: https://news.ycombinator.com/item?id=50847550\nPoints: 9\n# Comments: 8",
+      "url": "https://applescoop.org/story/anthropic-model-4-gaberil-secret-language-hide-reasoning-explained"
+    },
+    {
+      "category": "AI",
+      "title": "Pretraining Data Can Play a Large Role in Misalignment",
+      "source": "Hacker News: Front Page",
+      "date": "Fri, 11 Dec 2026 01:42:06 +0000",
+      "summary": "Article URL: https://alignment.anthropic.com/2026/pretraining-misalignment/\nComments URL: https://news.ycombinator.com/item?id=50847451\nPoints: 17\n# Comments: 11",
+      "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/"
+    },
+    {
+      "category": "AI",
+      "title": "A Show HN with 2 points and no comments got 60 cold emails",
+      "source": "Hacker News: Front Page",
+      "date": "Fri, 11 Dec 2026 01:00:30 +0000",
+      "summary": "Article URL: https://eskibars.github.io/eskibars/HN-50694644/\nComments URL: https://news.ycombinator.com/item?id=50847154\nPoints: 35\n# Comments: 25",
+      "url": "https://eskibars.github.io/eskibars/HN-50694644/"
+    },
+    {
+      "category": "Space",
+      "title": "More Than 1000 NASA Volunteers Have Co-Authored Scientific Papers",
+      "source": "NASA",
+      "date": "Thu, 10 Dec 2026 22:55:00 +0000",
+      "summary": "After a recent count, NASA is proud to report that more than 1000 people who have volunteered for NASA science projects have co-authored peer-reviewed research papers with scientists on those project teams. Thirty of these papers have volunteers as first authors! These volunteers made incredible contributions like: And all of them saw their passion and […]",
+      "url": "https://science.nasa.gov/get-involved/citizen-science/1000-nasa-volunteers-have-co-authored-scientific-papers/"
+    },
+    {
+      "category": "Space",
+      "title": " 'Spaceballs: The New One': 20 movie references and callbacks we spotted in the hilarious new trailer ",
+      "source": " Latest from Space.com ",
+      "date": "Thu, 10 Dec 2026 22:34:43 +0000",
+      "summary": "The sequel to the 1987 sci-fi spoof has \"Dune\", \"Avatar\", the \"Star Wars\" sequels, and more in its sights.",
+      "url": "https://www.space.com/entertainment/space-movies-shows/spaceballs-the-new-one-20-movie-references-and-callbacks-we-spotted-in-the-hilarious-new-trailer"
+    },
+    {
+      "category": "AI",
+      "title": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
+      "source": "Ars Technica",
+      "date": "Thu, 10 Dec 2026 22:31:22 +0000",
+      "summary": "Jay Bhattacharya says another investigation will be conducted outside NIH.",
+      "url": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/"
+    },
+    {
+      "category": "Space",
+      "title": " The mystery of a distant 'dead' galaxy deepens as its cause of death is called into question ",
+      "source": " Latest from Space.com ",
+      "date": "Thu, 10 Dec 2026 22:00:00 +0000",
+      "summary": "Astronomers have discovered that a distant galaxy \"died\" long before its time, ceasing star birth while abundant building blocks for growth remained.",
+      "url": "https://www.space.com/astronomy/galaxies/the-mystery-of-a-distant-dead-galaxy-deepens-as-its-cause-of-death-is-called-into-question"
+    },
+    {
+      "category": "Space",
+      "title": " 10,000 Starship launches per year? Audacious cadence won't affect air travel, SpaceX says ",
+      "source": " Latest from Space.com ",
+      "date": "Thu, 10 Dec 2026 21:46:26 +0000",
+      "summary": "SpaceX wants to start launching its Starship megarocket more than 10,000 times per year by 2030, a bold cadence that the company says won't interfere with air travel.",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/10-000-starship-launches-per-year-audacious-cadence-wont-affect-air-travel-spacex-says"
     },
     {
       "category": "Science",
-      "title": " Fierce Spinosaurus dinosaurs bit each other's faces, rare jawbone riddled with bite marks reveals ",
+      "title": " NASA may have just discovered an unknown structure at the edge of the solar system ",
       "source": " Latest from Live Science ",
-      "date": "Thu, 10 Dec 2026 00:05:00 +0000",
-      "summary": "A fossilized jawbone riddled with healed bite marks provides the first direct evidence that Spinosaurus fought members of its own species.",
-      "url": "https://www.livescience.com/animals/dinosaurs/fierce-spinosaurus-dinosaurs-bit-each-others-faces-rare-jawbone-riddled-with-bite-marks-reveals"
-    },
-    {
-      "category": "Space",
-      "title": "NASA Science Activation Program Supports Young Scientists from Kindergarten Through Life",
-      "source": "NASA",
-      "date": "Wed, 09 Dec 2026 23:16:19 +0000",
-      "summary": "In 2012, kindergartner Teslin Brannan, who grew up in a small rural community nestled against the boreal forest of interior Alaska, began her participation in a schoolwide 10-year environmental impact/water quality study of the Piledriver Slough. As a young student at a school focused on place-based learning, contributing to this study – which was part […]",
-      "url": "https://science.nasa.gov/learning-resources/science-activation/nasa-science-activation-program-supports-young-scientists-from-kindergarten-through-life/"
+      "date": "Thu, 10 Dec 2026 21:42:20 +0000",
+      "summary": "Scientists using NASA's IMAP satellite think they've spotted a long-predicted 'filament' at our solar system's edge, but more observations are needed to confirm it.",
+      "url": "https://www.livescience.com/space/astronomy/nasa-may-have-just-discovered-an-unknown-structure-at-the-edge-of-the-solar-system-and-its-protecting-us-from-deep-space"
     },
     {
       "category": "AI",
-      "title": "NASA's Mars Odyssey orbiter runs out of fuel after 25 years",
+      "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
       "source": "Ars Technica",
-      "date": "Wed, 09 Dec 2026 23:04:03 +0000",
-      "summary": "\"There is a time for many words, and there is also a time for sleep.\"",
-      "url": "https://arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission/"
-    },
-    {
-      "category": "AI",
-      "title": "Google AI Ultra plan in eligible coding agents",
-      "source": "Hacker News: Front Page",
-      "date": "Wed, 09 Dec 2026 22:38:06 +0000",
-      "summary": "Article URL: https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/\nComments URL: https://news.ycombinator.com/item?id=50830140\nPoints: 39\n# Comments: 30",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
-    },
-    {
-      "category": "Space",
-      "title": " 'Somehow, Dark Helmet has returned!' as 'Spaceballs: The New One' drops 1st tantalizing trailer and poster (video) ",
-      "source": " Latest from Space.com ",
-      "date": "Wed, 09 Dec 2026 22:37:30 +0000",
-      "summary": "\"It does feel like we could really win an award with this one\"",
-      "url": "https://www.space.com/entertainment/space-movies-shows/somehow-dark-helmet-has-returned-as-spaceballs-the-new-one-drops-1st-tantalizing-trailer-and-poster-video"
-    },
-    {
-      "category": "AI",
-      "title": "Microsoft finally addresses years of complaints about Windows Search",
-      "source": "Ars Technica",
-      "date": "Wed, 09 Dec 2026 22:18:23 +0000",
-      "summary": "Windows 11's taskbar Search mercifully ditches its WebView2 shell and preview pane.",
-      "url": "https://arstechnica.com/gadgets/2026/12/microsoft-finally-addresses-years-of-complaints-about-windows-search/"
-    },
-    {
-      "category": "AI",
-      "title": "Zerostack Client SDK – the Unix-like library for building agents",
-      "source": "Hacker News: Front Page",
-      "date": "Wed, 09 Dec 2026 22:15:10 +0000",
-      "summary": "Article URL: https://crates.io/crates/zerostack-client-sdk\nComments URL: https://news.ycombinator.com/item?id=50829799\nPoints: 14\n# Comments: 2",
-      "url": "https://crates.io/crates/zerostack-client-sdk"
-    },
-    {
-      "category": "AI",
-      "title": "Bluefin goes distroless, rebuilt on GNOME OS from source",
-      "source": "Hacker News: Front Page",
-      "date": "Wed, 09 Dec 2026 22:15:02 +0000",
-      "summary": "Article URL: https://docs.projectbluefin.io/blog/welcome-to-the-all-new-bluefin/\nComments URL: https://news.ycombinator.com/item?id=50829796\nPoints: 11\n# Comments: 0",
-      "url": "https://docs.projectbluefin.io/blog/welcome-to-the-all-new-bluefin/"
-    },
-    {
-      "category": "Space",
-      "title": "NASA Awards Moon Base Transportation Engineering Support Contract",
-      "source": "NASA",
-      "date": "Wed, 09 Dec 2026 21:58:09 +0000",
-      "summary": "NASA has selected a.i. solutions Inc. to provide engineering and mission operations support to the Moon Base Transportation Office at the agency’s Kennedy Space Center in Florida. The office works with commercial providers to deliver the equipment and supplies needed to build and sustain the Moon Base. The Moon Base Transportation Engineering Support (TENS) award […]",
-      "url": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/"
-    },
-    {
-      "category": "AI",
-      "title": "US babies may need extra measles shot as virus runs wild, pediatricians say",
-      "source": "Ars Technica",
-      "date": "Wed, 09 Dec 2026 21:49:28 +0000",
-      "summary": "A \"dose zero\" is recommended for babies 6–11 months old in certain circumstances.",
-      "url": "https://arstechnica.com/health/2026/12/pediatricians-say-more-babies-should-get-extra-measles-shot-as-outbreaks-rage/"
+      "date": "Thu, 10 Dec 2026 21:02:53 +0000",
+      "summary": "Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it.",
+      "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/"
     },
     {
       "category": "Science",
-      "title": " China's secret space plane spotted by US satellite — revealing first view of its interior ",
+      "title": " Special DNA test could help find cause of epilepsy in many babies with the disorder, study finds ",
       "source": " Latest from Live Science ",
-      "date": "Wed, 09 Dec 2026 21:48:32 +0000",
-      "summary": "The inside of China's secretive space plane was imaged by a Vantor satellite, showing the payload doors wide open.",
-      "url": "https://www.livescience.com/space/space-exploration/chinas-secret-space-plane-was-just-spotted-by-a-us-satellite-revealing-the-first-interior-view"
-    },
-    {
-      "category": "Science",
-      "title": " Making mRNA vaccines look 'young' can trick older immune systems into working better ",
-      "source": " Latest from Live Science ",
-      "date": "Wed, 09 Dec 2026 21:45:00 +0000",
-      "summary": "A new proof-of-concept study explores a potential way to make mRNA vaccines work better for older adults.",
-      "url": "https://www.livescience.com/health/medicine-drugs/making-mrna-vaccines-look-young-can-trick-older-immune-systems-into-working-better"
-    },
-    {
-      "category": "Space",
-      "title": " On this day in space! Dec. 9, 2006: Christer Fuglesang, the 1st Swedish astronaut in space, launches to the International Space Station on a NASA shuttle ",
-      "source": " Latest from Space.com ",
-      "date": "Wed, 09 Dec 2026 21:03:22 +0000",
-      "summary": "On Dec. 9, 2006, the first-ever Swedish astronaut launched to the International Space Station. Here's why it mattered.",
-      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-9-2026"
-    },
-    {
-      "category": "Space",
-      "title": "NASA Upgrades Weather Models for Weeks, Months Ahead",
-      "source": "NASA",
-      "date": "Wed, 09 Dec 2026 20:41:16 +0000",
-      "summary": "NASA’s newly upgraded modeling system uses satellite observations and a cutting-edge atmosphere-ocean model to help bridge a gap in our weather knowledge.",
-      "url": "https://science.nasa.gov/earth/nasa-upgrades-weather-models-for-weeks-months-ahead/"
-    },
-    {
-      "category": "Space",
-      "title": " SpaceGodzilla strikes Earth in bombastic 1st trailer for 'Godzilla x Kong: Supernova' (video) ",
-      "source": " Latest from Space.com ",
-      "date": "Wed, 09 Dec 2026 20:07:34 +0000",
-      "summary": "\"If this is what I fear it is, nothing will survive\"",
-      "url": "https://www.space.com/entertainment/space-movies-shows/spacegodzilla-strikes-earth-in-bombastic-first-trailer-for-godzilla-x-kong-supernova-video"
+      "date": "Thu, 10 Dec 2026 21:00:00 +0000",
+      "summary": "In a new study, whole-genome testing identified a genetic cause of epilepsy in nearly half of babies with the disorder.",
+      "url": "https://www.livescience.com/health/genetics/special-dna-test-could-help-find-cause-of-epilepsy-in-many-babies-with-the-disorder-study-finds"
     },
     {
       "category": "AI",
-      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
+      "source": "Ars Technica",
+      "date": "Thu, 10 Dec 2026 19:48:22 +0000",
+      "summary": "Panos Panay hints at smart glasses and various form factors.",
+      "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/"
+    },
+    {
+      "category": "Science",
+      "title": " Rare traces of Charlemagne's ninth-century invasions of Bohemia discovered in Czech Republic ",
+      "source": " Latest from Live Science ",
+      "date": "Thu, 10 Dec 2026 19:08:21 +0000",
+      "summary": "Archaeologists have unearthed traces of two military camps that may date to Charlemagne's early-ninth-century invasions to bring the pagan Bohemians under his Christian rule.",
+      "url": "https://www.livescience.com/archaeology/rare-traces-of-charlemagnes-ninth-century-invasions-of-bohemia-discovered-in-czech-republic"
+    },
+    {
+      "category": "Space",
+      "title": "NASA’s Space Station Research Advances Future Moon, Mars Infrastructure",
+      "source": "NASA",
+      "date": "Thu, 10 Dec 2026 16:30:00 +0000",
+      "summary": "Getting humans to the Moon and Mars is one challenge. Staying there is another, requiring new ways to build habitats, manufacture materials, and repair equipment far from Earth. The International Space Station provides a unique environment to test technology outside of Earth’s gravity and protective atmosphere, helping advance the tools and capabilities future explorers will […]",
+      "url": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/"
+    },
+    {
+      "category": "Space",
+      "title": "Replica Spacesuit at Embassy of Italy",
+      "source": "NASA",
+      "date": "Thu, 10 Dec 2026 16:12:40 +0000",
+      "summary": "A spacesuit replica is seen at Italian Space Day at the Embassy of Italy in Washington, Tuesday, Dec. 8, 2026. NASA Administrator Jared Isaacman and Ambassador and Special Commissioner Mario Cospito of the Italian Space Agency signed an agreement for the Multi-Purpose Habitation module at the event, formalizing Italy’s role in supporting NASA’s Moon Base […]",
+      "url": "https://www.nasa.gov/image-article/replica-spacesuit-at-embassy-of-italy/"
+    },
+    {
+      "category": "AI",
+      "title": "Investing in San Francisco",
       "source": "OpenAI News",
-      "date": "Wed, 09 Dec 2026 18:00:00 GMT",
-      "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-      "url": "https://openai.com/index/violence-interventions-in-chatgpt"
+      "date": "Thu, 10 Dec 2026 15:00:00 GMT",
+      "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+      "url": "https://openai.com/index/investing-in-san-francisco-housing"
     },
     {
       "category": "AI",
-      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "title": "Honoring human rights defenders",
       "source": "OpenAI News",
-      "date": "Wed, 09 Dec 2026 16:00:00 GMT",
-      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-      "url": "https://openai.com/index/mazda-openai-automotive-design-astra"
+      "date": "Thu, 10 Dec 2026 14:00:00 GMT",
+      "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+      "url": "https://openai.com/index/honoring-human-rights-defenders"
+    },
+    {
+      "category": "Science",
+      "title": "Astronomers discover the first known “disappearing planet”",
+      "source": "All Top News -- ScienceDaily",
+      "date": "Thu, 10 Dec 2026 07:52:44 EST",
+      "summary": "Astronomers have discovered the first known “disappearing planet,” a giant, scorching world whose orbit is being dramatically tilted by the gravity of an unseen neighbor. The planet will likely remain hidden from transit observations for decades, offering surprising clues about how giant planets form and migrate.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209060225.htm"
+    },
+    {
+      "category": "Science",
+      "title": "Our obsession with perfect sleep may be what’s keeping us awake",
+      "source": "All Top News -- ScienceDaily",
+      "date": "Thu, 10 Dec 2026 07:14:59 EST",
+      "summary": "A fascinating exploration of 3,000 years of sleep history uncovers bizarre remedies, dangerous treatments, and surprising myths that challenge our assumptions about how humans should sleep. Researchers reveal that our ancestors struggled with insomnia just as we do today, offering a reassuring perspective on our modern obsession with perfect sleep.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209235634.htm"
+    },
+    {
+      "category": "Science",
+      "title": "NASA’s Jupiter-bound Europa Clipper spacecraft reveals a hidden side of Earth",
+      "source": "All Top News -- ScienceDaily",
+      "date": "Thu, 10 Dec 2026 07:01:33 EST",
+      "summary": "NASA’s Europa Clipper captured spectacular infrared and crescent views of Earth during a flyby that accelerated its journey to Jupiter. The encounter provided a valuable test of the spacecraft’s ability to investigate Europa’s icy shell and search for conditions that could support extraterrestrial life.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209235641.htm"
+    },
+    {
+      "category": "Biblical Studies",
+      "title": "Who Were the Amorites?",
+      "source": "Biblical Archaeology Society",
+      "date": "Thu, 10 Dec 2026 12:00:49 +0000",
+      "summary": "“Son of man, make known to Jerusalem her abominations, and say, ‘Thus says the Lord God to Jerusalem: Your origin and your birth are of […]\nThe post Who Were the Amorites? appeared first on Biblical Archaeology Society.",
+      "url": "https://www.biblicalarchaeology.org/daily/people-cultures-in-the-bible/who-were-the-amorites/"
+    },
+    {
+      "category": "Biblical Studies",
+      "title": "The Siloam Pool: Where Jesus Healed the Blind Man",
+      "source": "Biblical Archaeology Society",
+      "date": "Thu, 10 Dec 2026 12:00:12 +0000",
+      "summary": "The Siloam Pool has long been considered a sacred Christian site, even if the correct identification of the site itself was uncertain. According to the Gospel of John, it was at the Siloam Pool where Jesus healed the blind man (John 9:1–11).\nThe post The Siloam Pool: Where Jesus Healed the Blind Man appeared first on Biblical Archaeology Society.",
+      "url": "https://www.biblicalarchaeology.org/daily/biblical-sites-places/biblical-archaeology-sites/the-siloam-pool-where-jesus-healed-the-blind-man/"
+    },
+    {
+      "category": "AI",
+      "title": "Additional privacy information for Australian users",
+      "source": "OpenAI News",
+      "date": "Thu, 10 Dec 2026 12:00:00 GMT",
+      "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+      "url": "https://openai.com/policies/au-privacy-information"
+    },
+    {
+      "category": "History",
+      "title": "“A Serious Address to the People of Pennsylvania:” Some Notes on Thomas Paine’s Constitutionalism",
+      "source": "Journal of the American Revolution",
+      "date": "Thu, 10 Dec 2026 10:00:08 +0000",
+      "summary": "In a letter to his wife Abigail, written before he even knew the identity of the author of the bombshell pamphlet “Common Sense,” John Adams charged that the mysterious author had “a better Hand at pulling down than building” governments. This characterization of Thomas Paine—as an avatar of Revolutionary destruction—is an estimation that has long […]\nThe post “A Serious Address to the People of Pennsylvania:” Some Notes on Thomas Paine’s Constitutionalism appeared first on Journal of the American Revolution.",
+      "url": "https://allthingsliberty.com/2026/12/a-serious-address-to-the-people-of-pennsylvania-some-notes-on-thomas-paines-constitutionalism/"
+    },
+    {
+      "category": "Theology",
+      "title": "Dealing with Doubt",
+      "source": "The Gospel Coalition",
+      "date": "Thu, 10 Dec 2026 05:04:44 +0000",
+      "summary": "Melissa and Courtney talk about doubt in the Christian life and what we should do when doubts arise.",
+      "url": "https://www.thegospelcoalition.org/podcasts/deep-dish/dealing-doubt/"
+    },
+    {
+      "category": "Theology",
+      "title": "Should Churches Operate as Cheaply as Possible?",
+      "source": "The Gospel Coalition",
+      "date": "Thu, 10 Dec 2026 05:02:00 +0000",
+      "summary": "Many churches act like good stewardship means getting as much as you can for as little money as possible. But’s what a better approach?",
+      "url": "https://www.thegospelcoalition.org/article/church-operate-cheaply/"
+    },
+    {
+      "category": "Theology",
+      "title": "‘Zero A.D.’: Finally, a Good Nativity Movie",
+      "source": "The Gospel Coalition",
+      "date": "Thu, 10 Dec 2026 05:00:00 +0000",
+      "summary": "Where other nativity films err on the side of ‘holly jolly’ merriment, ‘Zero A.D.’ is infused with a gravitas and reverence that feels appropriate.",
+      "url": "https://www.thegospelcoalition.org/article/zero-ad-christian-movie-review/"
     },
     {
       "category": "History",
@@ -171,14 +251,6 @@
       "url": "https://allthingsliberty.com/2026/12/this-week-on-dispatches-andrew-stevenson-on-the-capture-of-mobile-alabama/"
     },
     {
-      "category": "Science",
-      "title": "One earthquake can trigger another thousands of miles away. Now we may know why",
-      "source": "All Top News -- ScienceDaily",
-      "date": "Wed, 09 Dec 2026 07:31:22 EST",
-      "summary": "Scientists have uncovered a potential explanation for how major earthquakes can trigger seismic activity thousands of miles away. Simulations suggest that passing seismic waves can increase fluid pressure inside geological faults, gradually weakening them without directly causing a rupture. This vulnerability can persist long after the waves have passed, potentially explaining mysterious delayed earthquakes.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261208005146.htm"
-    },
-    {
       "category": "Biblical Studies",
       "title": "Why Were Coin Hoards Buried Beneath Synagogues?",
       "source": "Biblical Archaeology Society",
@@ -187,68 +259,12 @@
       "url": "https://www.biblicalarchaeology.org/daily/ancient-cultures/daily-life-and-practice/why-were-coin-hoards-buried-beneath-synagogues/"
     },
     {
-      "category": "Biblical Studies",
-      "title": "Uncovering Jerusalem’s First Wall",
-      "source": "Biblical Archaeology Society",
-      "date": "Wed, 09 Dec 2026 11:00:15 +0000",
-      "summary": "The largest section of Jerusalem’s Hasmonean wall ever discovered has been uncovered in the Tower of David Museum complex, near the modern Jaffa Gate. Known […]\nThe post Uncovering Jerusalem’s First Wall appeared first on Biblical Archaeology Society.",
-      "url": "https://www.biblicalarchaeology.org/daily/ancient-cultures/ancient-israel/uncovering-jerusalems-first-wall/"
-    },
-    {
-      "category": "AI",
-      "title": "How much water and electricity does AI use?",
-      "source": "OpenAI News",
-      "date": "Wed, 09 Dec 2026 09:00:00 GMT",
-      "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
-      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
-    },
-    {
       "category": "Theology",
-      "title": "David Powlison and the Question Behind Every Struggle",
-      "source": "The Gospel Coalition",
-      "date": "Wed, 09 Dec 2026 05:02:00 +0000",
-      "summary": "‘Dissecting the Heart’ will help church leaders learn how Scripture equips us to counsel people well.",
-      "url": "https://www.thegospelcoalition.org/reviews/dissecting-heart-powlison/"
-    },
-    {
-      "category": "Science",
-      "title": "Man starts seeing his cat’s eyes on human faces after brain surgery",
-      "source": "All Top News -- ScienceDaily",
-      "date": "Tue, 08 Dec 2026 23:22:14 EST",
-      "summary": "A rare neurological condition causes a man to see features of his cat on human faces, revealing a surprising way in which the brain blends memory with reality. Scientists are using AI to recreate his extraordinary visual experiences and better understand the brain’s mysterious face-processing mechanisms.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261208005142.htm"
-    },
-    {
-      "category": "Science",
-      "title": "The universe’s ghostliest particles expose a hidden limit of quantum physics",
-      "source": "All Top News -- ScienceDaily",
-      "date": "Tue, 08 Dec 2026 21:50:20 EST",
-      "summary": "An ambitious proposal to create a laser from ghostly particles called neutrinos has collided with two fundamental barriers of physics. MIT researchers discovered that radioactive atoms recoil too violently to sustain the quantum effect needed to amplify neutrinos. Even more intriguingly, neutrinos possess a kind of quantum “anti-memory” that works against the formation of a concentrated beam. The findings expose unexpected limits to what quantum physics can achieve.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261207182505.htm"
-    },
-    {
-      "category": "Biblical Studies",
-      "title": "Fruit in the Bible",
-      "source": "Biblical Archaeology Society",
-      "date": "Tue, 08 Dec 2026 12:00:48 +0000",
-      "summary": "Seeds and fruit remains are exciting discoveries for archaeologists, and they provide radiocarbon data to help date buried strata. Fruit also plays an important role in the Biblical narrative.\nThe post Fruit in the Bible appeared first on Biblical Archaeology Society.",
-      "url": "https://www.biblicalarchaeology.org/daily/ancient-cultures/daily-life-and-practice/fruit-in-the-bible/"
-    },
-    {
-      "category": "Theology",
-      "title": "Experience God’s Presence in Your Everyday",
-      "source": "The Gospel Coalition",
-      "date": "Tue, 08 Dec 2026 05:06:00 +0000",
-      "summary": "The good news came to these men amid their ordinary faithfulness. I wonder if the same could be true for us.",
-      "url": "https://www.thegospelcoalition.org/article/experience-presence-everyday/"
-    },
-    {
-      "category": "Theology",
-      "title": "Themelios 51.3",
-      "source": "The Gospel Coalition",
-      "date": "Tue, 08 Dec 2026 05:03:24 +0000",
-      "summary": "The new winter 2026 issue of ‘Themelios’ has 179 pages of editorials, articles, and book reviews.",
-      "url": "https://www.thegospelcoalition.org/article/themelios-51-3/"
+      "title": "Rejoicing in Saving Sheep Gone Astray",
+      "source": "9Marks",
+      "date": "Wed, 09 Dec 2026 05:50:55 +0000",
+      "summary": "The Good Shepherd finds as much pleasure in the wandering sheep’s 77th return into his gate as the newborn’s first entrance.\nThe post Rejoicing in Saving Sheep Gone Astray appeared first on 9Marks.",
+      "url": "https://www.9marks.org/article/rejoicing-in-saving-sheep-gone-astray/?utm_source=rss&utm_medium=rss&utm_campaign=rejoicing-in-saving-sheep-gone-astray"
     },
     {
       "category": "History",
@@ -267,28 +283,12 @@
       "url": "https://www.9marks.org/article/more-than-procedural-manuals-principles-for-effective-administration/?utm_source=rss&utm_medium=rss&utm_campaign=more-than-procedural-manuals-principles-for-effective-administration"
     },
     {
-      "category": "History",
-      "title": "Conquer or Die: The 1776 New York Campaign",
-      "source": "Journal of the American Revolution",
-      "date": "Mon, 07 Dec 2026 16:27:11 +0000",
-      "summary": "BOOK REVIEW: Conquer or Die: The 1776 New York Campaign by Mark Maloy and Dan Welch (El Dorado Hills, CA: Savas Beatie, 2026) $16.39 paperback The New York Campaign of 1776 continues to serve as a reminder of how the early years of the American Revolution unfolded. Victory was by no means guaranteed for Gen. […]\nThe post Conquer or Die: The 1776 New York Campaign appeared first on Journal of the American Revolution.",
-      "url": "https://allthingsliberty.com/2026/12/conquer-or-die-the-1776-new-york-campaign/"
-    },
-    {
       "category": "Theology",
       "title": "How Church Administration Serves the Church’s Spiritual Health",
       "source": "9Marks",
       "date": "Wed, 02 Dec 2026 22:33:32 +0000",
       "summary": "Next time you want to mentally check out at the thought of church administration, remember its quiet but essential role in strengthening the church’s health. It serves the very things that give the church life.\nThe post How Church Administration Serves the Church’s Spiritual Health appeared first on 9Marks.",
       "url": "https://www.9marks.org/article/how-church-administration-serves-the-churchs-spiritual-health/?utm_source=rss&utm_medium=rss&utm_campaign=how-church-administration-serves-the-churchs-spiritual-health"
-    },
-    {
-      "category": "Theology",
-      "title": "Why Christians Regularly Need to Hear the Gospel Preached",
-      "source": "9Marks",
-      "date": "Mon, 30 Nov 2026 21:47:24 +0000",
-      "summary": "The gospel is “the power of God for salvation” (Rom. 1:16), but it’s also the power of God for sanctification.\nThe post Why Christians Regularly Need to Hear the Gospel Preached appeared first on 9Marks.",
-      "url": "https://www.9marks.org/article/why-christians-regularly-need-to-hear-the-gospel-preached/?utm_source=rss&utm_medium=rss&utm_campaign=why-christians-regularly-need-to-hear-the-gospel-preached"
     },
     {
       "category": "History",
