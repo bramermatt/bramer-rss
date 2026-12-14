@@ -1,118 +1,166 @@
 {
-  "lastUpdated": "2026-12-13T01:42:13.244Z",
+  "lastUpdated": "2026-12-14T01:29:43.334Z",
   "articleCount": 39,
   "articles": [
     {
-      "category": "Science",
-      "title": "Disinformation is delaying climate action. How can universities help fight back?",
-      "source": "Phys.org - latest science and technology news stories",
-      "date": "Sat, 12 Dec 2026 20:30:03 EST",
-      "summary": "Last month's COP31 conference will be remembered for its dismaying 13th-hour breakdown, leaving nations with no new overarching political pact to combat climate change.",
-      "url": "https://phys.org/news/2026-12-disinformation-delaying-climate-action-universities.html"
-    },
-    {
-      "category": "Science",
-      "title": "Doppelgänger frogs reveal separate evolutionary origins",
-      "source": "Phys.org - latest science and technology news stories",
-      "date": "Sat, 12 Dec 2026 19:30:01 EST",
-      "summary": "Researchers at the University of Hawaiʻi at Mānoa School of Life Sciences have discovered a new genus (a taxonomic group of closely related species) of tree-dwelling frogs. The finding reveals a previously unrecognized branch of evolutionary history and shows how much biodiversity can be overlooked when different animal groups look nearly identical. The study was published in the Biological Journal of the Linnean Society in November 2026.",
-      "url": "https://phys.org/news/2026-12-doppelgnger-frogs-reveal-evolutionary.html"
+      "category": "AI",
+      "title": "Photographic VR at 30 FPS on a 90 MHz Pentium in 1994",
+      "source": "Hacker News: Front Page",
+      "date": "Mon, 14 Dec 2026 00:45:48 +0000",
+      "summary": "Article URL: https://colo.to/vtv.html\nComments URL: https://news.ycombinator.com/item?id=50883499\nPoints: 3\n# Comments: 0",
+      "url": "https://colo.to/vtv.html"
     },
     {
       "category": "AI",
-      "title": "Installing PWA just became way easier",
+      "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
       "source": "Hacker News: Front Page",
-      "date": "Sun, 13 Dec 2026 00:21:40 +0000",
-      "summary": "Article URL: https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/\nComments URL: https://news.ycombinator.com/item?id=50871407\nPoints: 36\n# Comments: 3",
-      "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/"
+      "date": "Mon, 14 Dec 2026 00:31:21 +0000",
+      "summary": "Article URL: https://nvd.nist.gov/vuln/detail/cve-2026-146431\nComments URL: https://news.ycombinator.com/item?id=50883369\nPoints: 25\n# Comments: 3",
+      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-146431"
+    },
+    {
+      "category": "AI",
+      "title": "MIT CADR Lisp Machine Emulator in the Browser",
+      "source": "Hacker News: Front Page",
+      "date": "Mon, 14 Dec 2026 00:25:12 +0000",
+      "summary": "Article URL: https://stass.github.io/webcadr/\nComments URL: https://news.ycombinator.com/item?id=50883325\nPoints: 10\n# Comments: 1",
+      "url": "https://stass.github.io/webcadr/"
     },
     {
       "category": "Science",
-      "title": "New biosensor could save millions of birds and halt the animal-to-human spread of avian influenza",
+      "title": "Arctic saw record greening, worsening ocean acidification in 2026, with first extensively corrosive ocean basin",
       "source": "Phys.org - latest science and technology news stories",
-      "date": "Sat, 12 Dec 2026 18:30:01 EST",
-      "summary": "Zoonotic pathogens, which can spread from animals to humans, are a constant threat to public health. This spring, the ongoing risk of such pathogens filled headlines worldwide as a deadly hantavirus hopped from rodent droppings in South America to cruise ship passengers in transit.",
-      "url": "https://phys.org/news/2026-12-biosensor-millions-birds-halt-animal.html"
-    },
-    {
-      "category": "AI",
-      "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
-      "source": "Hacker News: Front Page",
-      "date": "Sat, 12 Dec 2026 22:48:46 +0000",
-      "summary": "Article URL: https://math.mit.edu/~drew/erh/\nComments URL: https://news.ycombinator.com/item?id=50870672\nPoints: 132\n# Comments: 84",
-      "url": "https://math.mit.edu/~drew/erh/"
-    },
-    {
-      "category": "AI",
-      "title": "Algebraic Independence of Odd Zeta Values [pdf]",
-      "source": "Hacker News: Front Page",
-      "date": "Sat, 12 Dec 2026 22:26:36 +0000",
-      "summary": "Article URL: https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf\nComments URL: https://news.ycombinator.com/item?id=50870425\nPoints: 33\n# Comments: 9",
-      "url": "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf"
+      "date": "Sun, 13 Dec 2026 18:30:01 EST",
+      "summary": "The pace of Earth's warming has increased in recent years, and there's no mystery about the cause. People burning vast amounts of fossil fuels have increased the amount of heat-trapping greenhouse gas pollution in the atmosphere to levels not seen in more than a million years.",
+      "url": "https://phys.org/news/2026-12-arctic-greening-worsening-ocean-acidification.html"
     },
     {
       "category": "Science",
-      "title": " Physicists just sent a message through a brick wall using only gravity and a 1950s elevator ",
+      "title": "Scientists capture the first moments of electron motion in liquids",
+      "source": "Phys.org - latest science and technology news stories",
+      "date": "Sun, 13 Dec 2026 17:40:02 EST",
+      "summary": "Water is central to chemistry and life, yet how electrons move through it in the first moments after being released by light remains a fundamental scientific challenge. Now, an international research team has found a way to track electrons moving through water and other liquids on a timescale of just a few billionths of a billionth of a second. The breakthrough offers a new way to investigate the earliest stages of chemical and biological processes, which often begin with electrons in motion.",
+      "url": "https://phys.org/news/2026-12-scientists-capture-moments-electron-motion.html"
+    },
+    {
+      "category": "Science",
+      "title": "NASA's Roman captures oddball stars blinking in Large Magellanic Cloud",
+      "source": "Phys.org - latest science and technology news stories",
+      "date": "Sun, 13 Dec 2026 17:00:04 EST",
+      "summary": "More than 10 million tangerine stars light up the night like so many fireflies in a new image from NASA's Nancy Grace Roman Space Telescope. It centers on the \"bar\" of stars offset from the middle of the Large Magellanic Cloud, or LMC—a dwarf galaxy caught in orbit around our Milky Way galaxy. Roman's LMC observation, seen for the first time Monday in a new image, showcases how the mission will unveil the dynamic universe.",
+      "url": "https://phys.org/news/2026-12-nasa-roman-captures-oddball-stars.html"
+    },
+    {
+      "category": "Space",
+      "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year ",
+      "source": "NASA",
+      "date": "Sun, 13 Dec 2026 16:59:26 +0000",
+      "summary": "The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday, expanding the coalition of like-minded nations working alongside the United States to advance safe and transparent space exploration. This signature brought the number of countries joining the Artemis Accords in 2026 to a record 20, the most in a single year.  Kazakhstan […]",
+      "url": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/"
+    },
+    {
+      "category": "Space",
+      "title": " On this day in space! Dec. 13, 2012: China's Chang'e-2 spacecraft flies by asteroid Toutatis ",
+      "source": " Latest from Space.com ",
+      "date": "Sun, 13 Dec 2026 15:32:31 +0000",
+      "summary": "On Dec. 13, 2012, a Chinese spacecraft flew by the asteroid Toutatis. Here's why it mattered.",
+      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-13-2026"
+    },
+    {
+      "category": "Space",
+      "title": " As AI advances, can we still rely on encryption to secure satellite communications? (op-ed) ",
+      "source": " Latest from Space.com ",
+      "date": "Sun, 13 Dec 2026 15:00:00 +0000",
+      "summary": "In designing the infrastructure over which our satellites will communicate, we have to consider what means of decryption might be available to foreign intelligence services in 20 or 30 years.",
+      "url": "https://www.space.com/space-exploration/satellites/as-ai-advances-can-we-still-rely-on-encryption-to-secure-satellite-communications-op-ed"
+    },
+    {
+      "category": "Science",
+      "title": "Time itself may have a tiny flaw that no clock can escape",
+      "source": "All Top News -- ScienceDaily",
+      "date": "Sun, 13 Dec 2026 08:13:20 EST",
+      "summary": "Physicists have uncovered a surprising possibility: time itself may be inherently uncertain. Two unconventional quantum theories suggest that tiny fluctuations in spacetime could impose a fundamental limit on the precision of even the most perfect clock imaginable. Although these fluctuations are far too small to affect modern timekeeping, they could reveal a hidden connection between quantum mechanics and gravity.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261212222916.htm"
+    },
+    {
+      "category": "Science",
+      "title": " How Albert Einstein lost the biggest fight of his career to Neils Bohr — over the nature of reality ",
       "source": " Latest from Live Science ",
-      "date": "Sat, 12 Dec 2026 15:00:00 +0000",
-      "summary": "Gravity can't be blocked by walls, metal or anything else. Physicists in Australia used that fact, an elevator counterweight and a decades-old gravity sensor to send the word \"gravity\" through a wall.",
-      "url": "https://www.livescience.com/physics-mathematics/physicists-just-sent-a-message-through-a-brick-wall-using-only-gravity-and-a-1950s-elevator"
+      "date": "Sun, 13 Dec 2026 13:00:00 +0000",
+      "summary": "In \"The Man Who Broke Reality: Niels Bohr and the Making of Modern Physics,\" historian Phillip Ball recounts the fight to define the underlying nature of reality that would guide physics for a century.",
+      "url": "https://www.livescience.com/health/how-albert-einstein-lost-the-biggest-fight-of-his-career-to-neils-bohr-over-the-nature-of-reality"
     },
     {
       "category": "Space",
-      "title": " Geminid meteor shower weather forecast: Will skies be clear across the US on Dec. 13-14? ",
+      "title": " 'Mars Attacks!' at 30: Why Tim Burton's box-office bomb is actually a blast ",
       "source": " Latest from Space.com ",
-      "date": "Sat, 12 Dec 2026 15:00:00 +0000",
-      "summary": "Cloud cover and bitterly cold temperatures could hamper Geminid meteor shower viewing this weekend. Here's where the best conditions are expected across the U.S.",
-      "url": "https://www.space.com/stargazing/meteor-showers/geminid-meteor-shower-weather-forecast-will-skies-be-clear-across-the-us-on-dec-13-14"
+      "date": "Sun, 13 Dec 2026 13:00:00 +0000",
+      "summary": "An A-list cast, cutting-edge effects, and the end of the world as we know it? What could possibly go wrong?",
+      "url": "https://www.space.com/entertainment/space-movies-shows/mars-attacks-at-30-why-tim-burtons-box-office-bomb-is-actually-a-blast"
     },
     {
-      "category": "Space",
-      "title": " On this day in space! Dec. 12, 1967: NASA preps Pioneer 8 spacecraft to launch on a mission to study the sun ",
-      "source": " Latest from Space.com ",
-      "date": "Sat, 12 Dec 2026 14:28:24 +0000",
-      "summary": "On Dec. 12, 1967, NASA was counting down to launch the Pioneer 8 spacecraft on a mission to study the sun. Liftoff occurred on Dec. 13. Here's why it mattered.",
-      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-12-2026"
+      "category": "AI",
+      "title": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
+      "source": "Ars Technica",
+      "date": "Sun, 13 Dec 2026 12:05:14 +0000",
+      "summary": "As \"Super El Niño” breaks records, an early-warning model can help detect disease.",
+      "url": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/"
+    },
+    {
+      "category": "Biblical Studies",
+      "title": "How Bad Was the Babylonian Exile?",
+      "source": "Biblical Archaeology Society",
+      "date": "Sun, 13 Dec 2026 12:00:55 +0000",
+      "summary": "Was there really weeping from the Judahite exiles by the rivers of Babylon? New evidence suggests that life was actually pretty good for some Judahite deportees and their successors.\nThe post How Bad Was the Babylonian Exile? appeared first on Biblical Archaeology Society.",
+      "url": "https://www.biblicalarchaeology.org/daily/ancient-cultures/ancient-near-eastern-world/how-bad-was-the-babylonian-exile/"
     },
     {
       "category": "Science",
-      "title": " Bionic eyes inspired by carp could help robots see with 4 times the pixel density of an iPhone 18 Pro ",
+      "title": " NASA's Roman telescope could find 100,000 new planets in this star-studded image ",
       "source": " Latest from Live Science ",
-      "date": "Sat, 12 Dec 2026 14:00:00 +0000",
-      "summary": "The robotic peepers inspired by carp eyes boast a 160-degree field of view and can \"see\" some wavelengths of UV and infrared light.",
-      "url": "https://www.livescience.com/technology/computing/bionic-eyes-inspired-by-carp-could-help-robots-see-with-4-times-the-pixel-density-of-an-iphone-18-pro"
+      "date": "Sun, 13 Dec 2026 12:00:00 +0000",
+      "summary": "NASA's Nancy Grace Roman Space Telescope is expected to find at least 100,000 transiting exoplanets in its five-year survey of the Milky Way's crowded heart.",
+      "url": "https://www.livescience.com/space/astronomy/nasas-roman-telescope-could-find-100-000-new-planets-in-this-star-studded-image-space-photo-of-the-week"
     },
     {
       "category": "Science",
-      "title": "Shark-mounted cameras reveal the secret lives of the world’s largest fish",
-      "source": "All Top News -- ScienceDaily",
-      "date": "Sat, 12 Dec 2026 08:36:16 EST",
-      "summary": "Shark-mounted cameras have revealed that whale sharks are surprisingly versatile feeders, casually snacking at depths previously overlooked by researchers. Their diverse feeding strategies may explain how the world's largest fish thrives in oceans where food is often scarce.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261210215202.htm"
+      "title": " Geminid meteor shower peaks under moonless skies: How to spot up to 120 shooting stars per hour ",
+      "source": " Latest from Live Science ",
+      "date": "Sun, 13 Dec 2026 11:00:00 +0000",
+      "summary": "The Geminids, the year's most prolific meteor shower, peaks in the early hours of Dec. 14, when up to 120 shooting stars per hour may be visible in moonless skies.",
+      "url": "https://www.livescience.com/space/meteoroids/geminid-meteor-shower-peaks-under-moonless-skies-how-to-spot-up-to-120-shooting-stars-per-hour"
     },
     {
       "category": "Science",
-      "title": "NASA’s Roman Space Telescope reveals the stunning aftermath of a galactic collision",
+      "title": "Creatine may help build muscle and strength even without exercise",
       "source": "All Top News -- ScienceDaily",
-      "date": "Sat, 12 Dec 2026 08:10:49 EST",
-      "summary": "NASA’s Roman Space Telescope has unveiled the spectacular wreckage of an ongoing galactic merger, revealing streams of displaced stars, a torn-apart dwarf galaxy, and an active supermassive black hole. Captured in just nine hours, the unprecedented image allows astronomers to reconstruct billions of years of cosmic history.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261212012815.htm"
+      "date": "Sun, 13 Dec 2026 00:47:39 EST",
+      "summary": "A 12-week study found that creatine supplementation helped middle-aged adults gain lean tissue and strength even without a structured exercise program. Those who combined creatine with exercise and dieting also experienced greater improvements in body composition, suggesting the supplement could help counter age-related muscle loss and support healthier weight loss.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261212222006.htm"
+    },
+    {
+      "category": "Science",
+      "title": "Fossilized vomit reveals the secret lives of Jurassic sea monsters",
+      "source": "All Top News -- ScienceDaily",
+      "date": "Sun, 13 Dec 2026 00:47:04 EST",
+      "summary": "Fossilized vomit has revealed that plesiosaurs likely hunted in deep waters before swimming close to shore to expel the indigestible remains of their meals. The discovery offers an extraordinary glimpse into the secret lives of these prehistoric marine reptiles.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm"
     },
     {
       "category": "Space",
-      "title": " Watch an exclusive clip from NOVA's new Vera C. Rubin Telescope special, 'Universe in Motion' (video) ",
-      "source": " Latest from Space.com ",
-      "date": "Sat, 12 Dec 2026 13:00:00 +0000",
-      "summary": "'You really feel your place in the universe. How small of a speck we are in the universe.'",
-      "url": "https://www.space.com/astronomy/watch-an-exclusive-clip-from-novas-new-vera-c-rubin-telescope-special-universe-in-motion-video"
+      "title": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
+      "source": "NASA",
+      "date": "Sun, 13 Dec 2026 05:05:00 +0000",
+      "summary": "APOD Science APOD APOD: 2026 December 13 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Geminid Meteors over […]",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/"
     },
     {
-      "category": "Science",
-      "title": "NASA’s Roman Telescope captures 2 million stars in a breathtaking billion-pixel image",
-      "source": "All Top News -- ScienceDaily",
-      "date": "Sat, 12 Dec 2026 07:54:50 EST",
-      "summary": "NASA’s Roman Space Telescope has captured an extraordinary billion-pixel panorama of the Carina Nebula Complex, revealing more than 2 million stars in unprecedented cosmic detail. Accomplished in just nine hours, the remarkable feat offers a glimpse of how Roman could revolutionize our understanding of the lives and deaths of stars.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261212012807.htm"
+      "category": "Theology",
+      "title": "Find True Peace Amid Life’s Chaos",
+      "source": "The Gospel Coalition",
+      "date": "Sun, 13 Dec 2026 05:00:00 +0000",
+      "summary": "Peace has broken in. Peace has descended into the chaos of your home, your workplace, your school, your country.",
+      "url": "https://www.thegospelcoalition.org/article/find-peace-lifes-chaos/"
     },
     {
       "category": "AI",
@@ -123,12 +171,12 @@
       "url": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/"
     },
     {
-      "category": "Science",
-      "title": " Winter solstice 2026: When does winter begin in the Northern Hemisphere? ",
-      "source": " Latest from Live Science ",
-      "date": "Sat, 12 Dec 2026 12:00:00 +0000",
-      "summary": "The winter solstice on Dec. 21 brings the shortest day of 2026, and the southernmost sunrise and sunset of the year.",
-      "url": "https://www.livescience.com/space/winter-solstice-2026-when-does-winter-begin-in-the-northern-hemisphere"
+      "category": "Biblical Studies",
+      "title": "Where Is Biblical Bethsaida?",
+      "source": "Biblical Archaeology Society",
+      "date": "Sat, 12 Dec 2026 12:00:51 +0000",
+      "summary": "The ancient village of Bethsaida frequently mentioned in the Gospels is believed to be located on the northern shore of the Sea of Galilee, but where precisely the abandoned city lies remains a fiercely-debated question among scholars.\nThe post Where Is Biblical Bethsaida? appeared first on Biblical Archaeology Society.",
+      "url": "https://www.biblicalarchaeology.org/daily/news/where-is-biblical-bethsaida/"
     },
     {
       "category": "AI",
@@ -163,28 +211,12 @@
       "url": "https://www.thegospelcoalition.org/article/spring-2027-womens-study/"
     },
     {
-      "category": "AI",
-      "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B: Report",
-      "source": "Ars Technica",
-      "date": "Fri, 11 Dec 2026 22:44:19 +0000",
-      "summary": "Stat reporters analyzed \"actual realized gains\" of more than 350 CEOs.",
-      "url": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/"
-    },
-    {
       "category": "Theology",
       "title": "What Can an Ancient Pope Teach Us about Pastoral Ministry Today?",
       "source": "9Marks",
       "date": "Fri, 11 Dec 2026 21:45:58 +0000",
       "summary": "Pastoral ministry isn’t for every man, but for those men who are qualified and competent, it must be approached with fear and trembling. \nThe post What Can an Ancient Pope Teach Us about Pastoral Ministry Today? appeared first on 9Marks.",
       "url": "https://www.9marks.org/review/what-can-an-ancient-pope-teach-us-about-pastoral-ministry-today/?utm_source=rss&utm_medium=rss&utm_campaign=what-can-an-ancient-pope-teach-us-about-pastoral-ministry-today"
-    },
-    {
-      "category": "Space",
-      "title": "Historical Wind Tunnel Gallery",
-      "source": "NASA",
-      "date": "Fri, 11 Dec 2026 19:22:28 +0000",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS As an additional feature for the Beginner’s Guide to Wind Tunnels, we are including a gallery of photographs of wind tunnels. These are historical photographs of wind tunnels currently used by NASA. Historical Wind Tunnel Gallery Wind Tunnels Build by Students Wright Memorial Tunnel Gallery Kirkwood High School Wind Tunnel Under the direction of […]",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/"
     },
     {
       "category": "AI",
@@ -195,36 +227,12 @@
       "url": "https://openai.com/index/introducing-gpt-6-3-astra"
     },
     {
-      "category": "Space",
-      "title": "Basic Object Motion",
-      "source": "NASA",
-      "date": "Fri, 11 Dec 2026 17:05:34 +0000",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Basic Object Motion Objects We live in a world that is defined by three spatial dimensions and one time dimension. Objects move within this domain in two ways. An object translates, or changes location, from one point to another. And an object rotates, or changes its attitude. In general, the motion of any object involves […]",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/"
-    },
-    {
       "category": "Biblical Studies",
       "title": "The Dig Days of Summer",
       "source": "Biblical Archaeology Society",
       "date": "Fri, 11 Dec 2026 11:45:33 +0000",
       "summary": "Every year, the Biblical Archaeology Society offers dig scholarships to selected applicants who wish to participate in a dig and demonstrate sufficient need. In this […]\nThe post The Dig Days of Summer appeared first on Biblical Archaeology Society.",
       "url": "https://www.biblicalarchaeology.org/daily/bas-dig-scholarships/dig-days-of-summer/"
-    },
-    {
-      "category": "Biblical Studies",
-      "title": "Dig Tales",
-      "source": "Biblical Archaeology Society",
-      "date": "Fri, 11 Dec 2026 11:00:28 +0000",
-      "summary": "Every year, the Biblical Archaeology Society offers dig scholarships to selected applicants who wish to participate in a dig and demonstrate sufficient need. In this Bible History […]\nThe post Dig Tales appeared first on Biblical Archaeology Society.",
-      "url": "https://www.biblicalarchaeology.org/daily/bas-dig-scholarships/dig-tales/"
-    },
-    {
-      "category": "Theology",
-      "title": "Why Philip Anthony Mitchell Is Calling Christians to Contend",
-      "source": "The Gospel Coalition",
-      "date": "Fri, 11 Dec 2026 05:05:41 +0000",
-      "summary": "‘Contend’ offers a compelling call for American Christians to live out their faith boldly and consistently in every area of life.",
-      "url": "https://www.thegospelcoalition.org/reviews/contend-biblical-truth/"
     },
     {
       "category": "AI",
@@ -241,14 +249,6 @@
       "date": "Thu, 10 Dec 2026 15:00:00 GMT",
       "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
       "url": "https://openai.com/index/investing-in-san-francisco-housing"
-    },
-    {
-      "category": "Biblical Studies",
-      "title": "Who Were the Amorites?",
-      "source": "Biblical Archaeology Society",
-      "date": "Thu, 10 Dec 2026 12:00:49 +0000",
-      "summary": "“Son of man, make known to Jerusalem her abominations, and say, ‘Thus says the Lord God to Jerusalem: Your origin and your birth are of […]\nThe post Who Were the Amorites? appeared first on Biblical Archaeology Society.",
-      "url": "https://www.biblicalarchaeology.org/daily/people-cultures-in-the-bible/who-were-the-amorites/"
     },
     {
       "category": "History",
