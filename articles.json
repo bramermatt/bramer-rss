@@ -1,110 +1,254 @@
 {
-  "lastUpdated": "2026-12-14T01:29:43.334Z",
+  "lastUpdated": "2026-12-15T07:13:12.754Z",
   "articleCount": 39,
   "articles": [
     {
-      "category": "AI",
-      "title": "Photographic VR at 30 FPS on a 90 MHz Pentium in 1994",
-      "source": "Hacker News: Front Page",
-      "date": "Mon, 14 Dec 2026 00:45:48 +0000",
-      "summary": "Article URL: https://colo.to/vtv.html\nComments URL: https://news.ycombinator.com/item?id=50883499\nPoints: 3\n# Comments: 0",
-      "url": "https://colo.to/vtv.html"
-    },
-    {
-      "category": "AI",
-      "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
-      "source": "Hacker News: Front Page",
-      "date": "Mon, 14 Dec 2026 00:31:21 +0000",
-      "summary": "Article URL: https://nvd.nist.gov/vuln/detail/cve-2026-146431\nComments URL: https://news.ycombinator.com/item?id=50883369\nPoints: 25\n# Comments: 3",
-      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-146431"
-    },
-    {
-      "category": "AI",
-      "title": "MIT CADR Lisp Machine Emulator in the Browser",
-      "source": "Hacker News: Front Page",
-      "date": "Mon, 14 Dec 2026 00:25:12 +0000",
-      "summary": "Article URL: https://stass.github.io/webcadr/\nComments URL: https://news.ycombinator.com/item?id=50883325\nPoints: 10\n# Comments: 1",
-      "url": "https://stass.github.io/webcadr/"
-    },
-    {
       "category": "Science",
-      "title": "Arctic saw record greening, worsening ocean acidification in 2026, with first extensively corrosive ocean basin",
+      "title": "New study: Allowing children to taste alcohol may make them more likely to drink later",
       "source": "Phys.org - latest science and technology news stories",
-      "date": "Sun, 13 Dec 2026 18:30:01 EST",
-      "summary": "The pace of Earth's warming has increased in recent years, and there's no mystery about the cause. People burning vast amounts of fossil fuels have increased the amount of heat-trapping greenhouse gas pollution in the atmosphere to levels not seen in more than a million years.",
-      "url": "https://phys.org/news/2026-12-arctic-greening-worsening-ocean-acidification.html"
-    },
-    {
-      "category": "Science",
-      "title": "Scientists capture the first moments of electron motion in liquids",
-      "source": "Phys.org - latest science and technology news stories",
-      "date": "Sun, 13 Dec 2026 17:40:02 EST",
-      "summary": "Water is central to chemistry and life, yet how electrons move through it in the first moments after being released by light remains a fundamental scientific challenge. Now, an international research team has found a way to track electrons moving through water and other liquids on a timescale of just a few billionths of a billionth of a second. The breakthrough offers a new way to investigate the earliest stages of chemical and biological processes, which often begin with electrons in motion.",
-      "url": "https://phys.org/news/2026-12-scientists-capture-moments-electron-motion.html"
-    },
-    {
-      "category": "Science",
-      "title": "NASA's Roman captures oddball stars blinking in Large Magellanic Cloud",
-      "source": "Phys.org - latest science and technology news stories",
-      "date": "Sun, 13 Dec 2026 17:00:04 EST",
-      "summary": "More than 10 million tangerine stars light up the night like so many fireflies in a new image from NASA's Nancy Grace Roman Space Telescope. It centers on the \"bar\" of stars offset from the middle of the Large Magellanic Cloud, or LMC—a dwarf galaxy caught in orbit around our Milky Way galaxy. Roman's LMC observation, seen for the first time Monday in a new image, showcases how the mission will unveil the dynamic universe.",
-      "url": "https://phys.org/news/2026-12-nasa-roman-captures-oddball-stars.html"
+      "date": "Tue, 15 Dec 2026 01:00:01 EST",
+      "summary": "Some parents feel it is harmless—even potentially beneficial—to offer children a small sip or taste of alcohol in a safe context to satisfy their curiosity. But doing so is linked to a greater risk of unsupervised drinking later in adolescence, according to new research in the Journal of Studies on Alcohol and Drugs, published at Rutgers University.",
+      "url": "https://phys.org/news/2026-12-children-alcohol.html"
     },
     {
       "category": "Space",
-      "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year ",
+      "title": "APOD: 2026 December 15 – Filaments on the Rotating Sun",
       "source": "NASA",
-      "date": "Sun, 13 Dec 2026 16:59:26 +0000",
-      "summary": "The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday, expanding the coalition of like-minded nations working alongside the United States to advance safe and transparent space exploration. This signature brought the number of countries joining the Artemis Accords in 2026 to a record 20, the most in a single year.  Kazakhstan […]",
-      "url": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/"
+      "date": "Tue, 15 Dec 2026 05:05:00 +0000",
+      "summary": "APOD Science APOD APOD: 2026 December 15 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Filaments on the […]",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun/"
     },
     {
       "category": "Space",
-      "title": " On this day in space! Dec. 13, 2012: China's Chang'e-2 spacecraft flies by asteroid Toutatis ",
-      "source": " Latest from Space.com ",
-      "date": "Sun, 13 Dec 2026 15:32:31 +0000",
-      "summary": "On Dec. 13, 2012, a Chinese spacecraft flew by the asteroid Toutatis. Here's why it mattered.",
-      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-13-2026"
-    },
-    {
-      "category": "Space",
-      "title": " As AI advances, can we still rely on encryption to secure satellite communications? (op-ed) ",
-      "source": " Latest from Space.com ",
-      "date": "Sun, 13 Dec 2026 15:00:00 +0000",
-      "summary": "In designing the infrastructure over which our satellites will communicate, we have to consider what means of decryption might be available to foreign intelligence services in 20 or 30 years.",
-      "url": "https://www.space.com/space-exploration/satellites/as-ai-advances-can-we-still-rely-on-encryption-to-secure-satellite-communications-op-ed"
+      "title": "Many Shades of Lake Magadi",
+      "source": "NASA",
+      "date": "Tue, 15 Dec 2026 05:01:00 +0000",
+      "summary": "The hypersaline lake in southern Kenya displays various pinks, greens, and reds.",
+      "url": "https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi/"
     },
     {
       "category": "Science",
-      "title": "Time itself may have a tiny flaw that no clock can escape",
-      "source": "All Top News -- ScienceDaily",
-      "date": "Sun, 13 Dec 2026 08:13:20 EST",
-      "summary": "Physicists have uncovered a surprising possibility: time itself may be inherently uncertain. Two unconventional quantum theories suggest that tiny fluctuations in spacetime could impose a fundamental limit on the precision of even the most perfect clock imaginable. Although these fluctuations are far too small to affect modern timekeeping, they could reveal a hidden connection between quantum mechanics and gravity.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261212222916.htm"
-    },
-    {
-      "category": "Science",
-      "title": " How Albert Einstein lost the biggest fight of his career to Neils Bohr — over the nature of reality ",
-      "source": " Latest from Live Science ",
-      "date": "Sun, 13 Dec 2026 13:00:00 +0000",
-      "summary": "In \"The Man Who Broke Reality: Niels Bohr and the Making of Modern Physics,\" historian Phillip Ball recounts the fight to define the underlying nature of reality that would guide physics for a century.",
-      "url": "https://www.livescience.com/health/how-albert-einstein-lost-the-biggest-fight-of-his-career-to-neils-bohr-over-the-nature-of-reality"
-    },
-    {
-      "category": "Space",
-      "title": " 'Mars Attacks!' at 30: Why Tim Burton's box-office bomb is actually a blast ",
-      "source": " Latest from Space.com ",
-      "date": "Sun, 13 Dec 2026 13:00:00 +0000",
-      "summary": "An A-list cast, cutting-edge effects, and the end of the world as we know it? What could possibly go wrong?",
-      "url": "https://www.space.com/entertainment/space-movies-shows/mars-attacks-at-30-why-tim-burtons-box-office-bomb-is-actually-a-blast"
+      "title": "Forever chemicals abundant in L.A. homes, soil after 2025 wildfires",
+      "source": "Phys.org - latest science and technology news stories",
+      "date": "Tue, 15 Dec 2026 00:00:02 EST",
+      "summary": "In the weeks following the 2025 wildfires in Los Angeles, high levels of per- and polyfluoroalkyl substances (PFAS)—including trifluoroacetic acid (TFA), an understudied, potentially toxic PFAS currently unregulated in the U.S.—were found in soil and ash at homes both within and outside burn zones, according to a new study led by researchers at Harvard T.H. Chan School of Public Health and Harvard John A. Paulson School of Engineering and Applied Sciences (Harvard SEAS).",
+      "url": "https://phys.org/news/2026-12-chemicals-abundant-la-homes-soil.html"
     },
     {
       "category": "AI",
-      "title": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
+      "title": "Programmable Flow Protection: Filtering custom UDP traffic with verified C",
+      "source": "Hacker News: Front Page",
+      "date": "Tue, 15 Dec 2026 04:34:04 +0000",
+      "summary": "Article URL: https://blog.cloudflare.com/programmable-flow-protection-ga/\nComments URL: https://news.ycombinator.com/item?id=50900996\nPoints: 13\n# Comments: 1",
+      "url": "https://blog.cloudflare.com/programmable-flow-protection-ga/"
+    },
+    {
+      "category": "Science",
+      "title": "This galaxy has lots of gas but refuses to form stars",
+      "source": "Phys.org - latest science and technology news stories",
+      "date": "Mon, 14 Dec 2026 22:40:04 EST",
+      "summary": "Galaxies are like machines that take cold, dense molecular hydrogen and transform it into stars. Some galaxies are starburst galaxies, and they form stars at an extremely high rate, up to several hundred solar masses of stars every year. The Milky Way forms about 1 to 3 solar masses of stars per year, and that's considered to be a relatively normal star formation rate for a spiral galaxy.",
+      "url": "https://phys.org/news/2026-12-galaxy-lots-gas-stars.html"
+    },
+    {
+      "category": "History",
+      "title": "Who Counts as a Valley Forge Soldier?",
+      "source": "Journal of the American Revolution",
+      "date": "Tue, 15 Dec 2026 03:00:10 +0000",
+      "summary": "On May 30, 1778, Pvt. Elijah Fisher nearly drowned in the Schuylkill River near Valley Forge. A messmate had crossed for milk, and Fisher volunteered to fetch him in a canoe. When his setting pole slipped from a rock, he fell into the current. Swept downstream and almost unconscious, he eventually reached shore. His companions […]\nThe post Who Counts as a Valley Forge Soldier? appeared first on Journal of the American Revolution.",
+      "url": "https://allthingsliberty.com/2026/12/who-counts-as-a-valley-forge-soldier/"
+    },
+    {
+      "category": "Science",
+      "title": "Chemistry textbooks may need rewriting after scientists challenge a century-old concept",
+      "source": "All Top News -- ScienceDaily",
+      "date": "Mon, 14 Dec 2026 21:53:57 EST",
+      "summary": "A fundamental concept taught in chemistry classrooms around the world for nearly a century may be flawed. Using modern computer modeling, an Australian–U.K. research team discovered that the traditional explanation of how electrons behave inside molecules, known as the inductive effect, fails to match current evidence in important cases. The researchers propose a simpler and more consistent explanation that could reshape how students learn chemistry and how scientists understand chemical reactions.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261214203256.htm"
+    },
+    {
+      "category": "AI",
+      "title": "Kill Your Darlings: Your Network Edge Needs to Go",
+      "source": "Hacker News: Front Page",
+      "date": "Tue, 15 Dec 2026 01:44:10 +0000",
+      "summary": "Article URL: https://taggart-tech.com/edge/\nComments URL: https://news.ycombinator.com/item?id=50899866\nPoints: 74\n# Comments: 26",
+      "url": "https://taggart-tech.com/edge/"
+    },
+    {
+      "category": "AI",
+      "title": "Haiku Activity and Contract Report, November 2026",
+      "source": "Hacker News: Front Page",
+      "date": "Tue, 15 Dec 2026 01:41:33 +0000",
+      "summary": "Article URL: https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026\nComments URL: https://news.ycombinator.com/item?id=50899849\nPoints: 61\n# Comments: 26",
+      "url": "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026"
+    },
+    {
+      "category": "Space",
+      "title": "NASA Invites Media to Boeing’s Starliner Launch",
+      "source": "NASA",
+      "date": "Mon, 14 Dec 2026 21:57:22 +0000",
+      "summary": "Media accreditation now is open for the launch of NASA’s Boeing Starliner-1 mission to the International Space Station. NASA and Boeing are preparing to fly an uncrewed CST-100 Starliner spacecraft as early as January 2027 on an engineering mission called Starliner-1. The mission will evaluate the system’s technical performance and inform planned spacecraft redesigns needed […]",
+      "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/"
+    },
+    {
+      "category": "AI",
+      "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
       "source": "Ars Technica",
-      "date": "Sun, 13 Dec 2026 12:05:14 +0000",
-      "summary": "As \"Super El Niño” breaks records, an early-warning model can help detect disease.",
-      "url": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/"
+      "date": "Mon, 14 Dec 2026 21:38:06 +0000",
+      "summary": "The NemesIIS fallout is still very much in play.",
+      "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/"
+    },
+    {
+      "category": "AI",
+      "title": "SpaceX's next Starship flight will shut main engines down 1 second earlier",
+      "source": "Ars Technica",
+      "date": "Mon, 14 Dec 2026 21:28:02 +0000",
+      "summary": "\"The booster is meant to land with tiny residuals.\"",
+      "url": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/"
+    },
+    {
+      "category": "Science",
+      "title": " 4,500-year-old burial chamber of pharaoh finally discovered in Egyptian pyramid, fixing a nearly 200-year-old mistake ",
+      "source": " Latest from Live Science ",
+      "date": "Mon, 14 Dec 2026 21:22:08 +0000",
+      "summary": "The long-elusive burial chamber of King Sahure has been discovered within an ancient pyramid in Egypt.",
+      "url": "https://www.livescience.com/archaeology/ancient-egyptians/4-500-year-old-burial-chamber-of-pharaoh-finally-discovered-in-egyptian-pyramid-fixing-a-nearly-200-year-old-mistake"
+    },
+    {
+      "category": "AI",
+      "title": "Apple’s messy compliance with Russia sanctions hits developers who left country",
+      "source": "Ars Technica",
+      "date": "Mon, 14 Dec 2026 21:18:21 +0000",
+      "summary": "Apple ignores citizenship, requires developers to remove apps to reinstate accounts.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/apples-messy-compliance-with-russia-sanctions-hits-developers-who-left-country/"
+    },
+    {
+      "category": "Science",
+      "title": " 'Like the dinosaur had died the day before': Newfound predator with short arms had extremely well-preserved 'killing claw' ",
+      "source": " Latest from Live Science ",
+      "date": "Mon, 14 Dec 2026 21:11:56 +0000",
+      "summary": "Scientists have discovered stunning claws on a newfound dinosaur fossil from Mongolia —  a specimen that sheds light on the evolution of birds.",
+      "url": "https://www.livescience.com/animals/dinosaurs/like-the-dinosaur-had-died-the-day-before-newfound-predator-with-short-arms-had-extremely-well-preserved-killing-claw"
+    },
+    {
+      "category": "Space",
+      "title": " On this day in space! Dec. 14, 1962: NASA's Mariner 2 spacecraft flies by Venus to make the 1st successful interplanetary flyby ",
+      "source": " Latest from Space.com ",
+      "date": "Mon, 14 Dec 2026 20:44:58 +0000",
+      "summary": "On Dec. 14, 1962, NASA's Mariner 2 spacecraft flew by Venus, but didn't snap any photos. Here's why it mattered anyway.",
+      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-14-2026"
+    },
+    {
+      "category": "Space",
+      "title": " SpaceX fires up Super Heavy, welcomes different Starship booster to Florida for 1st Space Coast launch (video, photos) ",
+      "source": " Latest from Space.com ",
+      "date": "Mon, 14 Dec 2026 20:36:19 +0000",
+      "summary": "SpaceX test-fired its Super Heavy booster ahead of the next Starship test flight, which could occur as soon as Dec. 20. The company is also gearing up for the first Starship launch from Florida.",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-fires-up-super-heavy-welcomes-different-starship-booster-to-florida-for-1st-space-coast-launch-video-photos"
+    },
+    {
+      "category": "Science",
+      "title": " Electrifying new NASA video captures solar wind in 3D for the first time ",
+      "source": " Latest from Live Science ",
+      "date": "Mon, 14 Dec 2026 20:06:41 +0000",
+      "summary": "NASA's PUNCH spacecraft has spent years observing the sun's plasma wind — and a new video shows the first-ever view of the phenomenon in 3D.",
+      "url": "https://www.livescience.com/space/electrifying-new-nasa-video-captures-solar-wind-in-3d-for-the-first-time"
+    },
+    {
+      "category": "AI",
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "source": "OpenAI News",
+      "date": "Mon, 14 Dec 2026 20:00:00 GMT",
+      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+      "url": "https://openai.com/index/norad-tracks-santa-2026"
+    },
+    {
+      "category": "Space",
+      "title": " Avengers: Doomsday homework guide: 7 essential post-Endgame movies and shows to watch before Doom arrives ",
+      "source": " Latest from Space.com ",
+      "date": "Mon, 14 Dec 2026 19:00:00 +0000",
+      "summary": "Haven’t kept up with the MCU since Endgame? Don't worry, we've got your back with our Avengers: Doomsday homework guide.",
+      "url": "https://www.space.com/entertainment/space-movies-shows/avengers-doomsday-homework-guide-7-essential-post-endgame-movies-and-shows-to-watch-before-doom-arrives"
+    },
+    {
+      "category": "AI",
+      "title": "Meet Skydive",
+      "source": "OpenAI News",
+      "date": "Mon, 14 Dec 2026 18:00:00 GMT",
+      "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+      "url": "https://openai.com/index/meet-skydive"
+    },
+    {
+      "category": "History",
+      "title": "Not Your Founding Father",
+      "source": "Journal of the American Revolution",
+      "date": "Mon, 14 Dec 2026 14:33:27 +0000",
+      "summary": "BOOK REVIEW: Not Your Founding Father: How a Nonbinary Minister Became America’s Most Radical Revolutionary by Nina Sankovitch (New York, NY: Simon & Schuster, 2026) $30.00 hardcover Adams. Jefferson. Madison. Franklin. Washington. Hamilton. Jay. Friend. Wait . . . What? “Friend”? The list of the Founders is well known and established by many Americans. Surely […]\nThe post Not Your Founding Father appeared first on Journal of the American Revolution.",
+      "url": "https://allthingsliberty.com/2026/12/not-your-founding-father/"
+    },
+    {
+      "category": "Science",
+      "title": "A planet up to twice Earth’s mass may be hiding beyond Neptune",
+      "source": "All Top News -- ScienceDaily",
+      "date": "Mon, 14 Dec 2026 08:02:35 EST",
+      "summary": "A hidden planet up to twice Earth’s mass could be lurking in the distant outskirts of our Solar System. Computer simulations suggest that this hypothetical world, named Planet X2, could explain the bizarre orbits of icy objects far beyond Neptune. The proposed planet is distinct from the larger and better-known Planet Nine hypothesis.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261214013817.htm"
+    },
+    {
+      "category": "AI",
+      "title": "Preserving human understanding in the age of superintelligence",
+      "source": "OpenAI News",
+      "date": "Mon, 14 Dec 2026 12:00:00 GMT",
+      "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+      "url": "https://openai.com/index/preserving-human-understanding"
+    },
+    {
+      "category": "Biblical Studies",
+      "title": "Veiled Woman Statue Found on Paul’s Route",
+      "source": "Biblical Archaeology Society",
+      "date": "Mon, 14 Dec 2026 11:45:27 +0000",
+      "summary": "Turkey’s Ministry of Culture and Tourism announced the discovery of an intact life-sized Roman marble statue from the ancient city of Perga (near modern Antalya). […]\nThe post Veiled Woman Statue Found on Paul’s Route appeared first on Biblical Archaeology Society.",
+      "url": "https://www.biblicalarchaeology.org/daily/ancient-cultures/ancient-rome/veiled-woman-statue-found-on-pauls-route/"
+    },
+    {
+      "category": "Biblical Studies",
+      "title": "A Mysterious Menorah Pendant",
+      "source": "Biblical Archaeology Society",
+      "date": "Mon, 14 Dec 2026 11:00:48 +0000",
+      "summary": "According to historical sources, Jews were barred from entering Jerusalem during the Byzantine period (c. 324–634 CE). How then did a lead pendant, decorated with […]\nThe post A Mysterious Menorah Pendant appeared first on Biblical Archaeology Society.",
+      "url": "https://www.biblicalarchaeology.org/daily/ancient-cultures/ancient-israel/a-mysterious-menorah-pendant/"
+    },
+    {
+      "category": "Theology",
+      "title": "Why He Can’t Quit Sports Betting—and How to Help",
+      "source": "The Gospel Coalition",
+      "date": "Mon, 14 Dec 2026 05:04:52 +0000",
+      "summary": "Meet the young men who couldn’t stop sports gambling—and the campus pastors determined to rescue them.",
+      "url": "https://www.thegospelcoalition.org/podcasts/recorded/quit-sports-betting-help/"
+    },
+    {
+      "category": "Theology",
+      "title": "Editor’s Choice: The Best of 2026",
+      "source": "The Gospel Coalition",
+      "date": "Mon, 14 Dec 2026 05:02:00 +0000",
+      "summary": "Collin Hansen reviews the best TGC 2026 resources that didn’t always find a large audience but faithfully communicated important truths.",
+      "url": "https://www.thegospelcoalition.org/article/editors-choice-2026/"
+    },
+    {
+      "category": "Theology",
+      "title": "Why He Can’t Quit Sports Betting—and How to Help",
+      "source": "The Gospel Coalition",
+      "date": "Mon, 14 Dec 2026 05:00:00 +0000",
+      "summary": "Meet the young men who couldn’t stop sports gambling—and the campus pastors determined to rescue them.",
+      "url": "https://www.thegospelcoalition.org/article/quit-sports-betting-help/"
+    },
+    {
+      "category": "Science",
+      "title": "Diamonds aren’t forever at eight times the speed of sound",
+      "source": "All Top News -- ScienceDaily",
+      "date": "Sun, 13 Dec 2026 23:16:38 EST",
+      "summary": "Scientists blasted a diamond composite with aluminum projectiles traveling roughly 6,500 miles per hour and discovered an astonishing transformation. Within microseconds, portions of the diamond converted into graphite, which helped absorb and dissipate the energy of the impact. This unexpected behavior could inspire a new generation of protective materials capable of withstanding extreme conditions.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261213035434.htm"
     },
     {
       "category": "Biblical Studies",
@@ -115,140 +259,12 @@
       "url": "https://www.biblicalarchaeology.org/daily/ancient-cultures/ancient-near-eastern-world/how-bad-was-the-babylonian-exile/"
     },
     {
-      "category": "Science",
-      "title": " NASA's Roman telescope could find 100,000 new planets in this star-studded image ",
-      "source": " Latest from Live Science ",
-      "date": "Sun, 13 Dec 2026 12:00:00 +0000",
-      "summary": "NASA's Nancy Grace Roman Space Telescope is expected to find at least 100,000 transiting exoplanets in its five-year survey of the Milky Way's crowded heart.",
-      "url": "https://www.livescience.com/space/astronomy/nasas-roman-telescope-could-find-100-000-new-planets-in-this-star-studded-image-space-photo-of-the-week"
-    },
-    {
-      "category": "Science",
-      "title": " Geminid meteor shower peaks under moonless skies: How to spot up to 120 shooting stars per hour ",
-      "source": " Latest from Live Science ",
-      "date": "Sun, 13 Dec 2026 11:00:00 +0000",
-      "summary": "The Geminids, the year's most prolific meteor shower, peaks in the early hours of Dec. 14, when up to 120 shooting stars per hour may be visible in moonless skies.",
-      "url": "https://www.livescience.com/space/meteoroids/geminid-meteor-shower-peaks-under-moonless-skies-how-to-spot-up-to-120-shooting-stars-per-hour"
-    },
-    {
-      "category": "Science",
-      "title": "Creatine may help build muscle and strength even without exercise",
-      "source": "All Top News -- ScienceDaily",
-      "date": "Sun, 13 Dec 2026 00:47:39 EST",
-      "summary": "A 12-week study found that creatine supplementation helped middle-aged adults gain lean tissue and strength even without a structured exercise program. Those who combined creatine with exercise and dieting also experienced greater improvements in body composition, suggesting the supplement could help counter age-related muscle loss and support healthier weight loss.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261212222006.htm"
-    },
-    {
-      "category": "Science",
-      "title": "Fossilized vomit reveals the secret lives of Jurassic sea monsters",
-      "source": "All Top News -- ScienceDaily",
-      "date": "Sun, 13 Dec 2026 00:47:04 EST",
-      "summary": "Fossilized vomit has revealed that plesiosaurs likely hunted in deep waters before swimming close to shore to expel the indigestible remains of their meals. The discovery offers an extraordinary glimpse into the secret lives of these prehistoric marine reptiles.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm"
-    },
-    {
-      "category": "Space",
-      "title": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
-      "source": "NASA",
-      "date": "Sun, 13 Dec 2026 05:05:00 +0000",
-      "summary": "APOD Science APOD APOD: 2026 December 13 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Geminid Meteors over […]",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/"
-    },
-    {
-      "category": "Theology",
-      "title": "Find True Peace Amid Life’s Chaos",
-      "source": "The Gospel Coalition",
-      "date": "Sun, 13 Dec 2026 05:00:00 +0000",
-      "summary": "Peace has broken in. Peace has descended into the chaos of your home, your workplace, your school, your country.",
-      "url": "https://www.thegospelcoalition.org/article/find-peace-lifes-chaos/"
-    },
-    {
-      "category": "AI",
-      "title": "For sale: Custom space program, ready to launch",
-      "source": "Ars Technica",
-      "date": "Sat, 12 Dec 2026 12:11:14 +0000",
-      "summary": "Countries no longer need a national space program. What does that mean for geopolitics?",
-      "url": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/"
-    },
-    {
-      "category": "Biblical Studies",
-      "title": "Where Is Biblical Bethsaida?",
-      "source": "Biblical Archaeology Society",
-      "date": "Sat, 12 Dec 2026 12:00:51 +0000",
-      "summary": "The ancient village of Bethsaida frequently mentioned in the Gospels is believed to be located on the northern shore of the Sea of Galilee, but where precisely the abandoned city lies remains a fiercely-debated question among scholars.\nThe post Where Is Biblical Bethsaida? appeared first on Biblical Archaeology Society.",
-      "url": "https://www.biblicalarchaeology.org/daily/news/where-is-biblical-bethsaida/"
-    },
-    {
-      "category": "AI",
-      "title": "Astronaut, others' letters to Arthur C. Clarke need your help digitizing",
-      "source": "Ars Technica",
-      "date": "Sat, 12 Dec 2026 11:00:57 +0000",
-      "summary": "95,000 pages: A transcription odyssey.",
-      "url": "https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/"
-    },
-    {
-      "category": "Space",
-      "title": "APOD: 2026 December 12 – Phaethon’s Brood",
-      "source": "NASA",
-      "date": "Sat, 12 Dec 2026 05:05:00 +0000",
-      "summary": "APOD Science APOD APOD: 2026 December 12 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Phaethon’s Brood Explanation: […]",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/"
-    },
-    {
-      "category": "Theology",
-      "title": "Christmas: Good News in a Scary Package",
-      "source": "The Gospel Coalition",
-      "date": "Sat, 12 Dec 2026 05:03:00 +0000",
-      "summary": "Sometimes good news comes in a scary package.",
-      "url": "https://www.thegospelcoalition.org/article/good-news-scary-package/"
-    },
-    {
-      "category": "Theology",
-      "title": "Need a Women’s Bible Study This Spring? Try One of the These.",
-      "source": "The Gospel Coalition",
-      "date": "Sat, 12 Dec 2026 05:00:00 +0000",
-      "summary": "Courtney Doctor and Joanna Kimbrel recommend women’s Bible study curricula.",
-      "url": "https://www.thegospelcoalition.org/article/spring-2027-womens-study/"
-    },
-    {
       "category": "Theology",
       "title": "What Can an Ancient Pope Teach Us about Pastoral Ministry Today?",
       "source": "9Marks",
       "date": "Fri, 11 Dec 2026 21:45:58 +0000",
       "summary": "Pastoral ministry isn’t for every man, but for those men who are qualified and competent, it must be approached with fear and trembling. \nThe post What Can an Ancient Pope Teach Us about Pastoral Ministry Today? appeared first on 9Marks.",
       "url": "https://www.9marks.org/review/what-can-an-ancient-pope-teach-us-about-pastoral-ministry-today/?utm_source=rss&utm_medium=rss&utm_campaign=what-can-an-ancient-pope-teach-us-about-pastoral-ministry-today"
-    },
-    {
-      "category": "AI",
-      "title": "Introducing GPT‑6.3 Astra",
-      "source": "OpenAI News",
-      "date": "Fri, 11 Dec 2026 19:00:00 GMT",
-      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra"
-    },
-    {
-      "category": "Biblical Studies",
-      "title": "The Dig Days of Summer",
-      "source": "Biblical Archaeology Society",
-      "date": "Fri, 11 Dec 2026 11:45:33 +0000",
-      "summary": "Every year, the Biblical Archaeology Society offers dig scholarships to selected applicants who wish to participate in a dig and demonstrate sufficient need. In this […]\nThe post The Dig Days of Summer appeared first on Biblical Archaeology Society.",
-      "url": "https://www.biblicalarchaeology.org/daily/bas-dig-scholarships/dig-days-of-summer/"
-    },
-    {
-      "category": "AI",
-      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "source": "OpenAI News",
-      "date": "Fri, 11 Dec 2026 00:00:00 GMT",
-      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
-      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security"
-    },
-    {
-      "category": "AI",
-      "title": "Investing in San Francisco",
-      "source": "OpenAI News",
-      "date": "Thu, 10 Dec 2026 15:00:00 GMT",
-      "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
-      "url": "https://openai.com/index/investing-in-san-francisco-housing"
     },
     {
       "category": "History",
@@ -259,28 +275,12 @@
       "url": "https://allthingsliberty.com/2026/12/a-serious-address-to-the-people-of-pennsylvania-some-notes-on-thomas-paines-constitutionalism/"
     },
     {
-      "category": "History",
-      "title": "This Week on Dispatches: Andrew Stevenson on the Capture of Mobile, Alabama",
-      "source": "Journal of the American Revolution",
-      "date": "Wed, 09 Dec 2026 14:38:44 +0000",
-      "summary": "On this week’s Dispatches, host Brady Crytzer interviews JAR contributor Andrew Stevenson on how the Spanish captured the British post of Mobile, Alabama, before an American expedition sent to seize the fort could land. Spain had joined the war on the American side, but their capture of Mobile expanded their interests along the Gulf. New […]\nThe post This Week on Dispatches: Andrew Stevenson on the Capture of Mobile, Alabama appeared first on Journal of the American Revolution.",
-      "url": "https://allthingsliberty.com/2026/12/this-week-on-dispatches-andrew-stevenson-on-the-capture-of-mobile-alabama/"
-    },
-    {
       "category": "Theology",
       "title": "Rejoicing in Saving Sheep Gone Astray",
       "source": "9Marks",
       "date": "Wed, 09 Dec 2026 05:50:55 +0000",
       "summary": "The Good Shepherd finds as much pleasure in the wandering sheep’s 77th return into his gate as the newborn’s first entrance.\nThe post Rejoicing in Saving Sheep Gone Astray appeared first on 9Marks.",
       "url": "https://www.9marks.org/article/rejoicing-in-saving-sheep-gone-astray/?utm_source=rss&utm_medium=rss&utm_campaign=rejoicing-in-saving-sheep-gone-astray"
-    },
-    {
-      "category": "History",
-      "title": "Loyalist Privateers and Their Voyages Along the Jersey Shore",
-      "source": "Journal of the American Revolution",
-      "date": "Tue, 08 Dec 2026 01:00:38 +0000",
-      "summary": "The last decade has yielded at least nine books on Revolutionary War privateering.[1] While American privateers roamed the Atlantic and even took prizes in distant European waters, the most concentrated area of privateer activity was the sea lanes to and from New York City, including the adjacent New Jersey shore—the hub of British shipping activity […]\nThe post Loyalist Privateers and Their Voyages Along the Jersey Shore appeared first on Journal of the American Revolution.",
-      "url": "https://allthingsliberty.com/2026/12/loyalist-privateers-and-their-voyages-along-the-jersey-shore/"
     },
     {
       "category": "Theology",
