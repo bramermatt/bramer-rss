@@ -1,134 +1,230 @@
 {
-  "lastUpdated": "2026-12-16T04:37:17.700Z",
+  "lastUpdated": "2026-12-16T19:44:18.355Z",
   "articleCount": 39,
   "articles": [
     {
       "category": "Science",
-      "title": "Immigration creates winners and losers in the labor market, and its effects depend on public policy",
+      "title": "How celebrity confessions turn shame into an asset",
       "source": "Phys.org - latest science and technology news stories",
-      "date": "Tue, 15 Dec 2026 23:00:01 EST",
-      "summary": "The economic effects of immigration are more complex than public debate often suggests. Although there is no scientific consensus on the magnitude of its average impact on wages and employment, economic research shows that immigration generates benefits and costs that are unevenly distributed across different population groups. This is one of the main conclusions of a new report by the Universidad Carlos III de Madrid (UC3M) Observatory of New Trends, which reviews several decades of economic research on immigration.",
-      "url": "https://phys.org/news/2026-12-immigration-winners-losers-labor-effects.html"
-    },
-    {
-      "category": "AI",
-      "title": "MacKenzie Scott donates $1B to Feeding America",
-      "source": "Hacker News: Front Page",
-      "date": "Wed, 16 Dec 2026 03:48:44 +0000",
-      "summary": "Article URL: https://abcnews.com/GMA/News/mackenzie-scott-donates-1b-feeding-america/story?id=138954756\nComments URL: https://news.ycombinator.com/item?id=50914597\nPoints: 11\n# Comments: 2",
-      "url": "https://abcnews.com/GMA/News/mackenzie-scott-donates-1b-feeding-america/story?id=138954756"
+      "date": "Wed, 16 Dec 2026 14:40:13 EST",
+      "summary": "What if the very thing you are most ashamed of becomes your greatest public asset? A new study explores how celebrities turn deeply personal struggles into powerful tools for connecting with audiences, reshaping their public image and even advancing their careers. The research exposes a fascinating paradox of the social media age: Shame, once something to conceal, has become a form of social currency—and vulnerability may be as valuable as success itself.",
+      "url": "https://phys.org/news/2026-12-celebrity-shame-asset.html"
     },
     {
       "category": "Science",
-      "title": "Shoppers turn to AI for gift ideas, but keep the final decision personal",
+      "title": "Lower-cost nanomanufacturing may transform medical devices",
       "source": "Phys.org - latest science and technology news stories",
-      "date": "Tue, 15 Dec 2026 22:40:01 EST",
-      "summary": "To streamline their holiday shopping, some consumers are turning to artificial intelligence for help, even for traditionally personal purchases such as gifts for loved ones.",
-      "url": "https://phys.org/news/2026-12-shoppers-ai-gift-ideas-decision.html"
-    },
-    {
-      "category": "AI",
-      "title": "AI attack tools are making margin calls on tech debt",
-      "source": "Hacker News: Front Page",
-      "date": "Wed, 16 Dec 2026 03:26:39 +0000",
-      "summary": "Article URL: https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/\nComments URL: https://news.ycombinator.com/item?id=50914441\nPoints: 44\n# Comments: 15",
-      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/"
+      "date": "Wed, 16 Dec 2026 14:40:10 EST",
+      "summary": "Researchers from RMIT University have helped map the future of a manufacturing technology that could dramatically reduce the cost of producing next-generation medical devices, sensors and optical technologies. Published in Nature Photonics, the article examines advances in upconversion laser nanofabrication (UC-LN), an approach that could enable ultraprecise nanoscale manufacturing using far less expensive methods than existing techniques.",
+      "url": "https://phys.org/news/2026-12-nanomanufacturing-medical-devices.html"
     },
     {
       "category": "Science",
-      "title": "PFAS-free textile coating proved at industrial scale",
+      "title": "Taiwan discovery may be world's oldest known saltwater crocodile fossil",
       "source": "Phys.org - latest science and technology news stories",
-      "date": "Tue, 15 Dec 2026 22:20:01 EST",
-      "summary": "PFAS are considered problematic due to their persistence and high mobility in the environment. They have been linked, among other things, to cancer and reduced fertility. The European Union is therefore tightening regulations governing their use. PFAS have been widely used in the textile industry to date: A 2024 report by the European Environment Agency estimates that approximately 35% of global PFAS demand comes from the textile industry. Several research approaches for PFAS-free coatings already exist. In practice, however, many fail due to limited durability on the fabric, the use of organic solvents, or volatile organic compounds that can be produced during manufacturing.",
-      "url": "https://phys.org/news/2026-12-pfas-free-textile-coating-industrial.html"
+      "date": "Wed, 16 Dec 2026 14:40:08 EST",
+      "summary": "The saltwater crocodile (Crocodylus porosus) is the world's largest living reptile, a huge creature that can grow to more than 6 meters (20 feet) in length and weigh more than 1,000 kilograms (2,200 pounds). Despite their size, these reptiles have left surprisingly little evidence of their existence in the fossil record. But now, scientists report they have identified what could be the oldest saltwater crocodile fossil on record. And it was discovered on the island of Taiwan, where no wild crocodiles live today.",
+      "url": "https://phys.org/news/2026-12-taiwan-discovery-world-oldest-saltwater.html"
     },
     {
       "category": "AI",
-      "title": "Way faster lossless compression with LLMs",
+      "title": "Missouri governor declares state of emergency over escalating cyber threats",
       "source": "Hacker News: Front Page",
-      "date": "Wed, 16 Dec 2026 01:42:12 +0000",
-      "summary": "Article URL: https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/\nComments URL: https://news.ycombinator.com/item?id=50913660\nPoints: 53\n# Comments: 15",
-      "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/"
+      "date": "Wed, 16 Dec 2026 19:22:42 +0000",
+      "summary": "Article URL: https://governor.mo.gov/press-releases/archive/governor-kehoe-signs-executive-order-declaring-state-emergency-further\nComments URL: https://news.ycombinator.com/item?id=50924605\nPoints: 4\n# Comments: 0",
+      "url": "https://governor.mo.gov/press-releases/archive/governor-kehoe-signs-executive-order-declaring-state-emergency-further"
+    },
+    {
+      "category": "AI",
+      "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
+      "source": "Hacker News: Front Page",
+      "date": "Wed, 16 Dec 2026 19:15:05 +0000",
+      "summary": "Article URL: https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html\nComments URL: https://news.ycombinator.com/item?id=50924467\nPoints: 5\n# Comments: 0",
+      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html"
     },
     {
       "category": "Space",
-      "title": "Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors ",
-      "source": "NASA",
-      "date": "Wed, 16 Dec 2026 00:30:35 +0000",
-      "summary": "Through NASA’s Office of STEM Engagement, interns contribute to agency projects while learning from NASA mentors and gaining the technical skills and hands-on experience needed to pursue careers in space exploration.   The JSC Intern Impact Award and Inspiring Mentor Award recognizes interns who demonstrate initiative, creativity, and technical expertise, as well as the mentors who […]",
-      "url": "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors/"
+      "title": " A distant alien worlds could be 'faking' signs of habitability, fooling scientists in the hunt for life ",
+      "source": " Latest from Space.com ",
+      "date": "Wed, 16 Dec 2026 19:00:00 +0000",
+      "summary": "Starlight from TRAPPIST-1 can mimic gold-standard signs of alien life on its planets and trick astronomers into detecting biology where none exists, a new study finds.",
+      "url": "https://www.space.com/astronomy/exoplanets/a-distant-alien-worlds-could-be-faking-signs-of-habitability-fooling-scientists-in-the-hunt-for-life"
+    },
+    {
+      "category": "AI",
+      "title": "The End of Anna's Archive",
+      "source": "Hacker News: Front Page",
+      "date": "Wed, 16 Dec 2026 18:58:40 +0000",
+      "summary": "Article URL: https://annas-archive.gl/\nComments URL: https://news.ycombinator.com/item?id=50924202\nPoints: 109\n# Comments: 18",
+      "url": "https://annas-archive.gl/"
+    },
+    {
+      "category": "AI",
+      "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
+      "source": "Ars Technica",
+      "date": "Wed, 16 Dec 2026 18:47:34 +0000",
+      "summary": "US tech firms found Russian recruiters using their AI and social media tools.",
+      "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/"
+    },
+    {
+      "category": "Space",
+      "title": " A new era of Mars science? Company to launch 1st fully commercial Red Planet orbiter in 2028 ",
+      "source": " Latest from Space.com ",
+      "date": "Wed, 16 Dec 2026 18:25:37 +0000",
+      "summary": "The startup Lore Space plans to establish a pipeline of scientific space exploration, beginning in 2028 with the launch of the Mars-1 orbiter.",
+      "url": "https://www.space.com/astronomy/mars/a-new-era-of-mars-science-company-to-launch-1st-fully-commercial-red-planet-orbiter-in-2028"
+    },
+    {
+      "category": "Space",
+      "title": " 'War in space is not inevitable' despite weapons in orbit, head of US Space Command says ",
+      "source": " Latest from Space.com ",
+      "date": "Wed, 16 Dec 2026 18:00:00 +0000",
+      "summary": "The final frontier is becoming increasingly contested, as the U.S., China and Russia ramp up their off-Earth capabilities. But a space war is not inevitable, said the head of U.S. Space Command.",
+      "url": "https://www.space.com/space-exploration/satellites/war-in-space-is-not-inevitable-despite-weapons-in-orbit-head-of-us-space-command-says"
+    },
+    {
+      "category": "AI",
+      "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+      "source": "Ars Technica",
+      "date": "Wed, 16 Dec 2026 17:49:10 +0000",
+      "summary": "FTC gets Google to cave to parents’ demands on AI search in schools.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/"
     },
     {
       "category": "Science",
-      "title": " 'If any mammal were to do it, it's going to be this one': Naked mole rats can breathe through their skin, just like a frog, study finds ",
+      "title": " NASA map shows unprecedented El Niño fueling California's record marine heat wave ",
       "source": " Latest from Live Science ",
-      "date": "Wed, 16 Dec 2026 00:01:00 +0000",
-      "summary": "Extraordinary hairless rodents can perform one of the highest degrees of gas exchange across the body's skin documented in any mammal to date.",
-      "url": "https://www.livescience.com/animals/land-mammals/if-any-mammal-were-to-do-it-its-going-to-be-this-one-naked-mole-rats-can-breathe-through-their-skin-just-like-a-frog-study-finds"
+      "date": "Wed, 16 Dec 2026 17:39:56 +0000",
+      "summary": "NASA's Earth Observatory has released a map of sea surface temperature anomalies off California, where the unprecedented El Niño is warming waters that were already in the grip of a marine heat wave and long-term ocean warming.",
+      "url": "https://www.livescience.com/planet-earth/climate-change/nasa-map-shows-unprecedented-el-nino-fueling-californias-record-marine-heat-wave"
     },
     {
-      "category": "AI",
-      "title": "FDA approves unproven blood test for multiple cancers; experts wary",
-      "source": "Ars Technica",
-      "date": "Tue, 15 Dec 2026 23:33:33 +0000",
-      "summary": "The $800 test raises concerns about scary false positives and dangerous false negatives.",
-      "url": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/"
-    },
-    {
-      "category": "Space",
-      "title": " A dead NASA Mars orbiter could help find a 'holy grail' in the search for Red Planet life ",
-      "source": " Latest from Space.com ",
-      "date": "Tue, 15 Dec 2026 22:00:00 +0000",
-      "summary": "Life on Mars is not guaranteed, but we can keep searching. Odyssey's 25 years of data could include evidence of hotspots with potentially habitable conditions.",
-      "url": "https://www.space.com/astronomy/mars/a-dead-nasa-mars-orbiter-could-help-find-a-holy-grail-in-the-search-for-red-planet-life"
+      "category": "Science",
+      "title": " Getting an IUD placed can be excruciating for some — new scientific reviews analyze which pain relief option actually works ",
+      "source": " Latest from Live Science ",
+      "date": "Wed, 16 Dec 2026 17:00:00 +0000",
+      "summary": "Many women experience intense pain during IUD insertion but receive few options for pain relief. A new review suggests that local anesthetics may be the most helpful.",
+      "url": "https://www.livescience.com/health/reproductive-health/getting-an-iud-placed-can-be-excruciating-for-some-new-scientific-reviews-analyze-which-pain-relief-option-actually-works"
     },
     {
       "category": "Space",
-      "title": " 'Fallout' season 3 teaser trailer shows off the series' iconic giant robot, Liberty Prime (video) ",
-      "source": " Latest from Space.com ",
-      "date": "Tue, 15 Dec 2026 20:00:00 +0000",
-      "summary": "“You still don't get it... You’re not the scariest thing out here anymore.\"",
-      "url": "https://www.space.com/entertainment/space-movies-shows/fallout-season-3-teaser-trailer-shows-off-the-series-iconic-giant-robot-liberty-prime-video"
-    },
-    {
-      "category": "AI",
-      "title": "Texas lawmakers beg Trump for \"Operation Warp Speed approach\" to screwworm surge",
-      "source": "Ars Technica",
-      "date": "Tue, 15 Dec 2026 19:44:38 +0000",
-      "summary": "Cases of the parasitic flies have tripled since the start of November.",
-      "url": "https://arstechnica.com/health/2026/12/texas-lawmakers-beg-trump-for-operation-warp-speed-approach-to-screwworm-surge/"
-    },
-    {
-      "category": "Space",
-      "title": " On this day in space! Dec. 15, 1612: An astronomer observes the Andromeda Galaxy with a telescope for the 1st time ",
-      "source": " Latest from Space.com ",
-      "date": "Tue, 15 Dec 2026 19:39:38 +0000",
-      "summary": "On Dec. 15, 1612, the Andromeda galaxy was seen through a telescope for the first time by a German astronomer named Simon Marius. Here's why it mattered.",
-      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-15-2026"
-    },
-    {
-      "category": "AI",
-      "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
-      "source": "Ars Technica",
-      "date": "Tue, 15 Dec 2026 18:49:20 +0000",
-      "summary": "The Wikimedia Foundation must now pay more to operate 2,500 of its own servers.",
-      "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/"
-    },
-    {
-      "category": "Space",
-      "title": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
+      "title": "OSIRIS-APEX Sees Earth from a Distance",
       "source": "NASA",
-      "date": "Tue, 15 Dec 2026 18:21:41 +0000",
-      "summary": "Editor’s note: This advisory was updated on Dec. 15, 2026, to correct the number of Dragon port relocations at the International Space Station. Four crew members aboard the International Space Station will relocate their Dragon spacecraft to a different docking port on Monday, Dec. 21, clearing the Harmony module’s forward port for upcoming spacecraft operations. […]",
-      "url": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/"
+      "date": "Wed, 16 Dec 2026 16:45:01 +0000",
+      "summary": "NASA’s OSIRIS-APEX imaged Earth on Sept. 23, 2025, as it passed about 2,100 miles above the planet’s surface. In comparison, satellites in low Earth orbit are typically at altitudes up to about 1,200 miles (2,000 kilometers). This image, captured by the spacecraft’s StowCam imager, shows the OSIRIS-APEX instrument deck in the foreground while providing a view […]",
+      "url": "https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance/"
+    },
+    {
+      "category": "Space",
+      "title": "Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt",
+      "source": "NASA",
+      "date": "Wed, 16 Dec 2026 16:00:54 +0000",
+      "summary": "Scientists looking for signs of habitability on distant planets may be able to find extraterrestrial oceans by spotting light reflected off their liquid surfaces. Researchers tested the technique by turning the robotic gaze of NASA’s asteroid-bound OSIRIS-APEX (Origins, Spectral Interpretation, Resource Identification and Security – Apophis Explorer) toward Earth. The findings were published on Dec. […]",
+      "url": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/"
+    },
+    {
+      "category": "Science",
+      "title": " How did Jonathan the tortoise, the world's oldest living land animal, live to 194? ",
+      "source": " Latest from Live Science ",
+      "date": "Wed, 16 Dec 2026 15:30:00 +0000",
+      "summary": "Researchers have uncovered genetic variations and unusual DNA patterns that may be linked to the extraordinary longevity of the world's oldest living land animal.",
+      "url": "https://www.livescience.com/animals/turtles-tortoises/how-did-jonathan-the-tortoise-the-worlds-oldest-living-land-animal-live-to-194"
+    },
+    {
+      "category": "History",
+      "title": "Worldwide Review: Invisible Lives: British Soldiers’ Wives in the American Revolution",
+      "source": "Journal of the American Revolution",
+      "date": "Wed, 16 Dec 2026 15:21:37 +0000",
+      "summary": "In today’s (December 16) issue of the Wall Street Journal, Invisible Lives: British Soldiers’ Wives in the American Revolution by Don N.Hagist, managing editor of the Journal of the American Revolution, was reviewed. Based on years of detailed primary source research, Don’s book is the first in-depth history of the many thousands of women who […]\nThe post Worldwide Review: Invisible Lives: British Soldiers’ Wives in the American Revolution appeared first on Journal of the American Revolution.",
+      "url": "https://allthingsliberty.com/2026/12/worldwide-review-invisible-lives-british-soldiers-wives-in-the-american-revolution/"
     },
     {
       "category": "AI",
-      "title": "The judgement bubble",
+      "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
+      "source": "Ars Technica",
+      "date": "Wed, 16 Dec 2026 15:14:56 +0000",
+      "summary": "US president offered to export more semiconductors despite scrutiny over Nvidia scandal.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/"
+    },
+    {
+      "category": "Theology",
+      "title": "Why He Can’t Quit Sports Betting—and How to Help",
+      "source": "The Gospel Coalition",
+      "date": "Wed, 16 Dec 2026 13:30:18 +0000",
+      "summary": "Meet the young men who couldn’t stop sports gambling — and the campus pastors determined to rescue them.",
+      "url": "https://www.thegospelcoalition.org/article/quit-sports-betting-help/"
+    },
+    {
+      "category": "Space",
+      "title": "Contractor to Civil Servant: NASA Welcomes Micah Jones",
+      "source": "NASA",
+      "date": "Wed, 16 Dec 2026 13:16:11 +0000",
+      "summary": "What does a highly specialized plumber for rockets look like? Meet Micah Jones. He will humbly tell you he, “puts tubing and components together to make things work” at NASA’s Stennis Space Center near Bay St. Louis, Mississippi. For nearly three decades, he has helped build and maintain complex systems, component tubing, and metal piping […]",
+      "url": "https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones/"
+    },
+    {
+      "category": "Science",
+      "title": "146,000-year-old discovery reveals the hidden genius of ancient humans",
+      "source": "All Top News -- ScienceDaily",
+      "date": "Wed, 16 Dec 2026 07:38:32 EST",
+      "summary": "Scientists have discovered that sophisticated stone tools in central China date back 146,000 years, revealing unexpectedly advanced technological abilities among ancient humans during a brutal ice age. The findings challenge long-held assumptions about early human innovation and suggest that difficult conditions may have sparked remarkable bursts of creativity.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm"
+    },
+    {
+      "category": "Biblical Studies",
+      "title": "Egyptian Campaign in Canaan Confirmed",
+      "source": "Biblical Archaeology Society",
+      "date": "Wed, 16 Dec 2026 11:45:38 +0000",
+      "summary": "For more than a century, biblical scholars and Egyptologists have turned to a massive black granite slab known as the Merneptah Stele for the earliest […]\nThe post Egyptian Campaign in Canaan Confirmed appeared first on Biblical Archaeology Society.",
+      "url": "https://www.biblicalarchaeology.org/daily/biblical-artifacts/inscriptions/egyptian-campaign-in-canaan-confirmed/"
+    },
+    {
+      "category": "Science",
+      "title": "Henry VIII’s trusted enforcer may have secretly saved a book he was meant to destroy",
+      "source": "All Top News -- ScienceDaily",
+      "date": "Wed, 16 Dec 2026 06:41:05 EST",
+      "summary": "Researchers have uncovered evidence that Sir John Gage, a powerful enforcer of Henry VIII’s religious reforms, secretly safeguarded a dangerous Catholic manuscript. The discovery of six missing pages reveals his conflicting loyalties and offers a fascinating glimpse into clandestine efforts to preserve religious knowledge during the Tudor era.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261215075924.htm"
+    },
+    {
+      "category": "Biblical Studies",
+      "title": "Cryptic Qumran Code Broken?",
+      "source": "Biblical Archaeology Society",
+      "date": "Wed, 16 Dec 2026 11:00:47 +0000",
+      "summary": "The Dead Sea Scrolls were written in a wide range of languages and scripts, including two scripts written in code, commonly known as Cryptic A […]\nThe post Cryptic Qumran Code Broken? appeared first on Biblical Archaeology Society.",
+      "url": "https://www.biblicalarchaeology.org/daily/ancient-cultures/ancient-israel/cryptic-qumran-code-broken/"
+    },
+    {
+      "category": "Theology",
+      "title": "Behold, Your King!",
+      "source": "The Gospel Coalition",
+      "date": "Wed, 16 Dec 2026 05:06:00 +0000",
+      "summary": "In this world, weakness will often look like strength, and strength like weakness.",
+      "url": "https://www.thegospelcoalition.org/article/behold-your-king/"
+    },
+    {
+      "category": "Theology",
+      "title": "When the Right Decision Is the Hard Decision (with David Iglesias)",
+      "source": "The Gospel Coalition",
+      "date": "Wed, 16 Dec 2026 05:04:19 +0000",
+      "summary": "Navy JAG officer, U.S. attorney, Wheaton professor: David Iglesias tells what happened when he refused to bring cases the evidence didn’t support, and he explains how trusting God’s purposes carried him through a very public firing.",
+      "url": "https://www.thegospelcoalition.org/podcasts/your-corner-of-the-world/right-decision-hard/"
+    },
+    {
+      "category": "AI",
+      "title": "How Deutsche Telekom turns conversation into connection",
       "source": "OpenAI News",
-      "date": "Tue, 15 Dec 2026 18:00:00 GMT",
-      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-      "url": "https://openai.com/index/the-judgement-bubble"
+      "date": "Wed, 16 Dec 2026 00:00:00 GMT",
+      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
+    },
+    {
+      "category": "AI",
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "source": "OpenAI News",
+      "date": "Wed, 16 Dec 2026 00:00:00 GMT",
+      "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews"
     },
     {
       "category": "AI",
@@ -137,30 +233,6 @@
       "date": "Tue, 15 Dec 2026 18:00:00 GMT",
       "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
       "url": "https://openai.com/index/dynamic-weird-machine-programming"
-    },
-    {
-      "category": "Science",
-      "title": " Scientists zapped a superconductor with lasers, solving a 40-year-old quantum mystery ",
-      "source": " Latest from Live Science ",
-      "date": "Tue, 15 Dec 2026 17:55:04 +0000",
-      "summary": "The weird behavior of a group of superconductors called cuprates has been baffling researchers for 40 years. New research suggests conflict between quantum states might explain it.",
-      "url": "https://www.livescience.com/physics-mathematics/particle-physics/scientists-zapped-a-superconductor-with-lasers-solving-a-40-year-old-quantum-mystery"
-    },
-    {
-      "category": "Space",
-      "title": "Great Egret at NASA Kennedy",
-      "source": "NASA",
-      "date": "Tue, 15 Dec 2026 16:32:13 +0000",
-      "summary": "A great egret takes flight on Nov. 24, 2026, over the wetlands of the Merritt Island Wildlife Refuge. The refuge shares a border with NASA’s Kennedy Space Center in Florida. Commonly seen wading birds like the great egret, snowy egret, and herons are some of the more than 330 native and migratory bird species, 25 […]",
-      "url": "https://www.nasa.gov/image-article/great-egret-at-nasa-kennedy/"
-    },
-    {
-      "category": "Science",
-      "title": " The DNA discovery Rosalind Franklin made before Watson and Crick ",
-      "source": " Latest from Live Science ",
-      "date": "Tue, 15 Dec 2026 15:00:00 +0000",
-      "summary": "For decades, Rosalind Franklin's role in the discovery of DNA's structure has been debated. Now, researchers are taking another look at what she may have understood before Watson and Crick.",
-      "url": "https://www.livescience.com/chemistry/the-dna-discovery-rosalind-franklin-made-before-watson-and-crick"
     },
     {
       "category": "Science",
@@ -179,68 +251,12 @@
       "url": "https://www.biblicalarchaeology.org/daily/ancient-cultures/ancient-israel/does-the-merneptah-stele-contain-the-first-mention-of-israel/"
     },
     {
-      "category": "Biblical Studies",
-      "title": "December 25th and Christmas",
-      "source": "Biblical Archaeology Society",
-      "date": "Tue, 15 Dec 2026 12:00:25 +0000",
-      "summary": "This article was updated on December 19, 2025. When did December 25 become the date for Christmas? In the Winter 2022 issue of Biblical […]\nThe post December 25th and Christmas appeared first on Biblical Archaeology Society.",
-      "url": "https://www.biblicalarchaeology.org/daily/biblical-topics/new-testament/december-25th-and-christmas/"
-    },
-    {
-      "category": "Science",
-      "title": "Simple amino acid supplement dramatically reduces Alzheimer’s damage in mice",
-      "source": "All Top News -- ScienceDaily",
-      "date": "Tue, 15 Dec 2026 05:38:55 EST",
-      "summary": "A naturally occurring amino acid that is inexpensive and widely available may hold unexpected promise in the fight against Alzheimer’s disease. Researchers from Kindai University discovered that oral administration of arginine reduced the accumulation of toxic amyloid proteins, a major hallmark of Alzheimer’s, in two animal models.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261214203101.htm"
-    },
-    {
-      "category": "AI",
-      "title": "AI use is accelerating. So is the gap between companies.",
-      "source": "OpenAI News",
-      "date": "Tue, 15 Dec 2026 06:00:00 GMT",
-      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
-      "url": "https://openai.com/index/enterprise-ai-in-2027"
-    },
-    {
-      "category": "Theology",
-      "title": "Best Christian Music of 2026",
-      "source": "The Gospel Coalition",
-      "date": "Tue, 15 Dec 2026 05:03:00 +0000",
-      "summary": "Brett McCracken shares his picks for the top human-made Christian music of 2026: best albums, EPs, and songs.",
-      "url": "https://www.thegospelcoalition.org/article/best-christian-music-2026/"
-    },
-    {
-      "category": "Theology",
-      "title": "Top Theology Stories of 2026 (with Melissa Kruger)",
-      "source": "The Gospel Coalition",
-      "date": "Tue, 15 Dec 2026 05:02:00 +0000",
-      "summary": "Melissa Kruger joins Collin Hansen for their annual discussion as they look back on the top theology stories of 2026.",
-      "url": "https://www.thegospelcoalition.org/podcasts/gospelbound/top-theology-stories-2026/"
-    },
-    {
-      "category": "Theology",
-      "title": "Why You Should Probably Get Married",
-      "source": "The Gospel Coalition",
-      "date": "Tue, 15 Dec 2026 05:00:00 +0000",
-      "summary": "In the wake of purity culture, Christians can adopt a perspective of singleness that’s more worldly than biblical.",
-      "url": "https://www.thegospelcoalition.org/article/why-probably-get-married/"
-    },
-    {
       "category": "History",
       "title": "Who Counts as a Valley Forge Soldier?",
       "source": "Journal of the American Revolution",
       "date": "Tue, 15 Dec 2026 03:00:10 +0000",
       "summary": "On May 30, 1778, Pvt. Elijah Fisher nearly drowned in the Schuylkill River near Valley Forge. A messmate had crossed for milk, and Fisher volunteered to fetch him in a canoe. When his setting pole slipped from a rock, he fell into the current. Swept downstream and almost unconscious, he eventually reached shore. His companions […]\nThe post Who Counts as a Valley Forge Soldier? appeared first on Journal of the American Revolution.",
       "url": "https://allthingsliberty.com/2026/12/who-counts-as-a-valley-forge-soldier/"
-    },
-    {
-      "category": "Science",
-      "title": "Chemistry textbooks may need rewriting after scientists challenge a century-old concept",
-      "source": "All Top News -- ScienceDaily",
-      "date": "Mon, 14 Dec 2026 21:53:57 EST",
-      "summary": "A fundamental concept taught in chemistry classrooms around the world for nearly a century may be flawed. Using modern computer modeling, an Australian–U.K. research team discovered that the traditional explanation of how electrons behave inside molecules, known as the inductive effect, fails to match current evidence in important cases. The researchers propose a simpler and more consistent explanation that could reshape how students learn chemistry and how scientists understand chemical reactions.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261214203256.htm"
     },
     {
       "category": "History",
@@ -251,28 +267,12 @@
       "url": "https://allthingsliberty.com/2026/12/not-your-founding-father/"
     },
     {
-      "category": "Biblical Studies",
-      "title": "Veiled Woman Statue Found on Paul’s Route",
-      "source": "Biblical Archaeology Society",
-      "date": "Mon, 14 Dec 2026 11:45:27 +0000",
-      "summary": "Turkey’s Ministry of Culture and Tourism announced the discovery of an intact life-sized Roman marble statue from the ancient city of Perga (near modern Antalya). […]\nThe post Veiled Woman Statue Found on Paul’s Route appeared first on Biblical Archaeology Society.",
-      "url": "https://www.biblicalarchaeology.org/daily/ancient-cultures/ancient-rome/veiled-woman-statue-found-on-pauls-route/"
-    },
-    {
       "category": "Theology",
       "title": "What Can an Ancient Pope Teach Us about Pastoral Ministry Today?",
       "source": "9Marks",
       "date": "Fri, 11 Dec 2026 21:45:58 +0000",
       "summary": "Pastoral ministry isn’t for every man, but for those men who are qualified and competent, it must be approached with fear and trembling. \nThe post What Can an Ancient Pope Teach Us about Pastoral Ministry Today? appeared first on 9Marks.",
       "url": "https://www.9marks.org/review/what-can-an-ancient-pope-teach-us-about-pastoral-ministry-today/?utm_source=rss&utm_medium=rss&utm_campaign=what-can-an-ancient-pope-teach-us-about-pastoral-ministry-today"
-    },
-    {
-      "category": "History",
-      "title": "“A Serious Address to the People of Pennsylvania:” Some Notes on Thomas Paine’s Constitutionalism",
-      "source": "Journal of the American Revolution",
-      "date": "Thu, 10 Dec 2026 10:00:08 +0000",
-      "summary": "In a letter to his wife Abigail, written before he even knew the identity of the author of the bombshell pamphlet “Common Sense,” John Adams charged that the mysterious author had “a better Hand at pulling down than building” governments. This characterization of Thomas Paine—as an avatar of Revolutionary destruction—is an estimation that has long […]\nThe post “A Serious Address to the People of Pennsylvania:” Some Notes on Thomas Paine’s Constitutionalism appeared first on Journal of the American Revolution.",
-      "url": "https://allthingsliberty.com/2026/12/a-serious-address-to-the-people-of-pennsylvania-some-notes-on-thomas-paines-constitutionalism/"
     },
     {
       "category": "Theology",
