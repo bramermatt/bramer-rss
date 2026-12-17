@@ -1,54 +1,222 @@
 {
-  "lastUpdated": "2026-12-17T01:59:29.830Z",
+  "lastUpdated": "2026-12-17T16:10:52.937Z",
   "articleCount": 39,
   "articles": [
     {
       "category": "Science",
-      "title": "How environmental concern has reshaped tourism research over three decades",
+      "title": "How couples can balance family traditions during the holidays while building a household of their own",
       "source": "Phys.org - latest science and technology news stories",
-      "date": "Wed, 16 Dec 2026 20:40:01 EST",
-      "summary": "When we book a hotel, choose a vacation destination or decide how to travel, environmental considerations can influence our decisions. We may look for accommodations that use renewable energy, avoid activities that harm natural ecosystems or choose businesses that support local communities. But how has environmental concern become such an important part of the debate surrounding tourism?",
-      "url": "https://phys.org/news/2026-12-environmental-reshaped-tourism-decades.html"
+      "date": "Thu, 17 Dec 2026 11:10:01 EST",
+      "summary": "The holidays are a time for meaningful celebrations, connection and joy. But for couples establishing their own households, they can also bring difficult decisions about where to spend the holidays, which family traditions to maintain and how to balance competing expectations.",
+      "url": "https://phys.org/news/2026-12-couples-family-traditions-holidays-household.html"
     },
     {
       "category": "Science",
-      "title": "Scientists reveal how Myo9b autoinhibition regulates RhoA activity and cell migration",
+      "title": "Growing hearts in heartless embryos: A potential new approach to addressing the donor organ shortage",
       "source": "Phys.org - latest science and technology news stories",
-      "date": "Wed, 16 Dec 2026 20:20:01 EST",
-      "summary": "A new study has revealed how the motor protein Myo9b restricts its own RhoA-inactivating activity. The C-terminal helical domain (HD) of one Myo9b molecule inserts into the catalytic pocket of a neighboring molecule to form an asymmetric dimer, which blocks RhoA from binding. This insertion creates a spatial blockade that prevents RhoA from binding and keeps Myo9b-RhoGAP in an autoinhibited state.",
-      "url": "https://phys.org/news/2026-12-scientists-reveal-myo9b-autoinhibition-rhoa.html"
-    },
-    {
-      "category": "AI",
-      "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
-      "source": "Hacker News: Front Page",
-      "date": "Thu, 17 Dec 2026 01:12:08 +0000",
-      "summary": "Article URL: https://www.pgbouncer.org/changelog.html#pgbouncer-126x\nComments URL: https://news.ycombinator.com/item?id=50928992\nPoints: 9\n# Comments: 0",
-      "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x"
+      "date": "Thu, 17 Dec 2026 11:00:07 EST",
+      "summary": "Heart transplantation is a lifesaving treatment for patients with end-stage heart failure, yet only about 10% of patients receive a transplant due to a shortage of donor organs. Among the alternative sources of donor hearts currently being explored are pig hearts, but a major limitation to this approach is the risk of immune rejection in human patients.",
+      "url": "https://phys.org/news/2026-12-hearts-heartless-embryos-potential-approach.html"
     },
     {
       "category": "Science",
-      "title": "Prison assaults and self-harm fall on wings run by specially trained and recruited officers",
+      "title": "Giant panda pee could contain secrets to support the species' conservation",
       "source": "Phys.org - latest science and technology news stories",
-      "date": "Wed, 16 Dec 2026 20:00:01 EST",
-      "summary": "Prisoners on wings run by teams of officers given special training were more than a third less likely to commit an assault and almost half as likely to self-harm, a major trial in two of England's most challenging prisons has found.",
-      "url": "https://phys.org/news/2026-12-prison-assaults-fall-wings-specially.html"
+      "date": "Thu, 17 Dec 2026 11:00:05 EST",
+      "summary": "Giant pandas are a flagship species for biodiversity conservation. They also have a low reproductive rate: Females typically reproduce only about once every other year in the wild, and they have a fertility window lasting only one to three days. Now, researchers publishing in the journal Cell Reports have uncovered a potentially promising, noninvasive way to study and monitor pandas' reproductive physiology via changes in the bacterial communities living in their urinary tracts, known as the urinary microbiome.",
+      "url": "https://phys.org/news/2026-12-giant-panda-pee-secrets-species.html"
     },
     {
       "category": "AI",
-      "title": "Linux privilege escalation on every kernel from v4.20",
+      "title": "New Mistral Model",
       "source": "Hacker News: Front Page",
-      "date": "Thu, 17 Dec 2026 00:04:32 +0000",
-      "summary": "Article URL: https://seclists.org/oss-sec/2026/q4/1214\nComments URL: https://news.ycombinator.com/item?id=50928210\nPoints: 77\n# Comments: 16",
-      "url": "https://seclists.org/oss-sec/2026/q4/1214"
+      "date": "Thu, 17 Dec 2026 15:30:01 +0000",
+      "summary": "Article URL: https://twitter.com/MistralAI/status/2133584867233268201\nComments URL: https://news.ycombinator.com/item?id=50937281\nPoints: 39\n# Comments: 4",
+      "url": "https://twitter.com/MistralAI/status/2133584867233268201"
     },
     {
       "category": "AI",
-      "title": "Canada's Bill C-22 has received royal assent",
+      "title": "USB Lidar",
       "source": "Hacker News: Front Page",
-      "date": "Wed, 16 Dec 2026 23:47:06 +0000",
-      "summary": "Article URL: https://www.parl.ca/legisinfo/en/bill/45-1/c-22\nComments URL: https://news.ycombinator.com/item?id=50928004\nPoints: 44\n# Comments: 7",
-      "url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-22"
+      "date": "Thu, 17 Dec 2026 15:17:25 +0000",
+      "summary": "Article URL: https://github.com/RemiFM/USB-LiDAR-VL53L9\nComments URL: https://news.ycombinator.com/item?id=50937027\nPoints: 9\n# Comments: 0",
+      "url": "https://github.com/RemiFM/USB-LiDAR-VL53L9"
+    },
+    {
+      "category": "AI",
+      "title": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
+      "source": "Hacker News: Front Page",
+      "date": "Thu, 17 Dec 2026 15:01:06 +0000",
+      "summary": "Article URL: https://opencode.ai/changelog/v2.6.0\nComments URL: https://news.ycombinator.com/item?id=50936753\nPoints: 153\n# Comments: 84",
+      "url": "https://opencode.ai/changelog/v2.6.0"
+    },
+    {
+      "category": "Science",
+      "title": " New robotic heart can mimics one of the most common and least understood forms of heart failure ",
+      "source": " Latest from Live Science ",
+      "date": "Thu, 17 Dec 2026 15:00:00 +0000",
+      "summary": "Scientists built a soft robotic heart that can mimic the stiffness seen in a mysterious form of heart failure, potentially giving researchers a new way of studying the disease and develop new treatments.",
+      "url": "https://www.livescience.com/health/heart-circulation/new-robotic-heart-can-mimics-one-of-the-most-common-and-least-understood-forms-of-heart-failure"
+    },
+    {
+      "category": "Space",
+      "title": " Satellites spot hidden wildfires in the Amazon | Space photo of the day for Dec. 17, 2026 ",
+      "source": " Latest from Space.com ",
+      "date": "Thu, 17 Dec 2026 15:00:00 +0000",
+      "summary": "Satellites hunting for secret wildfires in the Amazon have found unexpected burning across the rainforest.",
+      "url": "https://www.space.com/astronomy/earth/satellites-spot-hidden-wildfires-in-the-amazon-space-photo-of-the-day-for-dec-17-2026"
+    },
+    {
+      "category": "AI",
+      "title": "Hands-on with Microsoft’s faster, lighter, Rust-based Xbox PC app",
+      "source": "Ars Technica",
+      "date": "Thu, 17 Dec 2026 14:10:45 +0000",
+      "summary": "Microsoft’s Rust-based Xbox app cuts startup times by nearly 80 percent in our tests.",
+      "url": "https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/"
+    },
+    {
+      "category": "History",
+      "title": "Would He Do It Again? Thomas Jefferson on Aging",
+      "source": "Journal of the American Revolution",
+      "date": "Thu, 17 Dec 2026 13:01:50 +0000",
+      "summary": "Thomas Jefferson is really the Godfather of American philosophy. Responsible for such treatises as the Declaration of Independence, Notes on the State of Virginia, A Summary View of the Rights of British America, and the Virginia Statute for Religious Freedom, his writings have influenced generations of Americans. A protégé of the Enlightenment, inspired by the […]\nThe post Would He Do It Again? Thomas Jefferson on Aging appeared first on Journal of the American Revolution.",
+      "url": "https://allthingsliberty.com/2026/12/would-he-do-it-again-thomas-jefferson-on-aging/"
+    },
+    {
+      "category": "AI",
+      "title": "Science Corp. is making a \"living\" brain implant",
+      "source": "Ars Technica",
+      "date": "Thu, 17 Dec 2026 13:00:01 +0000",
+      "summary": "Company is working on device to treat Parkinson’s with living brain cells, electronic components.",
+      "url": "https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/"
+    },
+    {
+      "category": "Space",
+      "title": " ULA starts preparing Atlas V rocket for new Starliner mission to the ISS ",
+      "source": " Latest from Space.com ",
+      "date": "Thu, 17 Dec 2026 13:00:00 +0000",
+      "summary": "The wheels are in motion for the next mission of Boeing's Starliner astronaut taxi, which could launch as soon as January.",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/ula-starts-preparing-atlas-v-rocket-for-new-starliner-mission-to-the-iss"
+    },
+    {
+      "category": "Science",
+      "title": "Scientists discover a strange Arctic microbe that eats like an animal and captures carbon like a plant",
+      "source": "All Top News -- ScienceDaily",
+      "date": "Thu, 17 Dec 2026 07:15:25 EST",
+      "summary": "A newly identified Arctic bacterium appears to have an extraordinary survival strategy that combines characteristics of both plants and animals. Genetic evidence suggests it uses acetone to incorporate carbon dioxide into its metabolism while harvesting energy from sunlight. This unusual combination may help it thrive in nutrient-poor Arctic waters.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm"
+    },
+    {
+      "category": "AI",
+      "title": "ESA member states approve 1% of funding required for human spaceflight program",
+      "source": "Ars Technica",
+      "date": "Thu, 17 Dec 2026 12:15:24 +0000",
+      "summary": "The real decision on whether Europe will pursue its own human spaceflight program will come in 2028.",
+      "url": "https://arstechnica.com/space/2026/12/esa-member-states-approve-1-of-funding-required-for-human-spaceflight-program/"
+    },
+    {
+      "category": "Biblical Studies",
+      "title": "Did Jesus Exist? Searching for Evidence Beyond the Bible",
+      "source": "Biblical Archaeology Society",
+      "date": "Thu, 17 Dec 2026 12:00:55 +0000",
+      "summary": "Did Jesus of Nazareth, “the man Christ Jesus” (1 Timothy 2:5), really exist? What’s the evidence outside of the Bible? Classical and Jewish writings from the first several centuries C.E. give us a glimpse of the person who would become the central figure in Christianity mere decades after his crucifixion.\nThe post Did Jesus Exist? Searching for Evidence Beyond the Bible appeared first on Biblical Archaeology Society.",
+      "url": "https://www.biblicalarchaeology.org/daily/people-cultures-in-the-bible/jesus-historical-jesus/did-jesus-exist/"
+    },
+    {
+      "category": "Biblical Studies",
+      "title": "Where Was Jesus Born?",
+      "source": "Biblical Archaeology Society",
+      "date": "Thu, 17 Dec 2026 12:00:46 +0000",
+      "summary": "If Jesus was born in Bethlehem, why is he called a Nazorean and a Galilean throughout the New Testament? Philip J. King addresses this question in his Biblical Views column. \nThe post Where Was Jesus Born? appeared first on Biblical Archaeology Society.",
+      "url": "https://www.biblicalarchaeology.org/daily/people-cultures-in-the-bible/jesus-historical-jesus/where-was-jesus-born/"
+    },
+    {
+      "category": "Science",
+      "title": " NASA telescope discovers a record-breaking pair of black holes in the early universe ",
+      "source": " Latest from Live Science ",
+      "date": "Thu, 17 Dec 2026 12:00:00 +0000",
+      "summary": "Scientists using NASA's Chandra telescope discovered two black holes sitting just 570 light-years apart following a merger between their host galaxies.",
+      "url": "https://www.livescience.com/space/black-holes/nasa-telescope-discovers-a-record-breaking-pair-of-black-holes-in-the-early-universe"
+    },
+    {
+      "category": "Science",
+      "title": "Ancient “penis worms” hold genetic secrets from the dawn of animal life",
+      "source": "All Top News -- ScienceDaily",
+      "date": "Thu, 17 Dec 2026 06:43:09 EST",
+      "summary": "Ancient marine worms with remarkably well-preserved genomes are helping scientists uncover the secrets of animal evolution stretching back 540 million years. A surprising discovery hidden in their DNA challenges long-held beliefs about how genetic changes drive evolutionary innovation.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm"
+    },
+    {
+      "category": "Space",
+      "title": " This immersive star projector gets you closer to space — now 20% off in this Walmart deal just in time for the Holidays ",
+      "source": " Latest from Space.com ",
+      "date": "Thu, 17 Dec 2026 11:09:01 +0000",
+      "summary": "Ideal as a gift this festive season or even if you want to wow your party guests on New Years Eve, the Rosetta 3D Galaxy Star Projector is great for immersive space light shows and transporting you to another world.",
+      "url": "https://www.space.com/stargazing/skywatching-kit/this-immersive-star-projector-gets-you-closer-to-space-now-20-percent-off-in-this-walmart-deal"
+    },
+    {
+      "category": "Science",
+      "title": " Possible Viking ship buried beneath a Cuban beach could rewrite history ",
+      "source": " Latest from Live Science ",
+      "date": "Thu, 17 Dec 2026 11:00:00 +0000",
+      "summary": "Radiocarbon dates from fragments of a centuries-old shipwreck suggest the Norse reached Cuba long before Columbus did — but Cuba's fuel shortage has halted the search for more data.",
+      "url": "https://www.livescience.com/archaeology/vikings/possible-viking-ship-buried-beneath-a-cuban-beach-could-rewrite-history"
+    },
+    {
+      "category": "Science",
+      "title": "Astronomers accidentally discover the most chemically pristine galaxy ever seen",
+      "source": "All Top News -- ScienceDaily",
+      "date": "Thu, 17 Dec 2026 03:16:48 EST",
+      "summary": "Astronomers have stumbled upon an extraordinarily primitive galaxy containing almost nothing but hydrogen and helium from the Big Bang. The unexpected discovery could unlock the secrets of how the earliest stars formed and reshape our understanding of the young Universe.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm"
+    },
+    {
+      "category": "Space",
+      "title": "APOD: 2026 December 17 – Geminids Between Winter Walnut Trees",
+      "source": "NASA",
+      "date": "Thu, 17 Dec 2026 05:05:00 +0000",
+      "summary": "APOD Science APOD APOD: 2026 December 17 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Geminids Between Winter […]",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/"
+    },
+    {
+      "category": "Theology",
+      "title": "‘Dune: Part Three’ Looks Great but Doesn’t Know Where to Look",
+      "source": "The Gospel Coalition",
+      "date": "Thu, 17 Dec 2026 05:03:00 +0000",
+      "summary": "‘Dune: Part Three’ shows how you can look at compelling beauty and not really see much truth. Lots of wonders to take in, but little that lingers.",
+      "url": "https://www.thegospelcoalition.org/article/dune-part-three-christian-movie-review/"
+    },
+    {
+      "category": "Theology",
+      "title": "Introducing 2 New Fellows, Starting in 2027 with The Keller Center",
+      "source": "The Gospel Coalition",
+      "date": "Thu, 17 Dec 2026 05:02:00 +0000",
+      "summary": "Get to know a pastor and a scholar joining our fellows to help the church in its evangelism and formation through cultural apologetics.",
+      "url": "https://www.thegospelcoalition.org/article/new-fellows-2027/"
+    },
+    {
+      "category": "Space",
+      "title": "Terra’s Parting Shot",
+      "source": "NASA",
+      "date": "Thu, 17 Dec 2026 05:00:00 +0000",
+      "summary": "The NASA satellite imaged the Mississippi River Delta one last time, concluding nearly 27 years of observing Earth’s land, oceans, and atmosphere.",
+      "url": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/"
+    },
+    {
+      "category": "Theology",
+      "title": "Was Christmas Originally a Pagan Holiday? New Evidence from the 3rd Century",
+      "source": "The Gospel Coalition",
+      "date": "Thu, 17 Dec 2026 05:00:00 +0000",
+      "summary": "The traditional date of Christmas arose earlier than 274, before any pagan holidays were celebrated on December 25.",
+      "url": "https://www.thegospelcoalition.org/article/christmas-originally-pagan-evidence/"
+    },
+    {
+      "category": "AI",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "source": "OpenAI News",
+      "date": "Thu, 17 Dec 2026 00:00:00 GMT",
+      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "url": "https://openai.com/business/customer-stories/perfectted"
     },
     {
       "category": "Space",
@@ -59,94 +227,6 @@
       "url": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/"
     },
     {
-      "category": "Space",
-      "title": " 'Star Trek' head Alex Kurtzman to depart, as Skydance eyes HBO to develop new prestige Trek series ",
-      "source": " Latest from Space.com ",
-      "date": "Wed, 16 Dec 2026 23:00:00 +0000",
-      "summary": "\"His impact extends well beyond the vibrant worlds he’s helped build, to the countless writers, producers and directors he has championed and mentored along the way\"",
-      "url": "https://www.space.com/entertainment/space-movies-shows/star-trek-head-alex-kurtzman-to-depart-as-skydance-eyes-hbo-to-develop-new-prestige-trek-series"
-    },
-    {
-      "category": "Space",
-      "title": "NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!",
-      "source": "NASA",
-      "date": "Wed, 16 Dec 2026 21:08:26 +0000",
-      "summary": "Quick Summary: Click here for Roman’s FIRST IMAGES!! Extraordinary new views: With its expansive field of view, Roman’s new views are revealing the cosmos in breathtaking, never-before-seen panoramic detail. Pushing cosmic boundaries: The telescope’s first science-quality images showcase its power to unravel mysteries from dark energy to distant worlds. Checked out and ready: Roman has […]",
-      "url": "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/"
-    },
-    {
-      "category": "Space",
-      "title": " 'Rogue One' at 10: Why didn't Lucasfilm learn more lessons from the 'Star Wars' film that broke the mold? ",
-      "source": " Latest from Space.com ",
-      "date": "Wed, 16 Dec 2026 21:00:00 +0000",
-      "summary": "The 'how we stole the Death Star plans' movie may just be the boldest movie in the franchise's history.",
-      "url": "https://www.space.com/entertainment/space-movies-shows/rogue-one-at-10-why-didnt-lucasfilm-learn-more-lessons-from-the-star-wars-film-that-broke-the-mold"
-    },
-    {
-      "category": "Space",
-      "title": " On this day in space! Dec. 16, 1962: NASA launches Explorer 16 spacecraft to hunt micrometeoroids near Earth ",
-      "source": " Latest from Space.com ",
-      "date": "Wed, 16 Dec 2026 20:59:15 +0000",
-      "summary": "On Dec. 16, 1962, NASA launched the Explorer 16 spacecraft to study micrometeoroids near Earth. Here's why it mattered.",
-      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-16-2026"
-    },
-    {
-      "category": "Science",
-      "title": " 57,000-year-old cut marks on Neanderthal bones reflect something far more complex than cannibalism, study suggests ",
-      "source": " Latest from Live Science ",
-      "date": "Wed, 16 Dec 2026 19:50:39 +0000",
-      "summary": "A study of cut marks on Neanderthal and reindeer bones suggests our extinct cousins were probably not cannibals.",
-      "url": "https://www.livescience.com/archaeology/neanderthals/57-000-year-old-cut-marks-on-neanderthal-bones-reflect-something-far-more-complex-than-cannibalism-study-suggests"
-    },
-    {
-      "category": "AI",
-      "title": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
-      "source": "Ars Technica",
-      "date": "Wed, 16 Dec 2026 19:46:55 +0000",
-      "summary": "LG explains why its TV firmware mentions reviews-site \"RTINGS.\"",
-      "url": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/"
-    },
-    {
-      "category": "Space",
-      "title": "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
-      "source": "NASA",
-      "date": "Wed, 16 Dec 2026 18:53:01 +0000",
-      "summary": "Adapted from Fishwater Films’ The Spectrum of Life for NASA’s Earth Information Center, this short documentary features NASA’s BioSCape campaign. BioSCape is NASA’s first biodiversity airborne campaign in South Africa focused on local biodiversity, how NASA plays a role in conservation, and the potential of using remote sensing to measure and monitor ecosystems. To learn more about […]",
-      "url": "https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites/"
-    },
-    {
-      "category": "AI",
-      "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
-      "source": "Ars Technica",
-      "date": "Wed, 16 Dec 2026 18:47:34 +0000",
-      "summary": "US tech firms found Russian recruiters using their AI and social media tools.",
-      "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/"
-    },
-    {
-      "category": "AI",
-      "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
-      "source": "Ars Technica",
-      "date": "Wed, 16 Dec 2026 17:49:10 +0000",
-      "summary": "FTC gets Google to cave to parents’ demands on AI search in schools.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/"
-    },
-    {
-      "category": "Science",
-      "title": " NASA map shows unprecedented El Niño fueling California's record marine heat wave ",
-      "source": " Latest from Live Science ",
-      "date": "Wed, 16 Dec 2026 17:39:56 +0000",
-      "summary": "NASA's Earth Observatory has released a map of sea surface temperature anomalies off California, where the unprecedented El Niño is warming waters that were already in the grip of a marine heat wave and long-term ocean warming.",
-      "url": "https://www.livescience.com/planet-earth/climate-change/nasa-map-shows-unprecedented-el-nino-fueling-californias-record-marine-heat-wave"
-    },
-    {
-      "category": "Science",
-      "title": " Getting an IUD placed can be excruciating for some — new scientific reviews analyze which pain relief option actually works ",
-      "source": " Latest from Live Science ",
-      "date": "Wed, 16 Dec 2026 17:00:00 +0000",
-      "summary": "Many women experience intense pain during IUD insertion but receive few options for pain relief. A new review suggests that local anesthetics may be the most helpful.",
-      "url": "https://www.livescience.com/health/reproductive-health/getting-an-iud-placed-can-be-excruciating-for-some-new-scientific-reviews-analyze-which-pain-relief-option-actually-works"
-    },
-    {
       "category": "History",
       "title": "Worldwide Review: Invisible Lives: British Soldiers’ Wives in the American Revolution",
       "source": "Journal of the American Revolution",
@@ -155,60 +235,12 @@
       "url": "https://allthingsliberty.com/2026/12/worldwide-review-invisible-lives-british-soldiers-wives-in-the-american-revolution/"
     },
     {
-      "category": "Theology",
-      "title": "Why He Can’t Quit Sports Betting—and How to Help",
-      "source": "The Gospel Coalition",
-      "date": "Wed, 16 Dec 2026 13:30:18 +0000",
-      "summary": "Meet the young men who couldn’t stop sports gambling — and the campus pastors determined to rescue them.",
-      "url": "https://www.thegospelcoalition.org/article/quit-sports-betting-help/"
-    },
-    {
-      "category": "Science",
-      "title": "146,000-year-old discovery reveals the hidden genius of ancient humans",
-      "source": "All Top News -- ScienceDaily",
-      "date": "Wed, 16 Dec 2026 07:38:32 EST",
-      "summary": "Scientists have discovered that sophisticated stone tools in central China date back 146,000 years, revealing unexpectedly advanced technological abilities among ancient humans during a brutal ice age. The findings challenge long-held assumptions about early human innovation and suggest that difficult conditions may have sparked remarkable bursts of creativity.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm"
-    },
-    {
       "category": "Biblical Studies",
       "title": "Egyptian Campaign in Canaan Confirmed",
       "source": "Biblical Archaeology Society",
       "date": "Wed, 16 Dec 2026 11:45:38 +0000",
       "summary": "For more than a century, biblical scholars and Egyptologists have turned to a massive black granite slab known as the Merneptah Stele for the earliest […]\nThe post Egyptian Campaign in Canaan Confirmed appeared first on Biblical Archaeology Society.",
       "url": "https://www.biblicalarchaeology.org/daily/biblical-artifacts/inscriptions/egyptian-campaign-in-canaan-confirmed/"
-    },
-    {
-      "category": "Science",
-      "title": "Henry VIII’s trusted enforcer may have secretly saved a book he was meant to destroy",
-      "source": "All Top News -- ScienceDaily",
-      "date": "Wed, 16 Dec 2026 06:41:05 EST",
-      "summary": "Researchers have uncovered evidence that Sir John Gage, a powerful enforcer of Henry VIII’s religious reforms, secretly safeguarded a dangerous Catholic manuscript. The discovery of six missing pages reveals his conflicting loyalties and offers a fascinating glimpse into clandestine efforts to preserve religious knowledge during the Tudor era.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261215075924.htm"
-    },
-    {
-      "category": "Biblical Studies",
-      "title": "Cryptic Qumran Code Broken?",
-      "source": "Biblical Archaeology Society",
-      "date": "Wed, 16 Dec 2026 11:00:47 +0000",
-      "summary": "The Dead Sea Scrolls were written in a wide range of languages and scripts, including two scripts written in code, commonly known as Cryptic A […]\nThe post Cryptic Qumran Code Broken? appeared first on Biblical Archaeology Society.",
-      "url": "https://www.biblicalarchaeology.org/daily/ancient-cultures/ancient-israel/cryptic-qumran-code-broken/"
-    },
-    {
-      "category": "Theology",
-      "title": "Behold, Your King!",
-      "source": "The Gospel Coalition",
-      "date": "Wed, 16 Dec 2026 05:06:00 +0000",
-      "summary": "In this world, weakness will often look like strength, and strength like weakness.",
-      "url": "https://www.thegospelcoalition.org/article/behold-your-king/"
-    },
-    {
-      "category": "Theology",
-      "title": "When the Right Decision Is the Hard Decision (with David Iglesias)",
-      "source": "The Gospel Coalition",
-      "date": "Wed, 16 Dec 2026 05:04:19 +0000",
-      "summary": "Navy JAG officer, U.S. attorney, Wheaton professor: David Iglesias tells what happened when he refused to bring cases the evidence didn’t support, and he explains how trusting God’s purposes carried him through a very public firing.",
-      "url": "https://www.thegospelcoalition.org/podcasts/your-corner-of-the-world/right-decision-hard/"
     },
     {
       "category": "AI",
@@ -227,44 +259,12 @@
       "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews"
     },
     {
-      "category": "AI",
-      "title": "Dynamic Weird Machine Programming",
-      "source": "OpenAI News",
-      "date": "Tue, 15 Dec 2026 18:00:00 GMT",
-      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming"
-    },
-    {
-      "category": "Science",
-      "title": "A scorpion the size of a coffee table roamed Earth before trees existed",
-      "source": "All Top News -- ScienceDaily",
-      "date": "Tue, 15 Dec 2026 07:52:46 EST",
-      "summary": "Scientists have confirmed that a meter-long prehistoric predator was the largest scorpion ever known to exist, solving a fossil mystery that lasted more than 150 years. The enormous creature lived 415 million years ago, before trees had even evolved. Fossil evidence suggests it may have moved between water and land. Its remarkable size challenges long-standing assumptions about what allowed prehistoric creatures to become giants.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm"
-    },
-    {
-      "category": "Biblical Studies",
-      "title": "Does the Merneptah Stele Contain the First Mention of Israel?",
-      "source": "Biblical Archaeology Society",
-      "date": "Tue, 15 Dec 2026 12:00:51 +0000",
-      "summary": "Does this fragmentary hieroglyphic inscription contain the first mention of Israel? According to a recently published article by Manfred Görg, Peter van der Veen and Christoffer Theis, the name-ring on the right may indeed read “Israel,” and they date it almost 200 years earlier than the reference to Israel on the Merneptah Stele.\nThe post Does the Merneptah Stele Contain the First Mention of Israel? appeared first on Biblical Archaeology Society.",
-      "url": "https://www.biblicalarchaeology.org/daily/ancient-cultures/ancient-israel/does-the-merneptah-stele-contain-the-first-mention-of-israel/"
-    },
-    {
       "category": "History",
       "title": "Who Counts as a Valley Forge Soldier?",
       "source": "Journal of the American Revolution",
       "date": "Tue, 15 Dec 2026 03:00:10 +0000",
       "summary": "On May 30, 1778, Pvt. Elijah Fisher nearly drowned in the Schuylkill River near Valley Forge. A messmate had crossed for milk, and Fisher volunteered to fetch him in a canoe. When his setting pole slipped from a rock, he fell into the current. Swept downstream and almost unconscious, he eventually reached shore. His companions […]\nThe post Who Counts as a Valley Forge Soldier? appeared first on Journal of the American Revolution.",
       "url": "https://allthingsliberty.com/2026/12/who-counts-as-a-valley-forge-soldier/"
-    },
-    {
-      "category": "History",
-      "title": "Not Your Founding Father",
-      "source": "Journal of the American Revolution",
-      "date": "Mon, 14 Dec 2026 14:33:27 +0000",
-      "summary": "BOOK REVIEW: Not Your Founding Father: How a Nonbinary Minister Became America’s Most Radical Revolutionary by Nina Sankovitch (New York, NY: Simon & Schuster, 2026) $30.00 hardcover Adams. Jefferson. Madison. Franklin. Washington. Hamilton. Jay. Friend. Wait . . . What? “Friend”? The list of the Founders is well known and established by many Americans. Surely […]\nThe post Not Your Founding Father appeared first on Journal of the American Revolution.",
-      "url": "https://allthingsliberty.com/2026/12/not-your-founding-father/"
     },
     {
       "category": "Theology",
