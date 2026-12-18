@@ -1,78 +1,166 @@
 {
-  "lastUpdated": "2026-12-17T16:10:52.937Z",
+  "lastUpdated": "2026-12-18T01:07:15.209Z",
   "articleCount": 39,
   "articles": [
     {
       "category": "Science",
-      "title": "How couples can balance family traditions during the holidays while building a household of their own",
+      "title": "How does trust arise? Modeling social decisions with limited data",
       "source": "Phys.org - latest science and technology news stories",
-      "date": "Thu, 17 Dec 2026 11:10:01 EST",
-      "summary": "The holidays are a time for meaningful celebrations, connection and joy. But for couples establishing their own households, they can also bring difficult decisions about where to spend the holidays, which family traditions to maintain and how to balance competing expectations.",
-      "url": "https://phys.org/news/2026-12-couples-family-traditions-holidays-household.html"
+      "date": "Thu, 17 Dec 2026 20:00:06 EST",
+      "summary": "Social decisions—such as whether and to what extent we trust someone—are shaped by complex processes. However, measuring these realistically is difficult, and the data collected often capture only a small fraction of them.",
+      "url": "https://phys.org/news/2026-12-social-decisions-limited.html"
     },
     {
       "category": "Science",
-      "title": "Growing hearts in heartless embryos: A potential new approach to addressing the donor organ shortage",
+      "title": "Cruelty toward wild animals exposes power struggles and political motives",
       "source": "Phys.org - latest science and technology news stories",
-      "date": "Thu, 17 Dec 2026 11:00:07 EST",
-      "summary": "Heart transplantation is a lifesaving treatment for patients with end-stage heart failure, yet only about 10% of patients receive a transplant due to a shortage of donor organs. Among the alternative sources of donor hearts currently being explored are pig hearts, but a major limitation to this approach is the risk of immune rejection in human patients.",
-      "url": "https://phys.org/news/2026-12-hearts-heartless-embryos-potential-approach.html"
+      "date": "Thu, 17 Dec 2026 20:00:04 EST",
+      "summary": "The horrific details of an investigation into the torture and killing of dozens of black bears in North Carolina—along with the disruption of a bear-poaching ring in the state—are the latest in a long line of incidents demonstrating the expansive nature of violence against predatory animals.",
+      "url": "https://phys.org/news/2026-12-cruelty-wild-animals-exposes-power.html"
     },
     {
       "category": "Science",
-      "title": "Giant panda pee could contain secrets to support the species' conservation",
+      "title": "'Exomoons' thought to orbit planets beyond the solar system could be places to look for alien life",
       "source": "Phys.org - latest science and technology news stories",
-      "date": "Thu, 17 Dec 2026 11:00:05 EST",
-      "summary": "Giant pandas are a flagship species for biodiversity conservation. They also have a low reproductive rate: Females typically reproduce only about once every other year in the wild, and they have a fertility window lasting only one to three days. Now, researchers publishing in the journal Cell Reports have uncovered a potentially promising, noninvasive way to study and monitor pandas' reproductive physiology via changes in the bacterial communities living in their urinary tracts, known as the urinary microbiome.",
-      "url": "https://phys.org/news/2026-12-giant-panda-pee-secrets-species.html"
+      "date": "Thu, 17 Dec 2026 19:40:06 EST",
+      "summary": "In December 2026, astronomers claimed the detection of three exomoons—moons orbiting a distant exoplanet. The findings are published in The Astrophysical Journal Letters. If confirmed, this finding would show that moons orbiting planets are not limited to our solar system.",
+      "url": "https://phys.org/news/2026-12-exomoons-thought-orbit-planets-solar.html"
     },
     {
       "category": "AI",
-      "title": "New Mistral Model",
+      "title": "Mathocalypse Tracker",
       "source": "Hacker News: Front Page",
-      "date": "Thu, 17 Dec 2026 15:30:01 +0000",
-      "summary": "Article URL: https://twitter.com/MistralAI/status/2133584867233268201\nComments URL: https://news.ycombinator.com/item?id=50937281\nPoints: 39\n# Comments: 4",
-      "url": "https://twitter.com/MistralAI/status/2133584867233268201"
+      "date": "Fri, 18 Dec 2026 00:33:39 +0000",
+      "summary": "Article URL: https://defensesindepth.bio/mathocalypse-tracker/\nComments URL: https://news.ycombinator.com/item?id=50945279\nPoints: 14\n# Comments: 1",
+      "url": "https://defensesindepth.bio/mathocalypse-tracker/"
     },
     {
       "category": "AI",
-      "title": "USB Lidar",
+      "title": "0prompt – Automated red-teaming, prompt injection, for LLM endpoints",
       "source": "Hacker News: Front Page",
-      "date": "Thu, 17 Dec 2026 15:17:25 +0000",
-      "summary": "Article URL: https://github.com/RemiFM/USB-LiDAR-VL53L9\nComments URL: https://news.ycombinator.com/item?id=50937027\nPoints: 9\n# Comments: 0",
-      "url": "https://github.com/RemiFM/USB-LiDAR-VL53L9"
-    },
-    {
-      "category": "AI",
-      "title": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
-      "source": "Hacker News: Front Page",
-      "date": "Thu, 17 Dec 2026 15:01:06 +0000",
-      "summary": "Article URL: https://opencode.ai/changelog/v2.6.0\nComments URL: https://news.ycombinator.com/item?id=50936753\nPoints: 153\n# Comments: 84",
-      "url": "https://opencode.ai/changelog/v2.6.0"
-    },
-    {
-      "category": "Science",
-      "title": " New robotic heart can mimics one of the most common and least understood forms of heart failure ",
-      "source": " Latest from Live Science ",
-      "date": "Thu, 17 Dec 2026 15:00:00 +0000",
-      "summary": "Scientists built a soft robotic heart that can mimic the stiffness seen in a mysterious form of heart failure, potentially giving researchers a new way of studying the disease and develop new treatments.",
-      "url": "https://www.livescience.com/health/heart-circulation/new-robotic-heart-can-mimics-one-of-the-most-common-and-least-understood-forms-of-heart-failure"
+      "date": "Fri, 18 Dec 2026 00:26:19 +0000",
+      "summary": "Article URL: https://github.com/12123124/0prompt\nComments URL: https://news.ycombinator.com/item?id=50945211\nPoints: 4\n# Comments: 1",
+      "url": "https://github.com/12123124/0prompt"
     },
     {
       "category": "Space",
-      "title": " Satellites spot hidden wildfires in the Amazon | Space photo of the day for Dec. 17, 2026 ",
+      "title": " NASA targeting Jan. 19 for bounceback launch of Boeing's Starliner astronaut taxi ",
       "source": " Latest from Space.com ",
-      "date": "Thu, 17 Dec 2026 15:00:00 +0000",
-      "summary": "Satellites hunting for secret wildfires in the Amazon have found unexpected burning across the rainforest.",
-      "url": "https://www.space.com/astronomy/earth/satellites-spot-hidden-wildfires-in-the-amazon-space-photo-of-the-day-for-dec-17-2026"
+      "date": "Fri, 18 Dec 2026 00:04:09 +0000",
+      "summary": "NASA announced today (Dec. 17) that it's targeting Jan. 19 for the next launch of Boeing's Starliner spacecraft, which will kick off an uncrewed mission to the International Space Station.",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/nasa-targeting-jan-19-for-bounceback-launch-of-boeings-starliner-astronaut-taxi"
+    },
+    {
+      "category": "Space",
+      "title": "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
+      "source": "NASA",
+      "date": "Thu, 17 Dec 2026 23:11:51 +0000",
+      "summary": "During a fireside chat, NASA will share the vision to support the agency’s Moon Base and Artemis Programs at 10:30 a.m. EST on Monday, Dec. 21, live from the agency’s Johnson Space Center in Houston. As NASA prepares to send Artemis astronauts to live and work on the Moon Base, humanity’s first permanent lunar outpost, […]",
+      "url": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/"
     },
     {
       "category": "AI",
-      "title": "Hands-on with Microsoft’s faster, lighter, Rust-based Xbox PC app",
+      "title": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
+      "source": "Hacker News: Front Page",
+      "date": "Thu, 17 Dec 2026 22:46:15 +0000",
+      "summary": "Article URL: https://github.com/FedNazar/KittenRed\nComments URL: https://news.ycombinator.com/item?id=50944081\nPoints: 33\n# Comments: 7",
+      "url": "https://github.com/FedNazar/KittenRed"
+    },
+    {
+      "category": "Theology",
+      "title": "What Has Changed in My Fifteen Years of Sermon Prep",
+      "source": "9Marks",
+      "date": "Thu, 17 Dec 2026 22:14:03 +0000",
+      "summary": "Abstract: C. W. Faulkner shares about various aspects of his sermon preparation that have changed over his fifteen years of preaching. Faulkner notes that much of what he has learned, all the way from his commentary work to his sermon writing and application, has come over time as he has learned to apply preaching advice as […]\nThe post What Has Changed in My Fifteen Years of Sermon Prep appeared first on 9Marks.",
+      "url": "https://www.9marks.org/article/what-has-changed-in-my-fifteen-years-of-sermon-prep/?utm_source=rss&utm_medium=rss&utm_campaign=what-has-changed-in-my-fifteen-years-of-sermon-prep"
+    },
+    {
+      "category": "Space",
+      "title": "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles",
+      "source": "NASA",
+      "date": "Thu, 17 Dec 2026 22:05:52 +0000",
+      "summary": "Written by Lucy Lim, Planetary Scientist at NASA’s Goddard Space Flight Center Earth planning date: Friday, Dec. 11, 2026 This week we had to say goodbye to one of Curiosity’s longtime data relay partners, the Mars Odyssey orbiter. Odyssey had its own very productive 25-year science mission, of course, so it had been much more […]",
+      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles/"
+    },
+    {
+      "category": "Space",
+      "title": " On this day in space! Dec. 17, 2012: NASA's twin GRAIL spacecraft crash into the moon after running out of fuel ",
+      "source": " Latest from Space.com ",
+      "date": "Thu, 17 Dec 2026 21:57:09 +0000",
+      "summary": "On Dec. 17, 2012, NASA's twin GRAIL spacecraft crashed into the moon after running out of fuel. Here's why it mattered.",
+      "url": "https://www.space.com/space-exploration/on-this-day-in-space-dec-17-2012-nasas-twin-grail-spacecraft-crash-into-the-moon-after-running-out-of-fuel"
+    },
+    {
+      "category": "AI",
+      "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
       "source": "Ars Technica",
-      "date": "Thu, 17 Dec 2026 14:10:45 +0000",
-      "summary": "Microsoft’s Rust-based Xbox app cuts startup times by nearly 80 percent in our tests.",
-      "url": "https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/"
+      "date": "Thu, 17 Dec 2026 21:45:45 +0000",
+      "summary": "OpenAI canceled plans to unveil the gadget this year.",
+      "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/"
+    },
+    {
+      "category": "Science",
+      "title": " Astronomer searches for true source of biblical 'Star of Bethlehem' in study of 1.5 billion orbits ",
+      "source": " Latest from Live Science ",
+      "date": "Thu, 17 Dec 2026 21:11:41 +0000",
+      "summary": "Simulations of more than 1.5 billion orbits and an analysis of ancient Greek texts suggest the biblical guiding star never moved across the first-century sky.",
+      "url": "https://www.livescience.com/space/biblical-star-of-bethlehem-couldnt-have-been-a-real-object-physicist-claims-but-not-everyone-is-convinced"
+    },
+    {
+      "category": "Space",
+      "title": " 'Dune: Part 3' wraps up Denis Villeneuve's trilogy, but it was nearly directed by another famous filmmaker ",
+      "source": " Latest from Space.com ",
+      "date": "Thu, 17 Dec 2026 21:00:00 +0000",
+      "summary": "Before Denis Villeneuve brought a certain je ne sais quoi to Dune, Mark Wahlberg's BFF was gearing up to bring Arrakis to life.",
+      "url": "https://www.space.com/entertainment/space-movies-shows/dune-part-3-wraps-up-denis-villeneuves-trilogy-but-it-was-nearly-directed-by-another-famous-filmmaker"
+    },
+    {
+      "category": "AI",
+      "title": "Celebrate the holidays with this nanoscale Christmas tree",
+      "source": "Ars Technica",
+      "date": "Thu, 17 Dec 2026 20:51:14 +0000",
+      "summary": "The microstructure consists of 39 carbon atoms arranged in a Christmas tree shape.",
+      "url": "https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/"
+    },
+    {
+      "category": "Science",
+      "title": " 7,000-year-old skull reveals man was beaten and scalped in Stone Age Germany ",
+      "source": " Latest from Live Science ",
+      "date": "Thu, 17 Dec 2026 20:40:31 +0000",
+      "summary": "A 7,000-year-old skull with evidence of scalping is giving archaeologists new information about violence in Stone Age Europe.",
+      "url": "https://www.livescience.com/archaeology/7-000-year-old-skull-reveals-man-was-beaten-and-scalped-in-stone-age-germany"
+    },
+    {
+      "category": "AI",
+      "title": "Apple and Micron announce $8.5 billion deal for American-made memory",
+      "source": "Ars Technica",
+      "date": "Thu, 17 Dec 2026 19:51:27 +0000",
+      "summary": "Memory production for Apple's in-house modems is expected to begin in 2028.",
+      "url": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/"
+    },
+    {
+      "category": "Science",
+      "title": " Humans settled in Arabia more than 100,000 years ago, stone tools suggest — but a climatic shift doomed them to fail ",
+      "source": " Latest from Live Science ",
+      "date": "Thu, 17 Dec 2026 19:00:00 +0000",
+      "summary": "Early human migrations out of Africa failed because the climate dramatically worsened, turning the Arabian Peninsula into an arid landscape, a new study finds.",
+      "url": "https://www.livescience.com/archaeology/human-evolution/humans-settled-in-arabia-more-than-100-000-years-ago-stone-tools-suggest-but-a-climatic-shift-doomed-them-to-fail"
+    },
+    {
+      "category": "Space",
+      "title": "Northern Coalsack Nebula",
+      "source": "NASA",
+      "date": "Thu, 17 Dec 2026 17:13:58 +0000",
+      "summary": "This new image from the NASA/ESA Hubble Space Telescope, released Dec. 15, 2026, features a rarely seen site of star formation. First identified in images from Hubble, this dark and dusty scene is in the constellation Cygnus (The Swan) and is inhabited by two remarkable concentrations of gas and dust above and to the right of […]",
+      "url": "https://www.nasa.gov/image-article/northern-coalsack-nebula/"
+    },
+    {
+      "category": "AI",
+      "title": "Global post-election report",
+      "source": "OpenAI News",
+      "date": "Thu, 17 Dec 2026 17:00:00 GMT",
+      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "url": "https://openai.com/index/global-post-election-report"
     },
     {
       "category": "History",
@@ -83,36 +171,12 @@
       "url": "https://allthingsliberty.com/2026/12/would-he-do-it-again-thomas-jefferson-on-aging/"
     },
     {
-      "category": "AI",
-      "title": "Science Corp. is making a \"living\" brain implant",
-      "source": "Ars Technica",
-      "date": "Thu, 17 Dec 2026 13:00:01 +0000",
-      "summary": "Company is working on device to treat Parkinson’s with living brain cells, electronic components.",
-      "url": "https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/"
-    },
-    {
-      "category": "Space",
-      "title": " ULA starts preparing Atlas V rocket for new Starliner mission to the ISS ",
-      "source": " Latest from Space.com ",
-      "date": "Thu, 17 Dec 2026 13:00:00 +0000",
-      "summary": "The wheels are in motion for the next mission of Boeing's Starliner astronaut taxi, which could launch as soon as January.",
-      "url": "https://www.space.com/space-exploration/launches-spacecraft/ula-starts-preparing-atlas-v-rocket-for-new-starliner-mission-to-the-iss"
-    },
-    {
       "category": "Science",
       "title": "Scientists discover a strange Arctic microbe that eats like an animal and captures carbon like a plant",
       "source": "All Top News -- ScienceDaily",
       "date": "Thu, 17 Dec 2026 07:15:25 EST",
       "summary": "A newly identified Arctic bacterium appears to have an extraordinary survival strategy that combines characteristics of both plants and animals. Genetic evidence suggests it uses acetone to incorporate carbon dioxide into its metabolism while harvesting energy from sunlight. This unusual combination may help it thrive in nutrient-poor Arctic waters.",
       "url": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm"
-    },
-    {
-      "category": "AI",
-      "title": "ESA member states approve 1% of funding required for human spaceflight program",
-      "source": "Ars Technica",
-      "date": "Thu, 17 Dec 2026 12:15:24 +0000",
-      "summary": "The real decision on whether Europe will pursue its own human spaceflight program will come in 2028.",
-      "url": "https://arstechnica.com/space/2026/12/esa-member-states-approve-1-of-funding-required-for-human-spaceflight-program/"
     },
     {
       "category": "Biblical Studies",
@@ -132,35 +196,11 @@
     },
     {
       "category": "Science",
-      "title": " NASA telescope discovers a record-breaking pair of black holes in the early universe ",
-      "source": " Latest from Live Science ",
-      "date": "Thu, 17 Dec 2026 12:00:00 +0000",
-      "summary": "Scientists using NASA's Chandra telescope discovered two black holes sitting just 570 light-years apart following a merger between their host galaxies.",
-      "url": "https://www.livescience.com/space/black-holes/nasa-telescope-discovers-a-record-breaking-pair-of-black-holes-in-the-early-universe"
-    },
-    {
-      "category": "Science",
       "title": "Ancient “penis worms” hold genetic secrets from the dawn of animal life",
       "source": "All Top News -- ScienceDaily",
       "date": "Thu, 17 Dec 2026 06:43:09 EST",
       "summary": "Ancient marine worms with remarkably well-preserved genomes are helping scientists uncover the secrets of animal evolution stretching back 540 million years. A surprising discovery hidden in their DNA challenges long-held beliefs about how genetic changes drive evolutionary innovation.",
       "url": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm"
-    },
-    {
-      "category": "Space",
-      "title": " This immersive star projector gets you closer to space — now 20% off in this Walmart deal just in time for the Holidays ",
-      "source": " Latest from Space.com ",
-      "date": "Thu, 17 Dec 2026 11:09:01 +0000",
-      "summary": "Ideal as a gift this festive season or even if you want to wow your party guests on New Years Eve, the Rosetta 3D Galaxy Star Projector is great for immersive space light shows and transporting you to another world.",
-      "url": "https://www.space.com/stargazing/skywatching-kit/this-immersive-star-projector-gets-you-closer-to-space-now-20-percent-off-in-this-walmart-deal"
-    },
-    {
-      "category": "Science",
-      "title": " Possible Viking ship buried beneath a Cuban beach could rewrite history ",
-      "source": " Latest from Live Science ",
-      "date": "Thu, 17 Dec 2026 11:00:00 +0000",
-      "summary": "Radiocarbon dates from fragments of a centuries-old shipwreck suggest the Norse reached Cuba long before Columbus did — but Cuba's fuel shortage has halted the search for more data.",
-      "url": "https://www.livescience.com/archaeology/vikings/possible-viking-ship-buried-beneath-a-cuban-beach-could-rewrite-history"
     },
     {
       "category": "Science",
@@ -169,14 +209,6 @@
       "date": "Thu, 17 Dec 2026 03:16:48 EST",
       "summary": "Astronomers have stumbled upon an extraordinarily primitive galaxy containing almost nothing but hydrogen and helium from the Big Bang. The unexpected discovery could unlock the secrets of how the earliest stars formed and reshape our understanding of the young Universe.",
       "url": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm"
-    },
-    {
-      "category": "Space",
-      "title": "APOD: 2026 December 17 – Geminids Between Winter Walnut Trees",
-      "source": "NASA",
-      "date": "Thu, 17 Dec 2026 05:05:00 +0000",
-      "summary": "APOD Science APOD APOD: 2026 December 17 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Geminids Between Winter […]",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/"
     },
     {
       "category": "Theology",
@@ -195,14 +227,6 @@
       "url": "https://www.thegospelcoalition.org/article/new-fellows-2027/"
     },
     {
-      "category": "Space",
-      "title": "Terra’s Parting Shot",
-      "source": "NASA",
-      "date": "Thu, 17 Dec 2026 05:00:00 +0000",
-      "summary": "The NASA satellite imaged the Mississippi River Delta one last time, concluding nearly 27 years of observing Earth’s land, oceans, and atmosphere.",
-      "url": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/"
-    },
-    {
       "category": "Theology",
       "title": "Was Christmas Originally a Pagan Holiday? New Evidence from the 3rd Century",
       "source": "The Gospel Coalition",
@@ -217,14 +241,6 @@
       "date": "Thu, 17 Dec 2026 00:00:00 GMT",
       "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
       "url": "https://openai.com/business/customer-stories/perfectted"
-    },
-    {
-      "category": "Space",
-      "title": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
-      "source": "NASA",
-      "date": "Wed, 16 Dec 2026 23:03:19 +0000",
-      "summary": "Written by Margaret Deahn, Ph.D. candidate at Purdue University Dec. 7, 2026 In August of 2024, NASA’s Mars 2020 Perseverance rover began traversing the Jezero crater rim. But before the rover could begin its climb, the team needed a context map to help them identify targets of interest for investigation by the rover. About one […]",
-      "url": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/"
     },
     {
       "category": "History",
@@ -251,14 +267,6 @@
       "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
     },
     {
-      "category": "AI",
-      "title": "How Brex is testing Daybreak to speed up security reviews",
-      "source": "OpenAI News",
-      "date": "Wed, 16 Dec 2026 00:00:00 GMT",
-      "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
-      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews"
-    },
-    {
       "category": "History",
       "title": "Who Counts as a Valley Forge Soldier?",
       "source": "Journal of the American Revolution",
@@ -281,14 +289,6 @@
       "date": "Wed, 09 Dec 2026 05:50:55 +0000",
       "summary": "The Good Shepherd finds as much pleasure in the wandering sheep’s 77th return into his gate as the newborn’s first entrance.\nThe post Rejoicing in Saving Sheep Gone Astray appeared first on 9Marks.",
       "url": "https://www.9marks.org/article/rejoicing-in-saving-sheep-gone-astray/?utm_source=rss&utm_medium=rss&utm_campaign=rejoicing-in-saving-sheep-gone-astray"
-    },
-    {
-      "category": "Theology",
-      "title": "More than Procedural Manuals: Principles for Effective Administration",
-      "source": "9Marks",
-      "date": "Mon, 07 Dec 2026 19:40:58 +0000",
-      "summary": "Effective administration aims for faithfulness in light of eternity.\nThe post More than Procedural Manuals: Principles for Effective Administration appeared first on 9Marks.",
-      "url": "https://www.9marks.org/article/more-than-procedural-manuals-principles-for-effective-administration/?utm_source=rss&utm_medium=rss&utm_campaign=more-than-procedural-manuals-principles-for-effective-administration"
     },
     {
       "category": "History",
