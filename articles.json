@@ -1,94 +1,150 @@
 {
-  "lastUpdated": "2026-12-18T01:07:15.209Z",
-  "articleCount": 39,
+  "lastUpdated": "2026-12-18T16:00:27.334Z",
+  "articleCount": 36,
   "articles": [
     {
-      "category": "Science",
-      "title": "How does trust arise? Modeling social decisions with limited data",
-      "source": "Phys.org - latest science and technology news stories",
-      "date": "Thu, 17 Dec 2026 20:00:06 EST",
-      "summary": "Social decisions—such as whether and to what extent we trust someone—are shaped by complex processes. However, measuring these realistically is difficult, and the data collected often capture only a small fraction of them.",
-      "url": "https://phys.org/news/2026-12-social-decisions-limited.html"
-    },
-    {
-      "category": "Science",
-      "title": "Cruelty toward wild animals exposes power struggles and political motives",
-      "source": "Phys.org - latest science and technology news stories",
-      "date": "Thu, 17 Dec 2026 20:00:04 EST",
-      "summary": "The horrific details of an investigation into the torture and killing of dozens of black bears in North Carolina—along with the disruption of a bear-poaching ring in the state—are the latest in a long line of incidents demonstrating the expansive nature of violence against predatory animals.",
-      "url": "https://phys.org/news/2026-12-cruelty-wild-animals-exposes-power.html"
-    },
-    {
-      "category": "Science",
-      "title": "'Exomoons' thought to orbit planets beyond the solar system could be places to look for alien life",
-      "source": "Phys.org - latest science and technology news stories",
-      "date": "Thu, 17 Dec 2026 19:40:06 EST",
-      "summary": "In December 2026, astronomers claimed the detection of three exomoons—moons orbiting a distant exoplanet. The findings are published in The Astrophysical Journal Letters. If confirmed, this finding would show that moons orbiting planets are not limited to our solar system.",
-      "url": "https://phys.org/news/2026-12-exomoons-thought-orbit-planets-solar.html"
-    },
-    {
       "category": "AI",
-      "title": "Mathocalypse Tracker",
-      "source": "Hacker News: Front Page",
-      "date": "Fri, 18 Dec 2026 00:33:39 +0000",
-      "summary": "Article URL: https://defensesindepth.bio/mathocalypse-tracker/\nComments URL: https://news.ycombinator.com/item?id=50945279\nPoints: 14\n# Comments: 1",
-      "url": "https://defensesindepth.bio/mathocalypse-tracker/"
-    },
-    {
-      "category": "AI",
-      "title": "0prompt – Automated red-teaming, prompt injection, for LLM endpoints",
-      "source": "Hacker News: Front Page",
-      "date": "Fri, 18 Dec 2026 00:26:19 +0000",
-      "summary": "Article URL: https://github.com/12123124/0prompt\nComments URL: https://news.ycombinator.com/item?id=50945211\nPoints: 4\n# Comments: 1",
-      "url": "https://github.com/12123124/0prompt"
+      "title": "Smartphones have been two-handed devices for years—wide foldables make it official",
+      "source": "Ars Technica",
+      "date": "Fri, 18 Dec 2026 15:47:52 +0000",
+      "summary": "Is one-handed use obsolete?",
+      "url": "https://arstechnica.com/gadgets/2026/12/smartphones-have-been-two-handed-devices-for-years-wide-foldables-make-it-official/"
     },
     {
       "category": "Space",
-      "title": " NASA targeting Jan. 19 for bounceback launch of Boeing's Starliner astronaut taxi ",
-      "source": " Latest from Space.com ",
-      "date": "Fri, 18 Dec 2026 00:04:09 +0000",
-      "summary": "NASA announced today (Dec. 17) that it's targeting Jan. 19 for the next launch of Boeing's Starliner spacecraft, which will kick off an uncrewed mission to the International Space Station.",
-      "url": "https://www.space.com/space-exploration/launches-spacecraft/nasa-targeting-jan-19-for-bounceback-launch-of-boeings-starliner-astronaut-taxi"
-    },
-    {
-      "category": "Space",
-      "title": "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
+      "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts ",
       "source": "NASA",
-      "date": "Thu, 17 Dec 2026 23:11:51 +0000",
-      "summary": "During a fireside chat, NASA will share the vision to support the agency’s Moon Base and Artemis Programs at 10:30 a.m. EST on Monday, Dec. 21, live from the agency’s Johnson Space Center in Houston. As NASA prepares to send Artemis astronauts to live and work on the Moon Base, humanity’s first permanent lunar outpost, […]",
-      "url": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/"
+      "date": "Fri, 18 Dec 2026 15:42:24 +0000",
+      "summary": "NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects with the potential to lead to breakthroughs ranging from radiation-protection therapy for astronauts on deep space missions to hopping robots that could explore one of Saturn’s moons.  The multi-phase program funds early-stage ideas that could transform future NASA missions […]",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/"
+    },
+    {
+      "category": "Science",
+      "title": "Physics explains how breast tumors develop over years",
+      "source": "Phys.org - latest science and technology news stories",
+      "date": "Fri, 18 Dec 2026 10:40:06 EST",
+      "summary": "An international research team led by Leipzig University has modeled for the first time how invasive breast tumors develop over many years and how this development relates to patients' prognosis. Drawing on histological data from over 2,000 breast cancer patients, the researchers used physical models to explain how active cancer cells interact with passive connective tissue and how this interplay gives rise to the characteristic structures of invasive breast cancer over the course of several years.",
+      "url": "https://phys.org/news/2026-12-physics-breast-tumors-years.html"
+    },
+    {
+      "category": "Science",
+      "title": "The influence of Arctic waves on winter weather",
+      "source": "Phys.org - latest science and technology news stories",
+      "date": "Fri, 18 Dec 2026 10:40:04 EST",
+      "summary": "The polar vortex is a vast wind system that forms every winter in the stratosphere above the Arctic. Its strong winds influence how gravity waves propagate through the atmosphere. Conversely, the waves can alter the strength and stability of the polar vortex. These interactions are as yet poorly understood and are therefore difficult to represent in weather and climate models.",
+      "url": "https://phys.org/news/2026-12-arctic-winter-weather.html"
+    },
+    {
+      "category": "Space",
+      "title": "Venus Atmosphere and Cloud Particle Sample Return for Astrobiology",
+      "source": "NASA",
+      "date": "Fri, 18 Dec 2026 15:27:54 +0000",
+      "summary": "Christopher CarrGeorgia Tech Research Corporation Background and Motivation Venus is a natural laboratory for chemistry we can study nowhere else, with direct relevance to astrobiology and exoplanets. Its clouds are dominated by concentrated sulfuric acid, a solvent that may be more common than liquid water around Sun-like stars, yet no other Solar System environment is […]",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/"
+    },
+    {
+      "category": "Space",
+      "title": "The Ribbon: Structure Free Sail for Solar Polar Observation",
+      "source": "NASA",
+      "date": "Fri, 18 Dec 2026 15:26:35 +0000",
+      "summary": "Gyula GreschikTentGuild Engineering Co The diffractive ribbon sail concept which breaks free from the engineering constraints of all other sail paradigms is advanced on two major fronts, and hardware engineering progress towards its application is also made. On the first front of concept advancement, the key questions remaining after Phase I (in which a practical […]",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/the-ribbon-structure-free-sail-for-solar-polar-observation-2/"
+    },
+    {
+      "category": "Science",
+      "title": "Educational chatbots linked to lower cognitive scores in teens",
+      "source": "Phys.org - latest science and technology news stories",
+      "date": "Fri, 18 Dec 2026 10:20:06 EST",
+      "summary": "\"Use it or lose it\" is a phrase often used in the context of exercising or building strong muscles. While the brain isn't a muscle, the same idea can be applied to it, as working the neurons is a great way to keep them firing and in good health. The increasing use of chatbots for everyday tasks that would otherwise be solely brain-powered has experts worried about potential cognitive decline, especially among children in their formative years, when memory, language and reasoning skills are still developing.",
+      "url": "https://phys.org/news/2026-12-chatbots-linked-cognitive-scores-teens.html"
+    },
+    {
+      "category": "Space",
+      "title": " Our favorite last-minute Christmas gifts for space fans 2026 ",
+      "source": " Latest from Space.com ",
+      "date": "Fri, 18 Dec 2026 15:00:00 +0000",
+      "summary": "With so many new telescopes, star projectors, Lego sets, streaming deals and other space merch released this year, here's our favorite picks from 2026 that you can still get as gifts in time for Christmas",
+      "url": "https://www.space.com/entertainment/space-movies-shows/our-favorite-last-minute-christmas-gifts-for-space-fans-2026"
+    },
+    {
+      "category": "Space",
+      "title": " Super Heavy rolls through KSC ahead of 1st Starship Florida launch | Space photo of the day for Dec. 18, 2026 ",
+      "source": " Latest from Space.com ",
+      "date": "Fri, 18 Dec 2026 15:00:00 +0000",
+      "summary": "SpaceX is gearing up for its first-ever Starship liftoff from Florida, and the megarocket's Super Heavy booster has made its way  to the launch site.",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/super-heavy-rolls-through-ksc-ahead-of-1st-starship-florida-launch-space-photo-of-the-day-for-dec-18-2026"
+    },
+    {
+      "category": "Space",
+      "title": " Incoming coronal mass ejection could spark northern lights across parts of the US this weekend — here's when to look ",
+      "source": " Latest from Space.com ",
+      "date": "Fri, 18 Dec 2026 14:00:02 +0000",
+      "summary": "A slow-moving coronal mass ejection (CME) could trigger minor geomagnetic storm conditions on Dec. 20-21, potentially bringing northern lights as far south as northern Michigan and Maine.",
+      "url": "https://www.space.com/stargazing/auroras/incoming-coronal-mass-ejection-could-spark-northern-lights-across-parts-of-the-us-this-weekend-heres-when-to-look"
     },
     {
       "category": "AI",
-      "title": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
-      "source": "Hacker News: Front Page",
-      "date": "Thu, 17 Dec 2026 22:46:15 +0000",
-      "summary": "Article URL: https://github.com/FedNazar/KittenRed\nComments URL: https://news.ycombinator.com/item?id=50944081\nPoints: 33\n# Comments: 7",
-      "url": "https://github.com/FedNazar/KittenRed"
+      "title": "Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?",
+      "source": "Ars Technica",
+      "date": "Fri, 18 Dec 2026 12:00:01 +0000",
+      "summary": "\"Could there be a spot that could do that without putting the population at risk?\"",
+      "url": "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/"
+    },
+    {
+      "category": "Biblical Studies",
+      "title": "More Monumental Jerusalem Waterworks Discovered",
+      "source": "Biblical Archaeology Society",
+      "date": "Fri, 18 Dec 2026 11:45:07 +0000",
+      "summary": "Archaeologists working in the Givati Parking Lot in the City of David excavations have uncovered a large underground channel that carried rainwater along Jerusalem’s Central […]\nThe post More Monumental Jerusalem Waterworks Discovered appeared first on Biblical Archaeology Society.",
+      "url": "https://www.biblicalarchaeology.org/daily/ancient-cultures/ancient-israel/more-monumental-jerusalem-waterworks-discovered/"
+    },
+    {
+      "category": "Biblical Studies",
+      "title": "O Little Town of Bethlehem?",
+      "source": "Biblical Archaeology Society",
+      "date": "Fri, 18 Dec 2026 11:00:56 +0000",
+      "summary": "In December of every year, carolers around the world gather and sing Phillips Brooks’s treasured lyrics to “O Little Town of Bethlehem.” In the popular […]\nThe post O Little Town of Bethlehem? appeared first on Biblical Archaeology Society.",
+      "url": "https://www.biblicalarchaeology.org/daily/biblical-sites-places/o-little-town-of-bethlehem/"
+    },
+    {
+      "category": "Science",
+      "title": " Watch out, this bird can spit acid up to 10 feet! ",
+      "source": " Latest from Live Science ",
+      "date": "Fri, 18 Dec 2026 11:00:00 +0000",
+      "summary": "Meet the turkey vulture, a large scavenger that lives in shrublands, forests and deserts from Canada to South America.",
+      "url": "https://www.livescience.com/animals/birds/turkey-vulture-watch-out-this-bird-can-spit-acid-up-to-10-feet"
+    },
+    {
+      "category": "Theology",
+      "title": "Jesus the Son of God, the Son of Mary",
+      "source": "The Gospel Coalition",
+      "date": "Fri, 18 Dec 2026 05:04:00 +0000",
+      "summary": "John Piper underscores the importance of a secure and unshakable understanding of God’s Word.",
+      "url": "https://www.thegospelcoalition.org/podcasts/tgc-podcast/jesus-son-god-mary/"
+    },
+    {
+      "category": "Theology",
+      "title": "Your Ordinary Life Matters to God",
+      "source": "The Gospel Coalition",
+      "date": "Fri, 18 Dec 2026 05:02:00 +0000",
+      "summary": "‘Everyday Discipleship‘ encourages ordinary Christians to live all of life for Christ, because Jesus cares about far more than Sunday mornings.",
+      "url": "https://www.thegospelcoalition.org/reviews/everyday-discipleship/"
+    },
+    {
+      "category": "Theology",
+      "title": "A Baptist Boarding School Educated Jensen Huang. It Also Gave My Family the Gospel.",
+      "source": "The Gospel Coalition",
+      "date": "Fri, 18 Dec 2026 05:00:00 +0000",
+      "summary": "Jensen Huang may be Oneida Baptist Institute’s most famous former student. But the school’s basketball coach has left an eternal legacy.",
+      "url": "https://www.thegospelcoalition.org/article/baptist-boarding-school-jensen-huang-gospel/"
     },
     {
       "category": "Theology",
       "title": "What Has Changed in My Fifteen Years of Sermon Prep",
       "source": "9Marks",
       "date": "Thu, 17 Dec 2026 22:14:03 +0000",
-      "summary": "Abstract: C. W. Faulkner shares about various aspects of his sermon preparation that have changed over his fifteen years of preaching. Faulkner notes that much of what he has learned, all the way from his commentary work to his sermon writing and application, has come over time as he has learned to apply preaching advice as […]\nThe post What Has Changed in My Fifteen Years of Sermon Prep appeared first on 9Marks.",
+      "summary": "Too many pages passed under glazed-over eyes before I really grasped this truth: most of what interests commentators isn’t that helpful to me or my church.\nThe post What Has Changed in My Fifteen Years of Sermon Prep appeared first on 9Marks.",
       "url": "https://www.9marks.org/article/what-has-changed-in-my-fifteen-years-of-sermon-prep/?utm_source=rss&utm_medium=rss&utm_campaign=what-has-changed-in-my-fifteen-years-of-sermon-prep"
-    },
-    {
-      "category": "Space",
-      "title": "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles",
-      "source": "NASA",
-      "date": "Thu, 17 Dec 2026 22:05:52 +0000",
-      "summary": "Written by Lucy Lim, Planetary Scientist at NASA’s Goddard Space Flight Center Earth planning date: Friday, Dec. 11, 2026 This week we had to say goodbye to one of Curiosity’s longtime data relay partners, the Mars Odyssey orbiter. Odyssey had its own very productive 25-year science mission, of course, so it had been much more […]",
-      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles/"
-    },
-    {
-      "category": "Space",
-      "title": " On this day in space! Dec. 17, 2012: NASA's twin GRAIL spacecraft crash into the moon after running out of fuel ",
-      "source": " Latest from Space.com ",
-      "date": "Thu, 17 Dec 2026 21:57:09 +0000",
-      "summary": "On Dec. 17, 2012, NASA's twin GRAIL spacecraft crashed into the moon after running out of fuel. Here's why it mattered.",
-      "url": "https://www.space.com/space-exploration/on-this-day-in-space-dec-17-2012-nasas-twin-grail-spacecraft-crash-into-the-moon-after-running-out-of-fuel"
     },
     {
       "category": "AI",
@@ -107,52 +163,12 @@
       "url": "https://www.livescience.com/space/biblical-star-of-bethlehem-couldnt-have-been-a-real-object-physicist-claims-but-not-everyone-is-convinced"
     },
     {
-      "category": "Space",
-      "title": " 'Dune: Part 3' wraps up Denis Villeneuve's trilogy, but it was nearly directed by another famous filmmaker ",
-      "source": " Latest from Space.com ",
-      "date": "Thu, 17 Dec 2026 21:00:00 +0000",
-      "summary": "Before Denis Villeneuve brought a certain je ne sais quoi to Dune, Mark Wahlberg's BFF was gearing up to bring Arrakis to life.",
-      "url": "https://www.space.com/entertainment/space-movies-shows/dune-part-3-wraps-up-denis-villeneuves-trilogy-but-it-was-nearly-directed-by-another-famous-filmmaker"
-    },
-    {
-      "category": "AI",
-      "title": "Celebrate the holidays with this nanoscale Christmas tree",
-      "source": "Ars Technica",
-      "date": "Thu, 17 Dec 2026 20:51:14 +0000",
-      "summary": "The microstructure consists of 39 carbon atoms arranged in a Christmas tree shape.",
-      "url": "https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/"
-    },
-    {
       "category": "Science",
       "title": " 7,000-year-old skull reveals man was beaten and scalped in Stone Age Germany ",
       "source": " Latest from Live Science ",
       "date": "Thu, 17 Dec 2026 20:40:31 +0000",
       "summary": "A 7,000-year-old skull with evidence of scalping is giving archaeologists new information about violence in Stone Age Europe.",
       "url": "https://www.livescience.com/archaeology/7-000-year-old-skull-reveals-man-was-beaten-and-scalped-in-stone-age-germany"
-    },
-    {
-      "category": "AI",
-      "title": "Apple and Micron announce $8.5 billion deal for American-made memory",
-      "source": "Ars Technica",
-      "date": "Thu, 17 Dec 2026 19:51:27 +0000",
-      "summary": "Memory production for Apple's in-house modems is expected to begin in 2028.",
-      "url": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/"
-    },
-    {
-      "category": "Science",
-      "title": " Humans settled in Arabia more than 100,000 years ago, stone tools suggest — but a climatic shift doomed them to fail ",
-      "source": " Latest from Live Science ",
-      "date": "Thu, 17 Dec 2026 19:00:00 +0000",
-      "summary": "Early human migrations out of Africa failed because the climate dramatically worsened, turning the Arabian Peninsula into an arid landscape, a new study finds.",
-      "url": "https://www.livescience.com/archaeology/human-evolution/humans-settled-in-arabia-more-than-100-000-years-ago-stone-tools-suggest-but-a-climatic-shift-doomed-them-to-fail"
-    },
-    {
-      "category": "Space",
-      "title": "Northern Coalsack Nebula",
-      "source": "NASA",
-      "date": "Thu, 17 Dec 2026 17:13:58 +0000",
-      "summary": "This new image from the NASA/ESA Hubble Space Telescope, released Dec. 15, 2026, features a rarely seen site of star formation. First identified in images from Hubble, this dark and dusty scene is in the constellation Cygnus (The Swan) and is inhabited by two remarkable concentrations of gas and dust above and to the right of […]",
-      "url": "https://www.nasa.gov/image-article/northern-coalsack-nebula/"
     },
     {
       "category": "AI",
@@ -187,14 +203,6 @@
       "url": "https://www.biblicalarchaeology.org/daily/people-cultures-in-the-bible/jesus-historical-jesus/did-jesus-exist/"
     },
     {
-      "category": "Biblical Studies",
-      "title": "Where Was Jesus Born?",
-      "source": "Biblical Archaeology Society",
-      "date": "Thu, 17 Dec 2026 12:00:46 +0000",
-      "summary": "If Jesus was born in Bethlehem, why is he called a Nazorean and a Galilean throughout the New Testament? Philip J. King addresses this question in his Biblical Views column. \nThe post Where Was Jesus Born? appeared first on Biblical Archaeology Society.",
-      "url": "https://www.biblicalarchaeology.org/daily/people-cultures-in-the-bible/jesus-historical-jesus/where-was-jesus-born/"
-    },
-    {
       "category": "Science",
       "title": "Ancient “penis worms” hold genetic secrets from the dawn of animal life",
       "source": "All Top News -- ScienceDaily",
@@ -211,30 +219,6 @@
       "url": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm"
     },
     {
-      "category": "Theology",
-      "title": "‘Dune: Part Three’ Looks Great but Doesn’t Know Where to Look",
-      "source": "The Gospel Coalition",
-      "date": "Thu, 17 Dec 2026 05:03:00 +0000",
-      "summary": "‘Dune: Part Three’ shows how you can look at compelling beauty and not really see much truth. Lots of wonders to take in, but little that lingers.",
-      "url": "https://www.thegospelcoalition.org/article/dune-part-three-christian-movie-review/"
-    },
-    {
-      "category": "Theology",
-      "title": "Introducing 2 New Fellows, Starting in 2027 with The Keller Center",
-      "source": "The Gospel Coalition",
-      "date": "Thu, 17 Dec 2026 05:02:00 +0000",
-      "summary": "Get to know a pastor and a scholar joining our fellows to help the church in its evangelism and formation through cultural apologetics.",
-      "url": "https://www.thegospelcoalition.org/article/new-fellows-2027/"
-    },
-    {
-      "category": "Theology",
-      "title": "Was Christmas Originally a Pagan Holiday? New Evidence from the 3rd Century",
-      "source": "The Gospel Coalition",
-      "date": "Thu, 17 Dec 2026 05:00:00 +0000",
-      "summary": "The traditional date of Christmas arose earlier than 274, before any pagan holidays were celebrated on December 25.",
-      "url": "https://www.thegospelcoalition.org/article/christmas-originally-pagan-evidence/"
-    },
-    {
       "category": "AI",
       "title": "PerfectTed is making AI everyone’s advantage",
       "source": "OpenAI News",
@@ -249,14 +233,6 @@
       "date": "Wed, 16 Dec 2026 15:21:37 +0000",
       "summary": "In today’s (December 16) issue of the Wall Street Journal, Invisible Lives: British Soldiers’ Wives in the American Revolution by Don N.Hagist, managing editor of the Journal of the American Revolution, was reviewed. Based on years of detailed primary source research, Don’s book is the first in-depth history of the many thousands of women who […]\nThe post Worldwide Review: Invisible Lives: British Soldiers’ Wives in the American Revolution appeared first on Journal of the American Revolution.",
       "url": "https://allthingsliberty.com/2026/12/worldwide-review-invisible-lives-british-soldiers-wives-in-the-american-revolution/"
-    },
-    {
-      "category": "Biblical Studies",
-      "title": "Egyptian Campaign in Canaan Confirmed",
-      "source": "Biblical Archaeology Society",
-      "date": "Wed, 16 Dec 2026 11:45:38 +0000",
-      "summary": "For more than a century, biblical scholars and Egyptologists have turned to a massive black granite slab known as the Merneptah Stele for the earliest […]\nThe post Egyptian Campaign in Canaan Confirmed appeared first on Biblical Archaeology Society.",
-      "url": "https://www.biblicalarchaeology.org/daily/biblical-artifacts/inscriptions/egyptian-campaign-in-canaan-confirmed/"
     },
     {
       "category": "AI",
