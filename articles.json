@@ -1,94 +1,150 @@
 {
-  "lastUpdated": "2026-12-18T16:00:27.334Z",
-  "articleCount": 36,
+  "lastUpdated": "2026-12-18T20:25:24.648Z",
+  "articleCount": 39,
   "articles": [
     {
-      "category": "AI",
-      "title": "Smartphones have been two-handed devices for years—wide foldables make it official",
-      "source": "Ars Technica",
-      "date": "Fri, 18 Dec 2026 15:47:52 +0000",
-      "summary": "Is one-handed use obsolete?",
-      "url": "https://arstechnica.com/gadgets/2026/12/smartphones-have-been-two-handed-devices-for-years-wide-foldables-make-it-official/"
-    },
-    {
-      "category": "Space",
-      "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts ",
-      "source": "NASA",
-      "date": "Fri, 18 Dec 2026 15:42:24 +0000",
-      "summary": "NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects with the potential to lead to breakthroughs ranging from radiation-protection therapy for astronauts on deep space missions to hopping robots that could explore one of Saturn’s moons.  The multi-phase program funds early-stage ideas that could transform future NASA missions […]",
-      "url": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/"
+      "category": "Science",
+      "title": "AI companion uses digital art to ease loneliness in older adults",
+      "source": "Phys.org - latest science and technology news stories",
+      "date": "Fri, 18 Dec 2026 15:20:08 EST",
+      "summary": "Researchers have developed an immersive digital companion system designed to address loneliness among older people by combining artificial intelligence, physiological monitoring and interactive digital art. Details are provided in the International Journal of Information and Communication Technology.",
+      "url": "https://phys.org/news/2026-12-ai-companion-digital-art-ease.html"
     },
     {
       "category": "Science",
-      "title": "Physics explains how breast tumors develop over years",
+      "title": "Reading hidden polarization patterns with quantum light",
       "source": "Phys.org - latest science and technology news stories",
-      "date": "Fri, 18 Dec 2026 10:40:06 EST",
-      "summary": "An international research team led by Leipzig University has modeled for the first time how invasive breast tumors develop over many years and how this development relates to patients' prognosis. Drawing on histological data from over 2,000 breast cancer patients, the researchers used physical models to explain how active cancer cells interact with passive connective tissue and how this interplay gives rise to the characteristic structures of invasive breast cancer over the course of several years.",
-      "url": "https://phys.org/news/2026-12-physics-breast-tumors-years.html"
+      "date": "Fri, 18 Dec 2026 15:20:01 EST",
+      "summary": "Besides brightness and color, light has a polarization, the direction in which its electric field oscillates. In so-called vector beams, this polarization changes from point to point across the beam and forms patterns such as spokes or swirls. Such beams can be focused more tightly than ordinary light and interact with matter in tailored ways. This makes them useful for lithography, microscopy, optical trapping and laser material processing, as well as for quantum technologies, where they can carry (quantum) information.",
+      "url": "https://phys.org/news/2026-12-hidden-polarization-patterns-quantum.html"
     },
     {
       "category": "Science",
-      "title": "The influence of Arctic waves on winter weather",
+      "title": "Artificial cells learn to release their own products as droplets without rupturing",
       "source": "Phys.org - latest science and technology news stories",
-      "date": "Fri, 18 Dec 2026 10:40:04 EST",
-      "summary": "The polar vortex is a vast wind system that forms every winter in the stratosphere above the Arctic. Its strong winds influence how gravity waves propagate through the atmosphere. Conversely, the waves can alter the strength and stability of the polar vortex. These interactions are as yet poorly understood and are therefore difficult to represent in weather and climate models.",
-      "url": "https://phys.org/news/2026-12-arctic-winter-weather.html"
-    },
-    {
-      "category": "Space",
-      "title": "Venus Atmosphere and Cloud Particle Sample Return for Astrobiology",
-      "source": "NASA",
-      "date": "Fri, 18 Dec 2026 15:27:54 +0000",
-      "summary": "Christopher CarrGeorgia Tech Research Corporation Background and Motivation Venus is a natural laboratory for chemistry we can study nowhere else, with direct relevance to astrobiology and exoplanets. Its clouds are dominated by concentrated sulfuric acid, a solvent that may be more common than liquid water around Sun-like stars, yet no other Solar System environment is […]",
-      "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/"
-    },
-    {
-      "category": "Space",
-      "title": "The Ribbon: Structure Free Sail for Solar Polar Observation",
-      "source": "NASA",
-      "date": "Fri, 18 Dec 2026 15:26:35 +0000",
-      "summary": "Gyula GreschikTentGuild Engineering Co The diffractive ribbon sail concept which breaks free from the engineering constraints of all other sail paradigms is advanced on two major fronts, and hardware engineering progress towards its application is also made. On the first front of concept advancement, the key questions remaining after Phase I (in which a practical […]",
-      "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/the-ribbon-structure-free-sail-for-solar-polar-observation-2/"
-    },
-    {
-      "category": "Science",
-      "title": "Educational chatbots linked to lower cognitive scores in teens",
-      "source": "Phys.org - latest science and technology news stories",
-      "date": "Fri, 18 Dec 2026 10:20:06 EST",
-      "summary": "\"Use it or lose it\" is a phrase often used in the context of exercising or building strong muscles. While the brain isn't a muscle, the same idea can be applied to it, as working the neurons is a great way to keep them firing and in good health. The increasing use of chatbots for everyday tasks that would otherwise be solely brain-powered has experts worried about potential cognitive decline, especially among children in their formative years, when memory, language and reasoning skills are still developing.",
-      "url": "https://phys.org/news/2026-12-chatbots-linked-cognitive-scores-teens.html"
-    },
-    {
-      "category": "Space",
-      "title": " Our favorite last-minute Christmas gifts for space fans 2026 ",
-      "source": " Latest from Space.com ",
-      "date": "Fri, 18 Dec 2026 15:00:00 +0000",
-      "summary": "With so many new telescopes, star projectors, Lego sets, streaming deals and other space merch released this year, here's our favorite picks from 2026 that you can still get as gifts in time for Christmas",
-      "url": "https://www.space.com/entertainment/space-movies-shows/our-favorite-last-minute-christmas-gifts-for-space-fans-2026"
-    },
-    {
-      "category": "Space",
-      "title": " Super Heavy rolls through KSC ahead of 1st Starship Florida launch | Space photo of the day for Dec. 18, 2026 ",
-      "source": " Latest from Space.com ",
-      "date": "Fri, 18 Dec 2026 15:00:00 +0000",
-      "summary": "SpaceX is gearing up for its first-ever Starship liftoff from Florida, and the megarocket's Super Heavy booster has made its way  to the launch site.",
-      "url": "https://www.space.com/space-exploration/launches-spacecraft/super-heavy-rolls-through-ksc-ahead-of-1st-starship-florida-launch-space-photo-of-the-day-for-dec-18-2026"
-    },
-    {
-      "category": "Space",
-      "title": " Incoming coronal mass ejection could spark northern lights across parts of the US this weekend — here's when to look ",
-      "source": " Latest from Space.com ",
-      "date": "Fri, 18 Dec 2026 14:00:02 +0000",
-      "summary": "A slow-moving coronal mass ejection (CME) could trigger minor geomagnetic storm conditions on Dec. 20-21, potentially bringing northern lights as far south as northern Michigan and Maine.",
-      "url": "https://www.space.com/stargazing/auroras/incoming-coronal-mass-ejection-could-spark-northern-lights-across-parts-of-the-us-this-weekend-heres-when-to-look"
+      "date": "Fri, 18 Dec 2026 15:00:08 EST",
+      "summary": "Living cells continuously manufacture, package and release molecules such as proteins and nucleic acids. To accomplish this, they rely on highly complex molecular machinery that transports cargo across cellular membranes. Recreating such functions in artificial cells has long been a major challenge. Until now, synthetic systems either remained closed reaction vessels or required membrane rupture or elaborate biological fusion mechanisms to release their contents.",
+      "url": "https://phys.org/news/2026-12-artificial-cells-products-droplets-rupturing.html"
     },
     {
       "category": "AI",
-      "title": "Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?",
+      "title": "Foxfire is the key to this wooden necklace's green glow",
       "source": "Ars Technica",
-      "date": "Fri, 18 Dec 2026 12:00:01 +0000",
-      "summary": "\"Could there be a spot that could do that without putting the population at risk?\"",
-      "url": "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/"
+      "date": "Fri, 18 Dec 2026 19:40:03 +0000",
+      "summary": "Fungi feed on decaying wood and generate chemical reactions that emit a green glow.",
+      "url": "https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/"
+    },
+    {
+      "category": "Space",
+      "title": "NASA Takes Quantum Communications to Skies",
+      "source": "NASA",
+      "date": "Fri, 18 Dec 2026 19:22:10 +0000",
+      "summary": "In a first for U.S. researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a future of secure, quantum communications. This research, recently conducted at NASA’s Glenn Research Center in Cleveland, marks an initial step toward incorporating existing airborne systems into nationwide quantum […]",
+      "url": "https://www.nasa.gov/aeronautics/quantum-communications-first/"
+    },
+    {
+      "category": "Science",
+      "title": " Forests may be adapting to rising levels of CO2 in the atmosphere — and that's a good thing ",
+      "source": " Latest from Live Science ",
+      "date": "Fri, 18 Dec 2026 19:00:00 +0000",
+      "summary": "New research shows that trees around the globe have dialed up photosynthesis in reaction to rising atmospheric carbon dioxide levels, but it's unclear how long they can keep thriving.",
+      "url": "https://www.livescience.com/planet-earth/plants/forests-may-be-adapting-to-rising-levels-of-co2-in-the-atmosphere-and-thats-a-good-thing"
+    },
+    {
+      "category": "Space",
+      "title": " The Star of Bethlehem may not have been a star at all  — or any other cosmic object ",
+      "source": " Latest from Space.com ",
+      "date": "Fri, 18 Dec 2026 19:00:00 +0000",
+      "summary": "The Christmas Star in the story of the nativity may not have been a star at all. A new study suggests its movements weren't consistent with those of a natural celestial object.",
+      "url": "https://www.space.com/astronomy/stars/the-star-of-bethlehem-may-not-have-been-a-star-at-all-or-any-other-cosmic-object"
+    },
+    {
+      "category": "Space",
+      "title": " The James Webb Space Telescope is finally leading astronomers to the universe's first stars ",
+      "source": " Latest from Space.com ",
+      "date": "Fri, 18 Dec 2026 19:00:00 +0000",
+      "summary": "The James Webb Space Telescope has observed a \"pristine\" galaxy unspoiled by heavy elements, leading scientists closer to the first stars born just 100 million years after the Big Bang.",
+      "url": "https://www.space.com/astronomy/james-webb-space-telescope/the-james-webb-space-telescope-is-finally-leading-astronomers-to-the-universes-first-stars"
+    },
+    {
+      "category": "AI",
+      "title": "M 7.1 – East of Hokkaido, Japan",
+      "source": "Hacker News: Front Page",
+      "date": "Fri, 18 Dec 2026 18:48:12 +0000",
+      "summary": "Article URL: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive\nComments URL: https://news.ycombinator.com/item?id=50955630\nPoints: 93\n# Comments: 19",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive"
+    },
+    {
+      "category": "AI",
+      "title": "Dozens of ICE critics may be unmasked as judge declines to block data demands",
+      "source": "Ars Technica",
+      "date": "Fri, 18 Dec 2026 18:41:54 +0000",
+      "summary": "DHS will get names of anonymous ICE critics but can’t look until a judge okays it.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-block-data-demands/"
+    },
+    {
+      "category": "Science",
+      "title": " Get your favorite Live Science stories on the go with our new app ",
+      "source": " Latest from Live Science ",
+      "date": "Fri, 18 Dec 2026 18:22:53 +0000",
+      "summary": "The Live Science app is free to download, so give it a try now!",
+      "url": "https://www.livescience.com/technology/get-your-favorite-live-science-stories-on-the-go-with-our-new-app"
+    },
+    {
+      "category": "AI",
+      "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
+      "source": "Hacker News: Front Page",
+      "date": "Fri, 18 Dec 2026 18:20:59 +0000",
+      "summary": "Article URL: https://therecord.media/british-tax-agency-hacked-and-never-told-victims\nComments URL: https://news.ycombinator.com/item?id=50955223\nPoints: 117\n# Comments: 20",
+      "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims"
+    },
+    {
+      "category": "AI",
+      "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
+      "source": "Hacker News: Front Page",
+      "date": "Fri, 18 Dec 2026 18:16:57 +0000",
+      "summary": "Article URL: https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc\nComments URL: https://news.ycombinator.com/item?id=50955160\nPoints: 50\n# Comments: 21",
+      "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc"
+    },
+    {
+      "category": "Space",
+      "title": " A precursor to the building blocks of life has turned up in the atmosphere of Saturn's moon Titan ",
+      "source": " Latest from Space.com ",
+      "date": "Fri, 18 Dec 2026 18:00:00 +0000",
+      "summary": "Saturn's largest moon Titan is the only moon in the solar system known to have an atmosphere, and ALMA has found some chemistry essential to life going on there.",
+      "url": "https://www.space.com/astronomy/saturn/a-precursor-to-the-building-blocks-of-life-has-turned-up-in-the-atmosphere-of-saturns-moon-titan"
+    },
+    {
+      "category": "AI",
+      "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
+      "source": "Ars Technica",
+      "date": "Fri, 18 Dec 2026 17:59:32 +0000",
+      "summary": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.",
+      "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/"
+    },
+    {
+      "category": "Space",
+      "title": "Space Station Festivities",
+      "source": "NASA",
+      "date": "Fri, 18 Dec 2026 17:10:13 +0000",
+      "summary": "NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive holiday portrait aboard the International Space Station’s Unity module on Dec. 14, 2026. Image credit: NASA",
+      "url": "https://www.nasa.gov/image-article/space-station-festivities/"
+    },
+    {
+      "category": "Science",
+      "title": " Harvard professor claims mysterious spheres on ocean floor are of interstellar origin — but others aren't convinced ",
+      "source": " Latest from Live Science ",
+      "date": "Fri, 18 Dec 2026 17:07:14 +0000",
+      "summary": "In 2023, a research team dredged tiny metallic spherules from the bottom of the Pacific Ocean. Harvard professor Avi Loeb claims they came from outside our solar system, but others have a different explanation.",
+      "url": "https://www.livescience.com/space/harvard-professor-claims-mysterious-spheres-on-ocean-floor-are-of-interstellar-origin-others-arent-convinced"
+    },
+    {
+      "category": "Space",
+      "title": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
+      "source": "NASA",
+      "date": "Fri, 18 Dec 2026 16:56:28 +0000",
+      "summary": "Science instruments for NASA’s Dragonfly continue to arrive at the Johns Hopkins Applied Physics Laboratory (APL), where the rotorcraft is being assembled for its trip to Saturn’s haze-covered moon, Titan. The latest instrument, the Dragonfly Gamma-ray and Neutron Spectrometer (DraGNS), was integrated with the spacecraft in late November. Dragonfly is scheduled to launch in July […]",
+      "url": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/"
     },
     {
       "category": "Biblical Studies",
@@ -99,6 +155,14 @@
       "url": "https://www.biblicalarchaeology.org/daily/ancient-cultures/ancient-israel/more-monumental-jerusalem-waterworks-discovered/"
     },
     {
+      "category": "AI",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "source": "OpenAI News",
+      "date": "Fri, 18 Dec 2026 11:30:00 GMT",
+      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "url": "https://openai.com/index/human-oversight-of-ai-research"
+    },
+    {
       "category": "Biblical Studies",
       "title": "O Little Town of Bethlehem?",
       "source": "Biblical Archaeology Society",
@@ -107,12 +171,20 @@
       "url": "https://www.biblicalarchaeology.org/daily/biblical-sites-places/o-little-town-of-bethlehem/"
     },
     {
-      "category": "Science",
-      "title": " Watch out, this bird can spit acid up to 10 feet! ",
-      "source": " Latest from Live Science ",
-      "date": "Fri, 18 Dec 2026 11:00:00 +0000",
-      "summary": "Meet the turkey vulture, a large scavenger that lives in shrublands, forests and deserts from Canada to South America.",
-      "url": "https://www.livescience.com/animals/birds/turkey-vulture-watch-out-this-bird-can-spit-acid-up-to-10-feet"
+      "category": "AI",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "source": "OpenAI News",
+      "date": "Fri, 18 Dec 2026 08:00:00 GMT",
+      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui"
+    },
+    {
+      "category": "AI",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "source": "OpenAI News",
+      "date": "Fri, 18 Dec 2026 08:00:00 GMT",
+      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2"
     },
     {
       "category": "Theology",
@@ -145,38 +217,6 @@
       "date": "Thu, 17 Dec 2026 22:14:03 +0000",
       "summary": "Too many pages passed under glazed-over eyes before I really grasped this truth: most of what interests commentators isn’t that helpful to me or my church.\nThe post What Has Changed in My Fifteen Years of Sermon Prep appeared first on 9Marks.",
       "url": "https://www.9marks.org/article/what-has-changed-in-my-fifteen-years-of-sermon-prep/?utm_source=rss&utm_medium=rss&utm_campaign=what-has-changed-in-my-fifteen-years-of-sermon-prep"
-    },
-    {
-      "category": "AI",
-      "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
-      "source": "Ars Technica",
-      "date": "Thu, 17 Dec 2026 21:45:45 +0000",
-      "summary": "OpenAI canceled plans to unveil the gadget this year.",
-      "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/"
-    },
-    {
-      "category": "Science",
-      "title": " Astronomer searches for true source of biblical 'Star of Bethlehem' in study of 1.5 billion orbits ",
-      "source": " Latest from Live Science ",
-      "date": "Thu, 17 Dec 2026 21:11:41 +0000",
-      "summary": "Simulations of more than 1.5 billion orbits and an analysis of ancient Greek texts suggest the biblical guiding star never moved across the first-century sky.",
-      "url": "https://www.livescience.com/space/biblical-star-of-bethlehem-couldnt-have-been-a-real-object-physicist-claims-but-not-everyone-is-convinced"
-    },
-    {
-      "category": "Science",
-      "title": " 7,000-year-old skull reveals man was beaten and scalped in Stone Age Germany ",
-      "source": " Latest from Live Science ",
-      "date": "Thu, 17 Dec 2026 20:40:31 +0000",
-      "summary": "A 7,000-year-old skull with evidence of scalping is giving archaeologists new information about violence in Stone Age Europe.",
-      "url": "https://www.livescience.com/archaeology/7-000-year-old-skull-reveals-man-was-beaten-and-scalped-in-stone-age-germany"
-    },
-    {
-      "category": "AI",
-      "title": "Global post-election report",
-      "source": "OpenAI News",
-      "date": "Thu, 17 Dec 2026 17:00:00 GMT",
-      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
-      "url": "https://openai.com/index/global-post-election-report"
     },
     {
       "category": "History",
@@ -219,28 +259,12 @@
       "url": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm"
     },
     {
-      "category": "AI",
-      "title": "PerfectTed is making AI everyone’s advantage",
-      "source": "OpenAI News",
-      "date": "Thu, 17 Dec 2026 00:00:00 GMT",
-      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
-      "url": "https://openai.com/business/customer-stories/perfectted"
-    },
-    {
       "category": "History",
       "title": "Worldwide Review: Invisible Lives: British Soldiers’ Wives in the American Revolution",
       "source": "Journal of the American Revolution",
       "date": "Wed, 16 Dec 2026 15:21:37 +0000",
       "summary": "In today’s (December 16) issue of the Wall Street Journal, Invisible Lives: British Soldiers’ Wives in the American Revolution by Don N.Hagist, managing editor of the Journal of the American Revolution, was reviewed. Based on years of detailed primary source research, Don’s book is the first in-depth history of the many thousands of women who […]\nThe post Worldwide Review: Invisible Lives: British Soldiers’ Wives in the American Revolution appeared first on Journal of the American Revolution.",
       "url": "https://allthingsliberty.com/2026/12/worldwide-review-invisible-lives-british-soldiers-wives-in-the-american-revolution/"
-    },
-    {
-      "category": "AI",
-      "title": "How Deutsche Telekom turns conversation into connection",
-      "source": "OpenAI News",
-      "date": "Wed, 16 Dec 2026 00:00:00 GMT",
-      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
-      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
     },
     {
       "category": "History",
