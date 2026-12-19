@@ -1,14 +1,158 @@
 {
-  "lastUpdated": "2026-12-19T00:58:16.808Z",
+  "lastUpdated": "2026-12-19T15:17:05.104Z",
   "articleCount": 39,
   "articles": [
     {
+      "category": "Space",
+      "title": " SpaceX launches 24 Amazon internet satellites to orbit from Florida (video, photos) ",
+      "source": " Latest from Space.com ",
+      "date": "Sat, 19 Dec 2026 15:07:51 +0000",
+      "summary": "SpaceX gave one of its competitors a lift today (Dec. 19), launching 24 of Amazon's internet satellites to orbit on a Falcon 9 rocket.",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-amazon-leo-internet-satellites-lf-4-launch"
+    },
+    {
       "category": "Science",
-      "title": "East Asia sees more heat waves followed by heavy rainfall",
+      "title": " 'Farting' comet does something never seen before ",
+      "source": " Latest from Live Science ",
+      "date": "Sat, 19 Dec 2026 15:00:00 +0000",
+      "summary": "In 2017, the Hubble Space Telescope saw something strange happening to Comet 41P Tuttle-Giacobini-Kresák.",
+      "url": "https://www.livescience.com/space/comets/farting-comet-does-something-never-seen-before"
+    },
+    {
+      "category": "Space",
+      "title": " Will we ever be able to accurately predict the northern lights? ",
+      "source": " Latest from Space.com ",
+      "date": "Sat, 19 Dec 2026 15:00:00 +0000",
+      "summary": "Scientists know how to improve aurora forecasts, but everything depends on investment in space missions that collect the data forecasting models — including AI — need.",
+      "url": "https://www.space.com/stargazing/auroras/will-we-ever-be-able-to-accurately-predict-the-northern-lights"
+    },
+    {
+      "category": "Science",
+      "title": "AI is helping solve famous 'Millennium' math problems—but what are these problems and why do they matter?",
       "source": "Phys.org - latest science and technology news stories",
-      "date": "Fri, 18 Dec 2026 19:20:01 EST",
-      "summary": "What if a climate disaster expected once every 223 years began striking about once a decade? A new study finds that compound climate extremes, in which a heat wave is followed by bouts of heavy rain, have already become more likely because of climate change and will strike more often as the planet warms. If global average temperatures rise 3°C above preindustrial levels, the Korean Peninsula could face such a summer roughly once every 10 years.",
-      "url": "https://phys.org/news/2026-12-east-asia-heavy-rainfall.html"
+      "date": "Sat, 19 Dec 2026 09:30:01 EST",
+      "summary": "A researcher at the AI company Anthropic made a splash in the field of mathematics on Nov. 20, 2026, when he announced he'd used an AI model to solve a famous math problem called the Riemann hypothesis. Similarly, a month earlier, researchers at OpenAI claimed they had used AI to solve the famous Navier-Stokes problem, though mathematicians are still debating whether they've actually solved the problem and whether the solution was fully original.",
+      "url": "https://phys.org/news/2026-12-ai-famous-millennium-math-problems.html"
+    },
+    {
+      "category": "AI",
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "source": "Hacker News: Front Page",
+      "date": "Sat, 19 Dec 2026 14:06:24 +0000",
+      "summary": "Article URL: https://twitter.com/mark_k/status/2134189805395120497\nComments URL: https://news.ycombinator.com/item?id=50965083\nPoints: 51\n# Comments: 10",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497"
+    },
+    {
+      "category": "Science",
+      "title": "Accidental discovery leads to a flu test that uses an airborne signal",
+      "source": "Phys.org - latest science and technology news stories",
+      "date": "Sat, 19 Dec 2026 09:00:01 EST",
+      "summary": "Imagine a small device—much like a smoke detector—mounted on the ceiling, keeping watch for airborne influenza particles. The technology could be installed in classrooms, hospitals or livestock barns to help prevent unnecessary transmission—perhaps even sending a notification to your phone if particle levels cross a certain threshold.",
+      "url": "https://phys.org/news/2026-12-accidental-discovery-flu-airborne.html"
+    },
+    {
+      "category": "AI",
+      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+      "source": "Hacker News: Front Page",
+      "date": "Sat, 19 Dec 2026 13:39:22 +0000",
+      "summary": "Article URL: https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety\nComments URL: https://news.ycombinator.com/item?id=50964854\nPoints: 50\n# Comments: 48",
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety"
+    },
+    {
+      "category": "AI",
+      "title": "The Wastefulness of Tech",
+      "source": "Hacker News: Front Page",
+      "date": "Sat, 19 Dec 2026 13:30:02 +0000",
+      "summary": "Article URL: https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/\nComments URL: https://news.ycombinator.com/item?id=50964784\nPoints: 148\n# Comments: 79",
+      "url": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/"
+    },
+    {
+      "category": "Science",
+      "title": "Targeted litter fell after Canada's plastic ban, but researchers say bigger problems remain",
+      "source": "Phys.org - latest science and technology news stories",
+      "date": "Sat, 19 Dec 2026 08:30:01 EST",
+      "summary": "Canada implemented regulations in 2022 banning six categories of single-use plastics, including grocery store bags, straws, stir sticks and cutlery.",
+      "url": "https://phys.org/news/2026-12-litter-fell-canada-plastic-bigger.html"
+    },
+    {
+      "category": "Space",
+      "title": " SpaceX launching Starship megarocket's Flight 16 on Dec. 20: Watch it live ",
+      "source": " Latest from Space.com ",
+      "date": "Sat, 19 Dec 2026 13:00:00 +0000",
+      "summary": "SpaceX plans to launch the 16th test flight of its Starship megarocket on Sunday afternoon (Dec. 20), and you can watch the action live.",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launching-starship-megarockets-flight-16-on-dec-20-watch-it-live"
+    },
+    {
+      "category": "AI",
+      "title": "Trump aims to cement lax methane rules for oil and gas",
+      "source": "Ars Technica",
+      "date": "Sat, 19 Dec 2026 12:15:32 +0000",
+      "summary": "The administration hopes to end a long battle over emissions from oilfield infrastructure.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/"
+    },
+    {
+      "category": "Science",
+      "title": " 'We'll be able to expand that horizon': New study aims to analyze the ways people are using psychedelics 'in the wild' ",
+      "source": " Latest from Live Science ",
+      "date": "Sat, 19 Dec 2026 12:00:00 +0000",
+      "summary": "Live Science spoke with Hannes Kettner and Will Lucas of UCSF about a new study of recreational psychedelic use.",
+      "url": "https://www.livescience.com/health/neuroscience/well-be-able-to-expand-that-horizon-new-study-aims-to-analyze-the-ways-people-are-using-psychedelics-in-the-wild"
+    },
+    {
+      "category": "Science",
+      "title": " Are some trees immortal? ",
+      "source": " Latest from Live Science ",
+      "date": "Sat, 19 Dec 2026 10:00:00 +0000",
+      "summary": "Ancient trees can grow for hundreds or thousands of years. But could some actually be immortal?",
+      "url": "https://www.livescience.com/planet-earth/plants/are-some-trees-immortal"
+    },
+    {
+      "category": "Space",
+      "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
+      "source": "NASA",
+      "date": "Sat, 19 Dec 2026 05:05:00 +0000",
+      "summary": "APOD Science APOD APOD: 2026 December 19 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. originalannotated Pinhole Panorama […]",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/"
+    },
+    {
+      "category": "Theology",
+      "title": "Justice for Jacky and Hope for Us All",
+      "source": "The Gospel Coalition",
+      "date": "Sat, 19 Dec 2026 05:00:00 +0000",
+      "summary": "When compassion feels like a zero-sum game, Christians can show our neighbors how to grieve well, pursue justice, and extend mercy.",
+      "url": "https://www.thegospelcoalition.org/article/justice-jacky-hope/"
+    },
+    {
+      "category": "Theology",
+      "title": "Start Here: A Beginner’s Guide to Reading John Owen",
+      "source": "The Gospel Coalition",
+      "date": "Sat, 19 Dec 2026 05:00:00 +0000",
+      "summary": "John Owen wrote 8.5 million words in dozens of books, commentaries, and sermons, so most people need help finding a practical starting point.",
+      "url": "https://www.thegospelcoalition.org/reviews/start-here-john-owen/"
+    },
+    {
+      "category": "Science",
+      "title": "Honeybee semen contains a secret weapon against a deadly parasite",
+      "source": "All Top News -- ScienceDaily",
+      "date": "Fri, 18 Dec 2026 23:11:40 EST",
+      "summary": "Scientists have uncovered a surprising natural defense that could help protect honeybees from a deadly fungal parasite threatening colonies worldwide. Researchers at UC Riverside discovered that male honeybees produce protective acids in their seminal fluid to prevent the spread of Nosema, a parasite that damages the gut and can cause bees to starve from the inside out.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm"
+    },
+    {
+      "category": "Space",
+      "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
+      "source": "NASA",
+      "date": "Sat, 19 Dec 2026 03:21:02 +0000",
+      "summary": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives. One of these challenges is that the existing design tools are not fully validated for multi-rotor vertical takeoff and landing aircraft, particularly tilt-wing and blown-wing configurations, due […]",
+      "url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/"
+    },
+    {
+      "category": "Theology",
+      "title": "Why It Matters Who Gets the Title “Pastor”",
+      "source": "9Marks",
+      "date": "Sat, 19 Dec 2026 03:04:57 +0000",
+      "summary": "When we’re vague or inconsistent about the work of a pastor, or what qualifies a man to be a pastor, we invite confusion and potentially harm the church and its witness.\nThe post Why It Matters Who Gets the Title “Pastor” appeared first on 9Marks.",
+      "url": "https://www.9marks.org/article/why-it-matters-who-gets-the-title-pastor/?utm_source=rss&utm_medium=rss&utm_campaign=why-it-matters-who-gets-the-title-pastor"
     },
     {
       "category": "AI",
@@ -27,124 +171,12 @@
       "url": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/"
     },
     {
-      "category": "Science",
-      "title": "Bat wings do double duty in flight, generating lift and regulating heat loss",
-      "source": "Phys.org - latest science and technology news stories",
-      "date": "Fri, 18 Dec 2026 18:20:02 EST",
-      "summary": "Any athlete who has performed in cold weather knows that decreasing temperatures can result in a drop in dexterity and overall performance. While humans can use layers of clothing to trap body heat, animal athletes are reliant on biological insulators like fat, feathers and fur. But within the animal kingdom, there is an animal that faces a unique thermoregulation challenge while performing fantastic athletic feats: the bat.",
-      "url": "https://phys.org/news/2026-12-wings-duty-flight-generating-loss.html"
-    },
-    {
-      "category": "AI",
-      "title": "Three bugs in Anthropic's verified Rattle parser",
-      "source": "Hacker News: Front Page",
-      "date": "Fri, 18 Dec 2026 23:17:24 +0000",
-      "summary": "Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/\nComments URL: https://news.ycombinator.com/item?id=50958822\nPoints: 160\n# Comments: 32",
-      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/"
-    },
-    {
-      "category": "AI",
-      "title": "LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels",
-      "source": "Hacker News: Front Page",
-      "date": "Fri, 18 Dec 2026 23:14:46 +0000",
-      "summary": "Article URL: https://arxiv.org/abs/2612.14168\nComments URL: https://news.ycombinator.com/item?id=50958793\nPoints: 14\n# Comments: 2",
-      "url": "https://arxiv.org/abs/2612.14168"
-    },
-    {
-      "category": "Science",
-      "title": "El Niño flooding submerges Paraguayan village, displaces thousands nationwide",
-      "source": "Phys.org - latest science and technology news stories",
-      "date": "Fri, 18 Dec 2026 18:00:06 EST",
-      "summary": "Flooding powered by the El Niño weather phenomenon displaced tens of thousands of people around Paraguay and submerged almost an entire village, AFP journalists at the scene said Friday.",
-      "url": "https://phys.org/news/2026-12-el-nio-submerges-paraguayan-village.html"
-    },
-    {
       "category": "AI",
       "title": "PBS station learned “important lessons” after losing access to 50TB of data",
       "source": "Ars Technica",
       "date": "Fri, 18 Dec 2026 22:55:08 +0000",
       "summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
       "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/"
-    },
-    {
-      "category": "AI",
-      "title": "Next-token prediction in 0.76 milliseconds on a single CPU core",
-      "source": "Hacker News: Front Page",
-      "date": "Fri, 18 Dec 2026 22:32:29 +0000",
-      "summary": "Article URL: https://arxiv.org/abs/2612.28930\nComments URL: https://news.ycombinator.com/item?id=50958326\nPoints: 20\n# Comments: 0",
-      "url": "https://arxiv.org/abs/2612.28930"
-    },
-    {
-      "category": "Space",
-      "title": " 'Dune: Part Three' vs 'Dune: Messiah': The 5 biggest changes between the movie and the book ",
-      "source": " Latest from Space.com ",
-      "date": "Fri, 18 Dec 2026 22:00:00 +0000",
-      "summary": "Denis Villeneuve's trilogy capper is mostly convincing and keeps things agile, but it’s the loosest adaptation of the source material so far.",
-      "url": "https://www.space.com/entertainment/space-movies-shows/dune-part-three-vs-dune-messiah-the-5-biggest-changes-between-the-movie-and-the-book"
-    },
-    {
-      "category": "AI",
-      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
-      "source": "Ars Technica",
-      "date": "Fri, 18 Dec 2026 21:59:31 +0000",
-      "summary": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
-      "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/"
-    },
-    {
-      "category": "Space",
-      "title": " On this day in space! Dec. 18, 1999: NASA launches Terra Earth-watching satellite on a 27-year mission to study our home planet from space ",
-      "source": " Latest from Space.com ",
-      "date": "Fri, 18 Dec 2026 21:02:34 +0000",
-      "summary": "On Dec. 18, 1999, NASA launched its flagship Terra satellite into Earth's orbit to collect data about Earth's changing climate. Here's why it mattered.",
-      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-18-2026"
-    },
-    {
-      "category": "Space",
-      "title": " NASA tests SkyFall Mars helicopters in wind tunnel ahead of daring midair deployment (video) ",
-      "source": " Latest from Space.com ",
-      "date": "Fri, 18 Dec 2026 21:00:00 +0000",
-      "summary": "SkyFall aims to take the Ingenuity helicopter's design to soar further on Mars, with three helicopters soaring in Red Planet skies.",
-      "url": "https://www.space.com/technology/aerospace/nasa-tests-skyfall-mars-helicopters-in-wind-tunnel-ahead-of-daring-midair-deployment-video"
-    },
-    {
-      "category": "Space",
-      "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies ",
-      "source": "NASA",
-      "date": "Fri, 18 Dec 2026 20:21:49 +0000",
-      "summary": "An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration.  Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the payload will test multiple cryogenic, or super-cold, fluid management technologies in low Earth orbit over nine months. Developed by Eta Space in collaboration with NASA, […]",
-      "url": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/"
-    },
-    {
-      "category": "Space",
-      "title": "NASA Takes Quantum Communications to Skies",
-      "source": "NASA",
-      "date": "Fri, 18 Dec 2026 19:22:10 +0000",
-      "summary": "In a first for U.S. researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a future of secure, quantum communications. This research, recently conducted at NASA’s Glenn Research Center in Cleveland, marks an initial step toward incorporating existing airborne systems into nationwide quantum […]",
-      "url": "https://www.nasa.gov/aeronautics/quantum-communications-first/"
-    },
-    {
-      "category": "Science",
-      "title": " Forests may be adapting to rising levels of CO2 in the atmosphere — and that's a good thing ",
-      "source": " Latest from Live Science ",
-      "date": "Fri, 18 Dec 2026 19:00:00 +0000",
-      "summary": "New research shows that trees around the globe have dialed up photosynthesis in reaction to rising atmospheric carbon dioxide levels, but it's unclear how long they can keep thriving.",
-      "url": "https://www.livescience.com/planet-earth/plants/forests-may-be-adapting-to-rising-levels-of-co2-in-the-atmosphere-and-thats-a-good-thing"
-    },
-    {
-      "category": "Science",
-      "title": " Get your favorite Live Science stories on the go with our new app ",
-      "source": " Latest from Live Science ",
-      "date": "Fri, 18 Dec 2026 18:22:53 +0000",
-      "summary": "The Live Science app is free to download, so give it a try now!",
-      "url": "https://www.livescience.com/technology/get-your-favorite-live-science-stories-on-the-go-with-our-new-app"
-    },
-    {
-      "category": "Science",
-      "title": " Harvard professor claims mysterious spheres on ocean floor are of interstellar origin — but others aren't convinced ",
-      "source": " Latest from Live Science ",
-      "date": "Fri, 18 Dec 2026 17:07:14 +0000",
-      "summary": "In 2023, a research team dredged tiny metallic spherules from the bottom of the Pacific Ocean. Harvard professor Avi Loeb claims they came from outside our solar system, but others have a different explanation.",
-      "url": "https://www.livescience.com/space/harvard-professor-claims-mysterious-spheres-on-ocean-floor-are-of-interstellar-origin-others-arent-convinced"
     },
     {
       "category": "Biblical Studies",
@@ -196,22 +228,6 @@
     },
     {
       "category": "Theology",
-      "title": "Your Ordinary Life Matters to God",
-      "source": "The Gospel Coalition",
-      "date": "Fri, 18 Dec 2026 05:02:00 +0000",
-      "summary": "‘Everyday Discipleship‘ encourages ordinary Christians to live all of life for Christ, because Jesus cares about far more than Sunday mornings.",
-      "url": "https://www.thegospelcoalition.org/reviews/everyday-discipleship/"
-    },
-    {
-      "category": "Theology",
-      "title": "A Baptist Boarding School Educated Jensen Huang. It Also Gave My Family the Gospel.",
-      "source": "The Gospel Coalition",
-      "date": "Fri, 18 Dec 2026 05:00:00 +0000",
-      "summary": "Jensen Huang may be Oneida Baptist Institute’s most famous former student. But the school’s basketball coach has left an eternal legacy.",
-      "url": "https://www.thegospelcoalition.org/article/baptist-boarding-school-jensen-huang-gospel/"
-    },
-    {
-      "category": "Theology",
       "title": "What Has Changed in My Fifteen Years of Sermon Prep",
       "source": "9Marks",
       "date": "Thu, 17 Dec 2026 22:14:03 +0000",
@@ -225,14 +241,6 @@
       "date": "Thu, 17 Dec 2026 13:01:50 +0000",
       "summary": "Thomas Jefferson is really the Godfather of American philosophy. Responsible for such treatises as the Declaration of Independence, Notes on the State of Virginia, A Summary View of the Rights of British America, and the Virginia Statute for Religious Freedom, his writings have influenced generations of Americans. A protégé of the Enlightenment, inspired by the […]\nThe post Would He Do It Again? Thomas Jefferson on Aging appeared first on Journal of the American Revolution.",
       "url": "https://allthingsliberty.com/2026/12/would-he-do-it-again-thomas-jefferson-on-aging/"
-    },
-    {
-      "category": "Science",
-      "title": "Scientists discover a strange Arctic microbe that eats like an animal and captures carbon like a plant",
-      "source": "All Top News -- ScienceDaily",
-      "date": "Thu, 17 Dec 2026 07:15:25 EST",
-      "summary": "A newly identified Arctic bacterium appears to have an extraordinary survival strategy that combines characteristics of both plants and animals. Genetic evidence suggests it uses acetone to incorporate carbon dioxide into its metabolism while harvesting energy from sunlight. This unusual combination may help it thrive in nutrient-poor Arctic waters.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm"
     },
     {
       "category": "Biblical Studies",
@@ -281,14 +289,6 @@
       "date": "Fri, 11 Dec 2026 21:45:58 +0000",
       "summary": "Pastoral ministry isn’t for every man, but for those men who are qualified and competent, it must be approached with fear and trembling. \nThe post What Can an Ancient Pope Teach Us about Pastoral Ministry Today? appeared first on 9Marks.",
       "url": "https://www.9marks.org/review/what-can-an-ancient-pope-teach-us-about-pastoral-ministry-today/?utm_source=rss&utm_medium=rss&utm_campaign=what-can-an-ancient-pope-teach-us-about-pastoral-ministry-today"
-    },
-    {
-      "category": "Theology",
-      "title": "Rejoicing in Saving Sheep Gone Astray",
-      "source": "9Marks",
-      "date": "Wed, 09 Dec 2026 05:50:55 +0000",
-      "summary": "The Good Shepherd finds as much pleasure in the wandering sheep’s 77th return into his gate as the newborn’s first entrance.\nThe post Rejoicing in Saving Sheep Gone Astray appeared first on 9Marks.",
-      "url": "https://www.9marks.org/article/rejoicing-in-saving-sheep-gone-astray/?utm_source=rss&utm_medium=rss&utm_campaign=rejoicing-in-saving-sheep-gone-astray"
     },
     {
       "category": "History",
