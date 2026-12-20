@@ -1,54 +1,62 @@
 {
-  "lastUpdated": "2026-12-19T19:27:19.014Z",
+  "lastUpdated": "2026-12-20T00:19:17.506Z",
   "articleCount": 39,
   "articles": [
     {
-      "category": "Science",
-      "title": "New optics sharpen a ground-based telescope's view by countering atmospheric blur",
-      "source": "Phys.org - latest science and technology news stories",
-      "date": "Sat, 19 Dec 2026 14:00:06 EST",
-      "summary": "Observing the night sky from the ground is like looking at an object at the bottom of a swimming pool: its image becomes blurred due to the turbulence of the water. In the same way, images of celestial bodies lose their sharpness when their light passes through Earth's atmosphere, due to variations in temperature, humidity and pressure.",
-      "url": "https://phys.org/news/2026-12-optics-sharpen-ground-based-telescope.html"
-    },
-    {
-      "category": "Science",
-      "title": "Two-tesla field shifts exciton energies by a record amount in a layered semiconductor",
-      "source": "Phys.org - latest science and technology news stories",
-      "date": "Sat, 19 Dec 2026 14:00:01 EST",
-      "summary": "A team from the Faculty of Physics at the University of Warsaw, in collaboration with scientists from Wrocław University of Science and Technology and from research centers in Münster, Prague and Grenoble, has observed a remarkably strong effect of a magnetic field on excitons in a layered magnetic semiconductor. A relatively modest field, on the order of 2 tesla, is enough to produce the effect. The results have been published in Nature Communications.",
-      "url": "https://phys.org/news/2026-12-tesla-field-shifts-exciton-energies.html"
-    },
-    {
       "category": "AI",
-      "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+      "title": "Finding a zero-day RCE in Zoom's custom video codec",
       "source": "Hacker News: Front Page",
-      "date": "Sat, 19 Dec 2026 18:29:30 +0000",
-      "summary": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data.\nI've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific teams get a 100$ pro sub with a massive discount. It's a very good deal and it worked great for about two months. Many people in our institute signed up for the same package as well.\nThe quality deteriorated massively couple days ago though. Opus 5.5 just refuses to touch any of my code with a stick. I only get a message saying the safeguards flagged my session and:\n> Details: [bio]\nThere's no reason to flag the work from the biosafety perspective, of course. I'm simply analyzing steady-state data from healthy donors. I've also seen Opus 5.5 fail trying to research a grant proposal for me where I was asking for compute resources for developing a very generic bioinformatics tool.\nWhat's surprising is that Fable 5.2 continues to work (for now).\nThere's no moral of the story, I've got zero loyalty to any of the AI providers and know they can stop working at any time.\ntl;dr Opus 5.5 refuses to work on any of my \"machine learning for biology\" code.\nComments URL: https://news.ycombinator.com/item?id=50968353\nPoints: 130\n# Comments: 47",
-      "url": "https://news.ycombinator.com/item?id=50968353"
-    },
-    {
-      "category": "AI",
-      "title": "SoCal cop tracked wife with Flock cameras for 2 years, prosecutors say",
-      "source": "Hacker News: Front Page",
-      "date": "Sat, 19 Dec 2026 18:23:30 +0000",
-      "summary": "Article URL: https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege\nComments URL: https://news.ycombinator.com/item?id=50968279\nPoints: 33\n# Comments: 6",
-      "url": "https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege"
+      "date": "Sat, 19 Dec 2026 23:40:53 +0000",
+      "summary": "Article URL: https://mrbruh.com/zoom/#exploitation\nComments URL: https://news.ycombinator.com/item?id=50971585\nPoints: 3\n# Comments: 1",
+      "url": "https://mrbruh.com/zoom/#exploitation"
     },
     {
       "category": "Science",
-      "title": "Cleaner shipping fuels could be warming the planet more than previously thought",
+      "title": "Surviving is not thriving: A perspective on Earth's oxygenation",
       "source": "Phys.org - latest science and technology news stories",
-      "date": "Sat, 19 Dec 2026 13:20:01 EST",
-      "summary": "In 2020, the International Maritime Organization (IMO) brought in new rules that cut the sulfur content of ship fuels, reducing sulfur dioxide emissions from shipping by roughly 80%. While this was good news for air quality, it also removed many of the tiny sulfate particles that form from these emissions—and with them, a significant source of cooling that had been partially offsetting the warming influence of greenhouse gas emissions.",
-      "url": "https://phys.org/news/2026-12-cleaner-shipping-fuels-planet-previously.html"
+      "date": "Sat, 19 Dec 2026 18:20:02 EST",
+      "summary": "Oxygen is essential to most complex life on Earth today. Yet our planet's atmosphere was not always rich in oxygen. Billions of years ago, microorganisms capable of producing oxygen through photosynthesis emerged in Earth's oceans. These organisms, including the ancestors of modern cyanobacteria, eventually helped transform the planet's atmosphere and surface environments.",
+      "url": "https://phys.org/news/2026-12-surviving-perspective-earth-oxygenation.html"
     },
     {
       "category": "AI",
-      "title": "Capitalism and Inefficient Consumption",
+      "title": "Don't Pay Claude API Rates",
       "source": "Hacker News: Front Page",
-      "date": "Sat, 19 Dec 2026 18:19:24 +0000",
-      "summary": "Article URL: https://drafts.interfluidity.com/2026/12/15/capitalism-and-inefficient-consumption/index.html\nComments URL: https://news.ycombinator.com/item?id=50968231\nPoints: 37\n# Comments: 11",
-      "url": "https://drafts.interfluidity.com/2026/12/15/capitalism-and-inefficient-consumption/index.html"
+      "date": "Sat, 19 Dec 2026 22:47:07 +0000",
+      "summary": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html\nComments URL: https://news.ycombinator.com/item?id=50971112\nPoints: 238\n# Comments: 109",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html"
+    },
+    {
+      "category": "AI",
+      "title": "SSHush – a policy-aware SSH agent",
+      "source": "Hacker News: Front Page",
+      "date": "Sat, 19 Dec 2026 22:27:57 +0000",
+      "summary": "Article URL: https://sshu.sh/\nComments URL: https://news.ycombinator.com/item?id=50970919\nPoints: 15\n# Comments: 6",
+      "url": "https://sshu.sh/"
+    },
+    {
+      "category": "Science",
+      "title": "Protein self-assembly offers clues to how neurons build their synapses",
+      "source": "Phys.org - latest science and technology news stories",
+      "date": "Sat, 19 Dec 2026 17:00:08 EST",
+      "summary": "Every thought, memory and movement depends on billions of neurons exchanging signals with each other. For this communication to happen reliably, neurons must build specialized junctions called synapses, where chemical messages are transmitted from one cell to the next.",
+      "url": "https://phys.org/news/2026-12-protein-clues-neurons-synapses.html"
+    },
+    {
+      "category": "Science",
+      "title": "Gravitational wave discoveries reveal black hole mysteries",
+      "source": "Phys.org - latest science and technology news stories",
+      "date": "Sat, 19 Dec 2026 17:00:01 EST",
+      "summary": "University of Birmingham astrophysicists are part of an international collaboration that has confirmed 100 new gravitational wave signals—revealing new clues about how black holes form, grow and collide.",
+      "url": "https://phys.org/news/2026-12-gravitational-discoveries-reveal-black-hole.html"
+    },
+    {
+      "category": "AI",
+      "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
+      "source": "Ars Technica",
+      "date": "Sat, 19 Dec 2026 21:46:30 +0000",
+      "summary": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides's arc",
+      "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/"
     },
     {
       "category": "Space",
@@ -169,14 +177,6 @@
       "date": "Fri, 18 Dec 2026 23:22:21 +0000",
       "summary": "The National Aeronautics and Space Administration (NASA) Headquarters has released the solicitation Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP), as an appendix to the Research and Technology Mission Directorate (RTMD) umbrella NASA Research Announcement (NRA) titled \"Space Technology Research, Development, Demonstration, and Infusion 2026 (SpaceTech REDDI 2026).”",
       "url": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/"
-    },
-    {
-      "category": "AI",
-      "title": "PBS station learned “important lessons” after losing access to 50TB of data",
-      "source": "Ars Technica",
-      "date": "Fri, 18 Dec 2026 22:55:08 +0000",
-      "summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
-      "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/"
     },
     {
       "category": "Biblical Studies",
