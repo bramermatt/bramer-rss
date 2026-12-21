@@ -1,54 +1,62 @@
 {
-  "lastUpdated": "2026-12-20T19:43:13.214Z",
-  "articleCount": 39,
+  "lastUpdated": "2026-12-21T00:51:37.302Z",
+  "articleCount": 36,
   "articles": [
     {
       "category": "Science",
-      "title": "Studying spotted lanternflies' pee could help researchers devise ways to control these invasive insects",
+      "title": "Sugar transport in plants is key to crop yields and plant protection",
       "source": "Phys.org - latest science and technology news stories",
-      "date": "Sun, 20 Dec 2026 14:00:01 EST",
-      "summary": "We know you're supposed to squash these guys if you ever happen to meet one. But not here, at a U.S. Department of Agriculture lab in Massachusetts, where our high-speed cameras with high-magnification lenses focused on spotted lanternflies. These enigmatic red, white and black bugs, native to Asia but invasive in the United States, sat calmly on potted plants in cages while we waited for them to pee.",
-      "url": "https://phys.org/news/2026-12-lanternflies-pee-ways-invasive-insects.html"
-    },
-    {
-      "category": "AI",
-      "title": "3FS: High Performance Distributed Filesystem",
-      "source": "Hacker News: Front Page",
-      "date": "Sun, 20 Dec 2026 18:22:56 +0000",
-      "summary": "Article URL: https://github.com/deepseek-ai/3fs\nComments URL: https://news.ycombinator.com/item?id=50979897\nPoints: 95\n# Comments: 27",
-      "url": "https://github.com/deepseek-ai/3fs"
-    },
-    {
-      "category": "AI",
-      "title": "A 17 year old macOS bug",
-      "source": "Hacker News: Front Page",
-      "date": "Sun, 20 Dec 2026 18:11:16 +0000",
-      "summary": "Article URL: https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug\nComments URL: https://news.ycombinator.com/item?id=50979750\nPoints: 36\n# Comments: 2",
-      "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug"
+      "date": "Sun, 20 Dec 2026 19:30:01 EST",
+      "summary": "How does sugar travel from a plant's leaves to its fruits, roots or tubers? The phloem is responsible for transporting nutrients. It carries energy-rich substances produced during photosynthesis to the plant's organs and, as a result, also affects yields. However, its nutrient-rich sap also makes it attractive to pests.",
+      "url": "https://phys.org/news/2026-12-sugar-key-crop-yields.html"
     },
     {
       "category": "Science",
-      "title": "Spotted lanternfly whips its sticky waste away with a built-in catapult",
+      "title": "Using satellites and traditional knowledge to map nature's grocery store",
       "source": "Phys.org - latest science and technology news stories",
-      "date": "Sun, 20 Dec 2026 13:00:03 EST",
-      "summary": "The spotted lanternfly, one of the most wanted invasive insects in the United States, has a remarkable way of peeing. By whipping an appendage on its behind with greater acceleration than a cheetah can muster in a sprint, the bug uses a mechanism similar to a catapult to fling its sticky liquid waste away.",
-      "url": "https://phys.org/news/2026-12-lanternfly-sticky-built-catapult.html"
-    },
-    {
-      "category": "Science",
-      "title": "In vivo phage display uncovers distinct peptide organization in whole organs and tissues",
-      "source": "Phys.org - latest science and technology news stories",
-      "date": "Sun, 20 Dec 2026 13:00:01 EST",
-      "summary": "Peptides are naturally occurring chains of amino acids that can be used to treat various diseases. The discovery of new peptides facilitates the development of new therapies, and research has usually focused on identifying individual sequences recovered from target organs.",
-      "url": "https://phys.org/news/2026-12-vivo-phage-display-uncovers-distinct.html"
+      "date": "Sun, 20 Dec 2026 18:30:01 EST",
+      "summary": "Wetlands are nature's grocery store, and just as in a grocery store, it's important to know what's in stock and where. Weather conditions, remoteness and accessibility make northern Australia's wetlands notoriously hard to map, but a combination of satellite imagery, Indigenous knowledge and machine learning is creating a clearer picture of this crucial landscape.",
+      "url": "https://phys.org/news/2026-12-satellites-traditional-knowledge-nature-grocery.html"
     },
     {
       "category": "AI",
-      "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+      "title": "Hacks went exponential in 2026 – CVEs hit a 32x pace",
       "source": "Hacker News: Front Page",
-      "date": "Sun, 20 Dec 2026 17:54:24 +0000",
-      "summary": "Article URL: https://luxir.org/\nComments URL: https://news.ycombinator.com/item?id=50979538\nPoints: 21\n# Comments: 1",
-      "url": "https://luxir.org/"
+      "date": "Sun, 20 Dec 2026 23:18:37 +0000",
+      "summary": "Article URL: https://www.petervijeh.com/projects/hacks-and-outages\nComments URL: https://news.ycombinator.com/item?id=50982994\nPoints: 46\n# Comments: 41",
+      "url": "https://www.petervijeh.com/projects/hacks-and-outages"
+    },
+    {
+      "category": "AI",
+      "title": "Mixture-of-Loops Transformer",
+      "source": "Hacker News: Front Page",
+      "date": "Sun, 20 Dec 2026 22:37:03 +0000",
+      "summary": "Article URL: https://arxiv.org/abs/2611.34923\nComments URL: https://news.ycombinator.com/item?id=50982646\nPoints: 5\n# Comments: 1",
+      "url": "https://arxiv.org/abs/2611.34923"
+    },
+    {
+      "category": "Science",
+      "title": "Blind cave shrimp and other strange creatures are hiding underground in WA. How did they get there?",
+      "source": "Phys.org - latest science and technology news stories",
+      "date": "Sun, 20 Dec 2026 17:00:06 EST",
+      "summary": "If you venture deep into Australian caves, you can find strange creatures very few people ever get to see. You might encounter the ancient blind cave shrimp, Stygiocaris stylifera, or the blind cave eel Ophisternon candidum.",
+      "url": "https://phys.org/news/2026-12-cave-shrimp-strange-creatures-underground.html"
+    },
+    {
+      "category": "Space",
+      "title": " Abort! SpaceX scrubs Starship Flight 16 launch due to pad fuel leak (video) ",
+      "source": " Latest from Space.com ",
+      "date": "Sun, 20 Dec 2026 21:29:41 +0000",
+      "summary": "SpaceX wanted to launch the 16th test flight of its Starship megarocket on Sunday afternoon (Dec. 20), but a leak in the propellant-loading system nixed that plan.",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-aborts-starship-flight-16-launch-due-to-pad-fuel-leak-video"
+    },
+    {
+      "category": "AI",
+      "title": "An Unneccessary Number of Alphas",
+      "source": "Hacker News: Front Page",
+      "date": "Sun, 20 Dec 2026 21:04:16 +0000",
+      "summary": "Article URL: https://thejpster.org.uk/blog/blog-2026-12-16/\nComments URL: https://news.ycombinator.com/item?id=50981693\nPoints: 17\n# Comments: 1",
+      "url": "https://thejpster.org.uk/blog/blog-2026-12-16/"
     },
     {
       "category": "Space",
@@ -79,7 +87,7 @@
       "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
       "source": "Ars Technica",
       "date": "Sun, 20 Dec 2026 12:05:36 +0000",
-      "summary": "Average global surface air temperature for an entire month was more than 2° Celsius.",
+      "summary": "Average global surface air temperature for an entire month was more than 2° Celsius warmer than in the preindustrial era.",
       "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/"
     },
     {
@@ -97,14 +105,6 @@
       "date": "Sun, 20 Dec 2026 11:00:00 +0000",
       "summary": "NASA's Europa Clipper spacecraft captured striking infrared images of Earth during a gravity assist on the way to Jupiter's icy moon Europa.",
       "url": "https://www.livescience.com/space/nasas-europa-clipper-spacecraft-takes-a-stunning-snap-of-earth-on-its-way-to-jupiter-space-photo-of-the-week"
-    },
-    {
-      "category": "Space",
-      "title": " Don't miss the Ursid meteor shower peak overnight on Dec. 21-22! Here's what to expect ",
-      "source": " Latest from Space.com ",
-      "date": "Sun, 20 Dec 2026 11:00:00 +0000",
-      "summary": "The Ursid meteor shower peaks overnight on Dec. 21-22 as Earth plunges through the debris stream from Comet 8P/Tuttle. Here's what you need to know.",
-      "url": "https://www.space.com/stargazing/meteor-showers/dont-miss-the-ursid-meteor-shower-peak-overnight-on-dec-21-22-heres-what-to-expect"
     },
     {
       "category": "Space",
@@ -179,14 +179,6 @@
       "url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/"
     },
     {
-      "category": "Theology",
-      "title": "Why It Matters Who Gets the Title “Pastor”",
-      "source": "9Marks",
-      "date": "Sat, 19 Dec 2026 03:04:57 +0000",
-      "summary": "When we’re vague or inconsistent about the work of a pastor, or what qualifies a man to be a pastor, we invite confusion and potentially harm the church and its witness.\nThe post Why It Matters Who Gets the Title “Pastor” appeared first on 9Marks.",
-      "url": "https://www.9marks.org/article/why-it-matters-who-gets-the-title-pastor/?utm_source=rss&utm_medium=rss&utm_campaign=why-it-matters-who-gets-the-title-pastor"
-    },
-    {
       "category": "Biblical Studies",
       "title": "More Monumental Jerusalem Waterworks Discovered",
       "source": "Biblical Archaeology Society",
@@ -225,14 +217,6 @@
       "date": "Fri, 18 Dec 2026 08:00:00 GMT",
       "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
       "url": "https://openai.com/index/introducing-gpt-live-1-2"
-    },
-    {
-      "category": "Theology",
-      "title": "What Has Changed in My Fifteen Years of Sermon Prep",
-      "source": "9Marks",
-      "date": "Thu, 17 Dec 2026 22:14:03 +0000",
-      "summary": "Too many pages passed under glazed-over eyes before I really grasped this truth: most of what interests commentators isn’t that helpful to me or my church.\nThe post What Has Changed in My Fifteen Years of Sermon Prep appeared first on 9Marks.",
-      "url": "https://www.9marks.org/article/what-has-changed-in-my-fifteen-years-of-sermon-prep/?utm_source=rss&utm_medium=rss&utm_campaign=what-has-changed-in-my-fifteen-years-of-sermon-prep"
     },
     {
       "category": "History",
@@ -281,14 +265,6 @@
       "date": "Tue, 15 Dec 2026 03:00:10 +0000",
       "summary": "On May 30, 1778, Pvt. Elijah Fisher nearly drowned in the Schuylkill River near Valley Forge. A messmate had crossed for milk, and Fisher volunteered to fetch him in a canoe. When his setting pole slipped from a rock, he fell into the current. Swept downstream and almost unconscious, he eventually reached shore. His companions […]\nThe post Who Counts as a Valley Forge Soldier? appeared first on Journal of the American Revolution.",
       "url": "https://allthingsliberty.com/2026/12/who-counts-as-a-valley-forge-soldier/"
-    },
-    {
-      "category": "Theology",
-      "title": "What Can an Ancient Pope Teach Us about Pastoral Ministry Today?",
-      "source": "9Marks",
-      "date": "Fri, 11 Dec 2026 21:45:58 +0000",
-      "summary": "Pastoral ministry isn’t for every man, but for those men who are qualified and competent, it must be approached with fear and trembling. \nThe post What Can an Ancient Pope Teach Us about Pastoral Ministry Today? appeared first on 9Marks.",
-      "url": "https://www.9marks.org/review/what-can-an-ancient-pope-teach-us-about-pastoral-ministry-today/?utm_source=rss&utm_medium=rss&utm_campaign=what-can-an-ancient-pope-teach-us-about-pastoral-ministry-today"
     },
     {
       "category": "History",
