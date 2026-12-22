@@ -1,62 +1,206 @@
 {
-  "lastUpdated": "2026-12-22T02:57:49.483Z",
+  "lastUpdated": "2026-12-22T17:20:20.326Z",
   "articleCount": 39,
   "articles": [
     {
+      "category": "Science",
+      "title": "Why parasitic space aliens could be the real Grinches",
+      "source": "Phys.org - latest science and technology news stories",
+      "date": "Tue, 22 Dec 2026 12:00:08 EST",
+      "summary": "Unlike the Grinch, who stole Christmas yet had a Dickensian change of heart, predatory species of the sort that attacked Earth in Roland Emmerich's 1996 movie \"Independence Day\" were apex predators from space. Those nasty beasts had no concept of what anyone could loosely term empathy, much less \"good will toward men.\"",
+      "url": "https://phys.org/news/2026-12-parasitic-space-aliens-real-grinches.html"
+    },
+    {
+      "category": "Science",
+      "title": "Brain imprint offers clues to how Cretaceous flying reptiles sensed their wings during flight",
+      "source": "Phys.org - latest science and technology news stories",
+      "date": "Tue, 22 Dec 2026 12:00:06 EST",
+      "summary": "The identification in England of a new species of tapejarid—a group of pterosaurs, flying reptiles of the dinosaur era—has reshaped scientists' understanding of the group's evolutionary history. The study, published in the Zoological Journal of the Linnean Society, was led by an international team from Brazilian, British and Catalan research centers, including the Institut Català de Paleontologia Miquel Crusafont (ICP-CERCA).",
+      "url": "https://phys.org/news/2026-12-brain-imprint-clues-cretaceous-flying.html"
+    },
+    {
+      "category": "Science",
+      "title": "The dinosaur body plan began evolving before dinosaurs walked the Earth",
+      "source": "Phys.org - latest science and technology news stories",
+      "date": "Tue, 22 Dec 2026 11:40:10 EST",
+      "summary": "Dinosaurs evolved from a group of ancient reptiles known as archosaurs during the Triassic Period. However, exactly when and in what order they acquired their distinctive anatomical features is still the subject of considerable scientific debate. Now, a study of a 236-million-year-old reptile from Argentina suggests that some physical traits long thought to be unique to dinosaurs evolved before they ever walked the Earth.",
+      "url": "https://phys.org/news/2026-12-dinosaur-body-began-evolving-dinosaurs.html"
+    },
+    {
+      "category": "AI",
+      "title": "W3C Security incident of 19–20 December 2026",
+      "source": "Hacker News: Front Page",
+      "date": "Tue, 22 Dec 2026 16:23:26 +0000",
+      "summary": "Article URL: https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/\nComments URL: https://news.ycombinator.com/item?id=51009012\nPoints: 15\n# Comments: 1",
+      "url": "https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/"
+    },
+    {
       "category": "Space",
-      "title": " NASA working to fix faulty cooling unit on the International Space Station ",
+      "title": " Let's take a 'marvel-ous' journey across multiverse science for 'Avengers: Doomsday' ",
       "source": " Latest from Space.com ",
-      "date": "Tue, 22 Dec 2026 02:49:33 +0000",
-      "summary": "One of the ISS' two external cooling systems shut down unexpectedly today (Dec. 21), but the astronauts are safe and the orbiting lab is stable, NASA says.",
-      "url": "https://www.space.com/space-exploration/international-space-station/nasa-working-to-fix-faulty-cooling-unit-on-the-international-space-station"
+      "date": "Tue, 22 Dec 2026 16:00:00 +0000",
+      "summary": "As the heroes of the Marvel Cinematic Universe have discovered, the multiverse is a fascinating but dangerous concept. Space.com takes you on a trip through the multiverse, exploring scientific concepts of other universes.",
+      "url": "https://www.space.com/astronomy/dark-universe/lets-take-a-marvel-ous-journey-across-multiverse-science-for-avengers-doomsday"
+    },
+    {
+      "category": "Space",
+      "title": " 'Spaceballs: The New One' mocks 'Avengers: Doomsday' and Infinity Vision with latest trailer (video) ",
+      "source": " Latest from Space.com ",
+      "date": "Tue, 22 Dec 2026 16:00:00 +0000",
+      "summary": "\"We’re in the endgame now. Again.\"",
+      "url": "https://www.space.com/entertainment/space-movies-shows/spaceballs-the-new-one-mocks-avengers-doomsday-and-infinity-vision-with-latest-trailer-video"
     },
     {
       "category": "AI",
-      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
       "source": "Hacker News: Front Page",
-      "date": "Tue, 22 Dec 2026 02:18:16 +0000",
-      "summary": "Article URL: https://mutable.cc/blog/deepseek-is-crushing-anthropic/\nComments URL: https://news.ycombinator.com/item?id=51000839\nPoints: 8\n# Comments: 1",
-      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/"
+      "date": "Tue, 22 Dec 2026 15:58:09 +0000",
+      "summary": "Article URL: https://mistral.ai/news/mistral-discovery/\nComments URL: https://news.ycombinator.com/item?id=51008586\nPoints: 245\n# Comments: 61",
+      "url": "https://mistral.ai/news/mistral-discovery/"
+    },
+    {
+      "category": "Space",
+      "title": "Space Out in the Large Magellanic Cloud",
+      "source": "NASA",
+      "date": "Tue, 22 Dec 2026 15:57:10 +0000",
+      "summary": "The Large Magellanic Cloud (LMC) sparkles with stars in this image captured by NASA’s Nancy Grace Roman Space Telescope and released December 2026. The LMC, a satellite galaxy of our Milky Way, is so large and near that it spans a sky area twice as tall and 10 times wider than a full moon covers. […]",
+      "url": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/"
     },
     {
       "category": "AI",
-      "title": "Kimi K3.2 Flash",
+      "title": "Show HN: Native macOS Immich App",
       "source": "Hacker News: Front Page",
-      "date": "Tue, 22 Dec 2026 02:10:43 +0000",
-      "summary": "Article URL: https://www.kimi.ai/blog/kimi-k3-2-flash\nComments URL: https://news.ycombinator.com/item?id=51000756\nPoints: 84\n# Comments: 18",
-      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash"
+      "date": "Tue, 22 Dec 2026 15:53:08 +0000",
+      "summary": "I've been hosting an Immich instance for a while now, and the mobile apps are just okay. However, coming from Photos.app on a Mac, I missed having a real, native Mac app. So, I tried to make one. Check it out! The TestFlight link on the page is free.\nComments URL: https://news.ycombinator.com/item?id=51008514\nPoints: 17\n# Comments: 3",
+      "url": "https://semblense.ricobeck.de"
+    },
+    {
+      "category": "Science",
+      "title": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
+      "source": "All Top News -- ScienceDaily",
+      "date": "Tue, 22 Dec 2026 10:37:12 EST",
+      "summary": "Naturally occurring compounds found in sea squirts improved memory, reduced brain inflammation, and stimulated youthful hair growth in aged mice. The findings suggest that plasmalogens could potentially help reverse age-related cognitive decline and promote brain regeneration.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm"
     },
     {
       "category": "AI",
-      "title": "Bike Around NYC",
-      "source": "Hacker News: Front Page",
-      "date": "Tue, 22 Dec 2026 01:48:30 +0000",
-      "summary": "Article URL: https://bikenyc.netlify.app/\nComments URL: https://news.ycombinator.com/item?id=51000559\nPoints: 5\n# Comments: 2",
-      "url": "https://bikenyc.netlify.app/"
+      "title": "Uh-oh—Congress is no longer reaffirming support for its favorite rocket",
+      "source": "Ars Technica",
+      "date": "Tue, 22 Dec 2026 15:22:25 +0000",
+      "summary": "Because I’m tall enough, I’m orange enough, but doggone it, Senators no longer like me.",
+      "url": "https://arstechnica.com/space/2026/12/congress-is-no-longer-reaffirming-the-space-launch-system/"
     },
     {
       "category": "Science",
-      "title": "'Dumping carcasses of raw meat onto our table': What happened to mathematics in 2026",
-      "source": "Phys.org - latest science and technology news stories",
-      "date": "Mon, 21 Dec 2026 20:20:01 EST",
-      "summary": "2026 has been a frighteningly eventful year for mathematics and artificial intelligence (AI). It started with excitement: a small flurry of new results proved with AI assistance.",
-      "url": "https://phys.org/news/2026-12-dumping-carcasses-raw-meat-table.html"
+      "title": " Are these the world’s oldest known poison weapons? ",
+      "source": " Latest from Live Science ",
+      "date": "Tue, 22 Dec 2026 15:00:00 +0000",
+      "summary": "A handful of 60,000-year-old arrow tips unearthed in a South African rock shelter are the oldest evidence of poison weapons in the world, a new study finds.",
+      "url": "https://www.livescience.com/archaeology/are-these-the-worlds-oldest-known-poison-weapons"
+    },
+    {
+      "category": "Space",
+      "title": " Goodbye, Terra! NASA satellite takes final look at Earth before powering off forever | Space photo of the day for Dec. 22, 2026 ",
+      "source": " Latest from Space.com ",
+      "date": "Tue, 22 Dec 2026 15:00:00 +0000",
+      "summary": "NASA's Terra satellite captured its last image of Earth in this snapshot, which shows the Gulf Coast from the Texas Coastal Bend to the Mississippi River Delta.",
+      "url": "https://www.space.com/astronomy/earth/goodbye-terra-nasa-satellite-takes-final-look-at-earth-before-powering-off-forever-space-photo-of-the-day-for-dec-22-2026"
+    },
+    {
+      "category": "AI",
+      "title": "\"Pervert glasses\" are just the start of the wearable surveillance nightmare",
+      "source": "Ars Technica",
+      "date": "Tue, 22 Dec 2026 14:12:21 +0000",
+      "summary": "Companies are trying to make smart glasses less creepy. But they're not the only devices recording everything around you.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/pervert-glasses-are-just-the-start-of-the-wearable-surveillance-nightmare/"
     },
     {
       "category": "Science",
-      "title": "New tissue culture method sheds light on how trees make wood",
-      "source": "Phys.org - latest science and technology news stories",
-      "date": "Mon, 21 Dec 2026 19:40:04 EST",
-      "summary": "Ginkgo trees have long been considered unique for being the last surviving members of a lineage older than flowering plants. But now, researchers from Japan have shown that these living fossils build their water-transporting system using genetic programming similar to that of flowering plants.",
-      "url": "https://phys.org/news/2026-12-tissue-culture-method-trees-wood.html"
+      "title": " In record-breaking experiment, physicists put the heaviest object yet into a near-quantum state ",
+      "source": " Latest from Live Science ",
+      "date": "Tue, 22 Dec 2026 14:00:00 +0000",
+      "summary": "Physicists tracked a tiny mirror, managing to capture its movements faster than its vibrations could blur the image. They squeezed its jitters to within 7% of the quantum limit, making progress toward testing how gravity affects quantum objects.",
+      "url": "https://www.livescience.com/physics-mathematics/quantum-physics/in-record-breaking-experiment-physicists-put-the-heaviest-object-yet-into-a-near-quantum-state"
     },
     {
       "category": "Science",
-      "title": "Titanium catalyst breaks down polyester in bottles and clothing into reusable chemicals",
-      "source": "Phys.org - latest science and technology news stories",
-      "date": "Mon, 21 Dec 2026 19:20:05 EST",
-      "summary": "Researchers have developed an efficient method for the exclusive catalytic chemical conversion of polyesters, including PET (polyethylene terephthalate), using alcohols. This method can be applied to the exclusive chemical recycling and upcycling of both textile and plastic waste mixtures. The findings were published in JACS Au.",
-      "url": "https://phys.org/news/2026-12-titanium-catalyst-polyester-bottles-reusable.html"
+      "title": "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
+      "source": "All Top News -- ScienceDaily",
+      "date": "Tue, 22 Dec 2026 08:59:40 EST",
+      "summary": "Scientists analyzing Apollo 17 samples discovered a mysterious sulfur signature unlike anything found on Earth. It could reveal evidence of the Moon’s ancient atmosphere or preserve chemical traces of the planetary collision that created it.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm"
+    },
+    {
+      "category": "Science",
+      "title": " Some experts say we need to treat AI as if it were conscious. The implications are dangerous. ",
+      "source": " Latest from Live Science ",
+      "date": "Tue, 22 Dec 2026 13:00:00 +0000",
+      "summary": "If AI companies truly thought their chatbots were conscious, shutting one off would be morally equivalent to killing a human being.",
+      "url": "https://www.livescience.com/technology/artificial-intelligence/ai-companies-dont-seriously-think-their-chatbots-might-be-conscious-heres-the-proof-opinion"
+    },
+    {
+      "category": "Biblical Studies",
+      "title": "When Was Jesus Born—B.C. or A.D.?",
+      "source": "Biblical Archaeology Society",
+      "date": "Tue, 22 Dec 2026 12:00:58 +0000",
+      "summary": "In which year was Jesus born? While this is sometimes debated, the majority of New Testament scholars place Jesus’ birth in 4 B.C. or before. \nThe post When Was Jesus Born—B.C. or A.D.? appeared first on Biblical Archaeology Society.",
+      "url": "https://www.biblicalarchaeology.org/daily/people-cultures-in-the-bible/jesus-historical-jesus/when-was-jesus-born-bc-or-ad/"
+    },
+    {
+      "category": "Biblical Studies",
+      "title": "How Bad Was Jezebel?",
+      "source": "Biblical Archaeology Society",
+      "date": "Tue, 22 Dec 2026 12:00:01 +0000",
+      "summary": "For more than two thousand years, Jezebel has been saddled with a reputation as the bad girl of the Bible, the wickedest of women. But just how depraved was she?\nThe post How Bad Was Jezebel? appeared first on Biblical Archaeology Society.",
+      "url": "https://www.biblicalarchaeology.org/daily/people-cultures-in-the-bible/people-in-the-bible/how-bad-was-jezebel/"
+    },
+    {
+      "category": "Theology",
+      "title": "When Christmas Lets You Down. Again.",
+      "source": "The Gospel Coalition",
+      "date": "Tue, 22 Dec 2026 05:06:00 +0000",
+      "summary": "Jesus offers rest in himself, the kind of rest only the God of the universe can give.",
+      "url": "https://www.thegospelcoalition.org/article/christmas-lets-down-again/"
+    },
+    {
+      "category": "Space",
+      "title": "APOD: 2026 December 22 – Stars Dance and Sing with Gaia",
+      "source": "NASA",
+      "date": "Tue, 22 Dec 2026 05:05:00 +0000",
+      "summary": "APOD Science APOD APOD: 2026 December 22 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Stars Dance and […]",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/"
+    },
+    {
+      "category": "Theology",
+      "title": "Why the West Needs More than Cultural Christianity",
+      "source": "The Gospel Coalition",
+      "date": "Tue, 22 Dec 2026 05:02:00 +0000",
+      "summary": "‘The Age of Reconstruction’ reminds us what we lose if Western civilization fails and that we need a robust Christianity to sustain it.",
+      "url": "https://www.thegospelcoalition.org/reviews/age-reconstruction-civilization/"
+    },
+    {
+      "category": "Theology",
+      "title": "Was Mary Really the Mother of God?",
+      "source": "The Gospel Coalition",
+      "date": "Tue, 22 Dec 2026 05:00:00 +0000",
+      "summary": "Protestants need not shrink back from the claim that Mary is the mother of God.",
+      "url": "https://www.thegospelcoalition.org/article/was-mary-mother-god/"
+    },
+    {
+      "category": "AI",
+      "title": "Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats.",
+      "source": "Ars Technica",
+      "date": "Tue, 22 Dec 2026 03:49:39 +0000",
+      "summary": "\"This vehicle, it’s operational, and it’s time to really start to scale.\"",
+      "url": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/"
+    },
+    {
+      "category": "AI",
+      "title": "Opening an OpenAI Office in Canada",
+      "source": "OpenAI News",
+      "date": "Tue, 22 Dec 2026 00:00:00 GMT",
+      "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada"
     },
     {
       "category": "Space",
@@ -67,84 +211,12 @@
       "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/"
     },
     {
-      "category": "AI",
-      "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
-      "source": "Ars Technica",
-      "date": "Mon, 21 Dec 2026 22:11:56 +0000",
-      "summary": "A clever workaround strips AI summaries while preserving useful search tools.",
-      "url": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/"
-    },
-    {
-      "category": "Space",
-      "title": "NASA Awards Contracts to Expand Moon Base Development",
-      "source": "NASA",
-      "date": "Mon, 21 Dec 2026 22:06:50 +0000",
-      "summary": "NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 (Lunar Infrastructure Demonstration-1) payload developed by Northrop Grumman to the lunar South Pole region as part of the first phase of Moon Base development. The contract, including two options, is valued at approximately $160 million for integration, testing, and delivering LID-1 to the lunar surface […]",
-      "url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/"
-    },
-    {
       "category": "History",
       "title": "John Adams Goes to Mass",
       "source": "Journal of the American Revolution",
       "date": "Mon, 21 Dec 2026 21:51:32 +0000",
       "summary": "He was in a mood. But then again, when wasn’t John Adams in a mood? At this moment though, perhaps few could blame him. Thirty-eight years old, he had never been so far away from his home and his family, nor for so very long. He and his fellow delegates had left the Boston area […]\nThe post John Adams Goes to Mass appeared first on Journal of the American Revolution.",
       "url": "https://allthingsliberty.com/2026/12/john-adams-goes-to-mass/"
-    },
-    {
-      "category": "Space",
-      "title": " SpaceX launches Starship Flight 16 megarocket, catches giant booster in double landing attempt (video) ",
-      "source": " Latest from Space.com ",
-      "date": "Mon, 21 Dec 2026 21:48:39 +0000",
-      "summary": "For the first time in nearly two years, SpaceX has recovered the first stage of its Starship megarocket —and it has a chance to complete a historic double-catch tomorrow (Dec. 22).",
-      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-super-heavy-catch-starlink-satellites"
-    },
-    {
-      "category": "AI",
-      "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
-      "source": "Ars Technica",
-      "date": "Mon, 21 Dec 2026 21:44:38 +0000",
-      "summary": "Developers are turning free data export into shareable cards.",
-      "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/"
-    },
-    {
-      "category": "AI",
-      "title": "Avengers: Doomsday doesn't deserve the hate—it's also not really a great movie",
-      "source": "Ars Technica",
-      "date": "Mon, 21 Dec 2026 21:31:05 +0000",
-      "summary": "There are some nice set pieces and poignant moments, but the parts never add up to a compelling whole.",
-      "url": "https://arstechnica.com/culture/2026/12/avengers-doomsday-doesnt-deserve-the-hate-its-also-not-really-a-great-movie/"
-    },
-    {
-      "category": "Space",
-      "title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
-      "source": "NASA",
-      "date": "Mon, 21 Dec 2026 21:27:20 +0000",
-      "summary": "Visitors to Orlando International Airport in Florida can experience the Moon through the eyes of the Artemis II astronauts in “Moon Joy,” a new NASA photography exhibit featuring images selected by the crew and accompanied by their personal reflections. NASA astronauts Reid Wiseman, Victor Glover, and Christina Koch, along with CSA (Canadian Space Agency) astronaut […]",
-      "url": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/"
-    },
-    {
-      "category": "Space",
-      "title": " 'Aliens' and 'The Terminator' actor Lance Henriksen has died at 86 ",
-      "source": " Latest from Space.com ",
-      "date": "Mon, 21 Dec 2026 21:19:08 +0000",
-      "summary": "\"Family and friends will remember his generous spirit, his impish and often irreverent sense of humor, and his fearless heart.\"",
-      "url": "https://www.space.com/entertainment/space-movies-shows/aliens-and-the-terminator-actor-lance-henriksen-has-died-at-86"
-    },
-    {
-      "category": "Science",
-      "title": " The Clovis may have overlapped with another ice age group in Wyoming 12,900 years ago, controversial study claims ",
-      "source": " Latest from Live Science ",
-      "date": "Mon, 21 Dec 2026 19:30:43 +0000",
-      "summary": "Archaeologists found Clovis and Folsom spearpoints together in the same 12,900-year-old Wyoming sediment layer.",
-      "url": "https://www.livescience.com/archaeology/americas/the-clovis-may-have-overlapped-with-another-ice-age-group-in-wyoming-12-900-years-ago-controversial-study-claims"
-    },
-    {
-      "category": "Science",
-      "title": " Humpback whale mom's heartbreaking behavior captured in first-of-its-kind footage ",
-      "source": " Latest from Live Science ",
-      "date": "Mon, 21 Dec 2026 15:00:00 +0000",
-      "summary": "Researchers in Australia captured footage of a female humpback whale repeatedly diving to make eye contact with her stillborn calf and lying next to its body on the seafloor.",
-      "url": "https://www.livescience.com/animals/whales/humpback-whale-moms-heartbreaking-behavior-captured-in-first-of-its-kind-footage"
     },
     {
       "category": "AI",
@@ -156,11 +228,11 @@
     },
     {
       "category": "Science",
-      "title": " 'Suddenly everything seemed possible': A cosmologist's 50-year search for the beginning of the universe could soon end with the James Webb telescope ",
-      "source": " Latest from Live Science ",
-      "date": "Mon, 21 Dec 2026 12:00:00 +0000",
-      "summary": "In this interview, cosmologist Richard Ellis describes his 50-year quest to study the earliest galaxies and what the paradigm-breaking James Webb telescope is revealing about the strangeness at the heart of our universe.",
-      "url": "https://www.livescience.com/space/cosmology/suddenly-everything-seemed-possible-veteran-cosmologist-richard-ellis-on-how-the-james-webb-telescope-could-end-his-50-year-search-for-the-beginning-of-the-universe"
+      "title": "Boosting one protein helps the brain clear its own Alzheimer’s plaques",
+      "source": "All Top News -- ScienceDaily",
+      "date": "Mon, 21 Dec 2026 07:31:27 EST",
+      "summary": "Scientists have unlocked a natural brain cleanup mechanism that removes existing Alzheimer’s-related plaques and preserves cognitive function in mice. The discovery could pave the way for therapies that harness the remarkable abilities of the brain’s own support cells.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm"
     },
     {
       "category": "Biblical Studies",
@@ -171,84 +243,12 @@
       "url": "https://www.biblicalarchaeology.org/daily/ancient-cultures/ancient-near-eastern-world/babylonian-house-of-the-priests-discovered/"
     },
     {
-      "category": "Science",
-      "title": "James Webb’s mysterious Little Red Dots may not be what we thought",
-      "source": "All Top News -- ScienceDaily",
-      "date": "Mon, 21 Dec 2026 06:10:21 EST",
-      "summary": "Astronomers propose that the mysterious Little Red Dots detected by James Webb may be ancient globular clusters in the making, powered by extraordinarily massive stars. This surprising connection could explain both the apparent disappearance of these enigmatic cosmic objects and the strange chemical composition of some of the universe’s oldest stars.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261219225145.htm"
-    },
-    {
-      "category": "Biblical Studies",
-      "title": "Israel Under Assyrian Rule",
-      "source": "Biblical Archaeology Society",
-      "date": "Mon, 21 Dec 2026 11:00:35 +0000",
-      "summary": "What can a burial tell us about Assyrian administrative control over ancient Israel? Maybe a lot more than we think. Publishing in the journal Tel […]\nThe post Israel Under Assyrian Rule appeared first on Biblical Archaeology Society.",
-      "url": "https://www.biblicalarchaeology.org/daily/ancient-cultures/ancient-israel/israel-under-assyrian-rule/"
-    },
-    {
-      "category": "Science",
-      "title": "One of the biggest ozone holes in nearly 50 years has formed over Antarctica",
-      "source": "All Top News -- ScienceDaily",
-      "date": "Mon, 21 Dec 2026 05:18:40 EST",
-      "summary": "Antarctica’s ozone hole has ballooned to one of its largest sizes in nearly half a century, driven by an unusually powerful and persistent polar vortex. Yet satellite observations reveal reassuring news: the ozone layer’s long-term recovery remains on track.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261220024128.htm"
-    },
-    {
-      "category": "Science",
-      "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15-fold",
-      "source": "All Top News -- ScienceDaily",
-      "date": "Mon, 21 Dec 2026 03:45:11 EST",
-      "summary": "Researchers discovered that supplying missing pollen nutrients enabled honeybee colonies to raise up to 15 times as many developing young to the pupal stage. More recent field trials of a related feed nearly halved winter colony losses, revealing the remarkable potential of improved bee nutrition.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm"
-    },
-    {
       "category": "AI",
       "title": "GPT-Ada helps physicists make progress on decades-old problems",
       "source": "OpenAI News",
       "date": "Mon, 21 Dec 2026 06:00:00 GMT",
       "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
       "url": "https://openai.com/index/gpt-ada-physics"
-    },
-    {
-      "category": "AI",
-      "title": "The next generation of game development",
-      "source": "OpenAI News",
-      "date": "Mon, 21 Dec 2026 05:44:00 GMT",
-      "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
-      "url": "https://openai.com/index/next-generation-game-development"
-    },
-    {
-      "category": "Theology",
-      "title": "How ‘Dune’ Shows Us the Nature of Postmodern Religion",
-      "source": "The Gospel Coalition",
-      "date": "Mon, 21 Dec 2026 05:02:00 +0000",
-      "summary": "The remixed religiosity of ‘Dune’ reflects the syncretistic blending of faiths increasingly common in today’s world.",
-      "url": "https://www.thegospelcoalition.org/article/dune-nature-postmodern-religion/"
-    },
-    {
-      "category": "Theology",
-      "title": "Are You Teaching Your Kids to Worship Idols?",
-      "source": "The Gospel Coalition",
-      "date": "Mon, 21 Dec 2026 05:00:00 +0000",
-      "summary": "Our errant and sinful hearts can be more harmful to our children than the failings of the world.",
-      "url": "https://www.thegospelcoalition.org/article/teaching-kids-worship-idols/"
-    },
-    {
-      "category": "Biblical Studies",
-      "title": "Were Mary and Joseph Married or Engaged at Jesus’ Birth?",
-      "source": "Biblical Archaeology Society",
-      "date": "Sun, 20 Dec 2026 12:00:54 +0000",
-      "summary": "Were Mary and Joseph married or engaged when they traveled to Bethlehem? Biblical scholar Mark Wilson examines what the gospels say in this Bible History Daily guest post. \nThe post Were Mary and Joseph Married or Engaged at Jesus’ Birth? appeared first on Biblical Archaeology Society.",
-      "url": "https://www.biblicalarchaeology.org/daily/biblical-topics/bible-interpretation/were-mary-and-joseph-married-or-engaged-at-jesus-birth/"
-    },
-    {
-      "category": "Theology",
-      "title": "Jesus Came to Give Us Sight",
-      "source": "The Gospel Coalition",
-      "date": "Sun, 20 Dec 2026 05:02:00 +0000",
-      "summary": "Jesus’s power to open blind eyes compels us to see him for who he truly is: the Maker of all.",
-      "url": "https://www.thegospelcoalition.org/article/jesus-came-give-sight/"
     },
     {
       "category": "Theology",
