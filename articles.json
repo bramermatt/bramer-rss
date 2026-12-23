@@ -1,126 +1,174 @@
 {
-  "lastUpdated": "2026-12-23T01:54:08.012Z",
+  "lastUpdated": "2026-12-23T16:57:49.574Z",
   "articleCount": 39,
   "articles": [
     {
       "category": "Science",
-      "title": "Revisits signal serious interest, but motives shape who buys online",
+      "title": "Drought-tolerant variants discovered in Amazonian cacao trees",
       "source": "Phys.org - latest science and technology news stories",
-      "date": "Tue, 22 Dec 2026 20:40:02 EST",
-      "summary": "When people shop online, they rarely move in a straight line. They click on one option, read a few details about the product or service, move to another option, and then almost inevitably return to something they already saw.",
-      "url": "https://phys.org/news/2026-12-revisits-buys-online.html"
+      "date": "Wed, 23 Dec 2026 11:40:04 EST",
+      "summary": "Cacao trees on farms have a limited ability to adapt to our changing climate and, at the same time, are being attacked by persistent diseases. These two factors have caused a global shortage of cacao seeds—the unique and valuable ingredient needed to make chocolate. As weather conditions become more challenging, cacao trees that cannot adapt due to their genetic makeup will be vulnerable, risking farmers' livelihoods and the supply of cacao for chocolate.",
+      "url": "https://phys.org/news/2026-12-drought-tolerant-variants-amazonian-cacao.html"
     },
     {
       "category": "Science",
-      "title": "New method patterns water-loving and water-repelling zones on 3D objects",
+      "title": "Tiny quantum device turns hidden shifts in light into visible images",
       "source": "Phys.org - latest science and technology news stories",
-      "date": "Tue, 22 Dec 2026 20:20:01 EST",
-      "summary": "Fog harvesting uses specially engineered surfaces to obtain fresh water from tiny droplets suspended in air. However, designing efficient water-collecting surfaces with complex three-dimensional structures remains challenging. To address this issue, researchers have developed a method for creating precisely patterned water-attracting and water-repelling regions on 3D-printed objects. Their approach produced durable surfaces that greatly improved water collection, pointing to new possibilities for fog harvesting and other technologies that rely on precisely controlling liquid movement.",
-      "url": "https://phys.org/news/2026-12-method-patterns-repelling-zones-3d.html"
-    },
-    {
-      "category": "Science",
-      "title": "Law can be a strategic resource for business",
-      "source": "Phys.org - latest science and technology news stories",
-      "date": "Tue, 22 Dec 2026 20:00:01 EST",
-      "summary": "A doctoral dissertation in business law at the University of Vaasa explores legal knowledge as a source of value creation in organizations. Robert Bird's doctoral research argues that law should also be viewed as a strategic resource that enables business development, innovation and value creation.",
-      "url": "https://phys.org/news/2026-12-law-strategic-resource-business.html"
-    },
-    {
-      "category": "AI",
-      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-      "source": "Hacker News: Front Page",
-      "date": "Wed, 23 Dec 2026 00:28:03 +0000",
-      "summary": "On December 8, the page said:\n> What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs.\nhttps://web.archive.org/web/20261208220914/https://www.cloud...\nBy December 15 (the next archive.org snapshot), that sentence had been removed.\nhttps://web.archive.org/web/20261215162727/https://www.cloud...\nDoes anyone know what LLMs they're now training on customers' data?\nComments URL: https://news.ycombinator.com/item?id=51016411\nPoints: 94\n# Comments: 6",
-      "url": "https://news.ycombinator.com/item?id=51016411"
-    },
-    {
-      "category": "AI",
-      "title": "letting go of an identity",
-      "source": "Hacker News: Front Page",
-      "date": "Wed, 23 Dec 2026 00:22:09 +0000",
-      "summary": "Article URL: https://jaronpate.com/writing/2026/letting-go\nComments URL: https://news.ycombinator.com/item?id=51016339\nPoints: 56\n# Comments: 39",
-      "url": "https://jaronpate.com/writing/2026/letting-go"
-    },
-    {
-      "category": "AI",
-      "title": "What made Bell Labs special? (2012) [pdf]",
-      "source": "Hacker News: Front Page",
-      "date": "Wed, 23 Dec 2026 00:16:32 +0000",
-      "summary": "Article URL: https://sites.stat.columbia.edu/gelman/research/published/bell.pdf\nComments URL: https://news.ycombinator.com/item?id=51016262\nPoints: 17\n# Comments: 11",
-      "url": "https://sites.stat.columbia.edu/gelman/research/published/bell.pdf"
-    },
-    {
-      "category": "AI",
-      "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
-      "source": "Ars Technica",
-      "date": "Tue, 22 Dec 2026 23:14:44 +0000",
-      "summary": "Historically, NASA has moved quickly to address issues with the cooling system.",
-      "url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/"
-    },
-    {
-      "category": "AI",
-      "title": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
-      "source": "Ars Technica",
-      "date": "Tue, 22 Dec 2026 22:30:19 +0000",
-      "summary": "It turns out the holy grail of rocketry is not jeweled and golden. It's silver and black.",
-      "url": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/"
+      "date": "Wed, 23 Dec 2026 11:40:02 EST",
+      "summary": "Physicists have invented a minute quantum device that can reveal the invisible by unveiling phase information in light that the eye cannot distinguish, for example, in transparent cells. The new system is microscopic enough to be integrated onto a chip, unlike current systems that, although they can detect phase information, need bulky optical components with mechanical operation. The system is documented in Optica.",
+      "url": "https://phys.org/news/2026-12-tiny-quantum-device-hidden-shifts.html"
     },
     {
       "category": "Space",
-      "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
-      "source": "NASA",
-      "date": "Tue, 22 Dec 2026 22:28:49 +0000",
-      "summary": "NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy Space Center in Florida. The agency is targeting no earlier than 6 a.m. EST Monday, Dec. 28, to begin the multi-hour, approximately 4-mile […]",
-      "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/"
-    },
-    {
-      "category": "Space",
-      "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
-      "source": "NASA",
-      "date": "Tue, 22 Dec 2026 21:57:06 +0000",
-      "summary": "Editor’s note: This advisory was updated on Dec. 22, 2026, to reflect the latest coverage and U.S. spacewalk 102 start times. NASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, which help regulate temperatures, after one of the loops shutdown […]",
-      "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/"
+      "title": " NASA's X-59 jet makes its 50th flight | Space photo of the day for Dec. 23, 2026 ",
+      "source": " Latest from Space.com ",
+      "date": "Wed, 23 Dec 2026 16:25:26 +0000",
+      "summary": "NASA’s X-59 quiet supersonic research aircraft took to the air for the 50th time on Dec. 15, 2026, lifting off  from NASA’s Armstrong Flight Research Center in Edwards, California.",
+      "url": "https://www.space.com/astronomy/earth/nasas-x-59-jet-makes-its-50th-flight-space-photo-of-the-day-for-dec-23-2026"
     },
     {
       "category": "Science",
-      "title": " 'We can't show that … Oh, we're gonna show that': Ryan Reynolds narrates sea slug decapitation in upcoming 'Animal Oddballs' series ",
+      "title": "New insight into fungal tolerance points to better crop disease control",
+      "source": "Phys.org - latest science and technology news stories",
+      "date": "Wed, 23 Dec 2026 11:20:06 EST",
+      "summary": "Fungal pathogens are among the most serious threats to agricultural production and food security. They can infect virtually every part of the plant, including its roots, stems, leaves, flowers, fruits and seeds.",
+      "url": "https://phys.org/news/2026-12-insight-fungal-tolerance-crop-disease.html"
+    },
+    {
+      "category": "AI",
+      "title": "OpenAI also becomes unusable – what next?",
+      "source": "Hacker News: Front Page",
+      "date": "Wed, 23 Dec 2026 16:17:24 +0000",
+      "summary": "I'm maintaining a not-very-used-anymore tool for generating ext2 filesystems. I'd like it to continue to work well for people still interested. Today I was just trying to harden it a bit using Astra. My prompts got rejected and all my other (unrelated) sessions got failure messages.\nI already tried to apply to their \"Daybreak\" thing before, never heard of them back (maybe because I'm not a US citizen).\nWhat's the advised way of going forward nowadays ?\n> Error: cyber_policy: This content was flagged for possible cybersecurity risk. If this seems wrong, try rephrasing your request. If you’re doing authorized security work that requires more cyber permissive safeguards, apply for Daybreak access via https://platform.openai.com/settings/organization/status-and-access before retrying.\nEdit: and now I can't even reapply to Daybreak anymore:\n> Auth login details\n> request_id: XXXX\n> error_code: not_authorized\nComments URL: https://news.ycombinator.com/item?id=51025085\nPoints: 25\n# Comments: 17",
+      "url": "https://news.ycombinator.com/item?id=51025085"
+    },
+    {
+      "category": "Space",
+      "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+      "source": "NASA",
+      "date": "Wed, 23 Dec 2026 16:02:41 +0000",
+      "summary": "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols (a Martian day is 24 hours, 39 minutes), which is one more […]",
+      "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/"
+    },
+    {
+      "category": "AI",
+      "title": "US AI regulations, from principles to (a lack of) actions",
+      "source": "Ars Technica",
+      "date": "Wed, 23 Dec 2026 16:01:07 +0000",
+      "summary": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
+      "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/"
+    },
+    {
+      "category": "Space",
+      "title": " 5,253 days! NASA's Curiosity rover is now the longest-serving rover on Mars — and it's not done yet ",
+      "source": " Latest from Space.com ",
+      "date": "Wed, 23 Dec 2026 16:00:00 +0000",
+      "summary": "NASA's Curiosity Mars rover is still going strong after operating for more than 5,200 days on the Red Planet, with plans to climb even higher on a big mountain.",
+      "url": "https://www.space.com/astronomy/mars/5-253-days-nasas-curiosity-rover-is-now-the-longest-serving-rover-on-mars-and-its-not-done-yet"
+    },
+    {
+      "category": "Space",
+      "title": " 100 new gravitational wave signals rang across the universe whispering the secrets of black holes ",
+      "source": " Latest from Space.com ",
+      "date": "Wed, 23 Dec 2026 16:00:00 +0000",
+      "summary": "Scientists have \"heard\" 100 new gravitational wave signals that rang across millions of light-years whispering the secrets of black holes.",
+      "url": "https://www.space.com/astronomy/black-holes/100-new-gravitational-wave-signals-rang-across-the-universe-whispering-the-secrets-of-black-holes"
+    },
+    {
+      "category": "Space",
+      "title": "Christmas in Low Earth Orbit",
+      "source": "NASA",
+      "date": "Wed, 23 Dec 2026 15:53:02 +0000",
+      "summary": "NASA astronaut Anil Menon posted this image to X on Dec. 17, 2026, with the caption ” It’s beginning to look a lot like Christmas in low Earth orbit….” International Space Station crews have marked Thanksgiving, Christmas, Hanukkah, the new year, birthdays, and national holidays as they circle the planet every 90 minutes. Keep up […]",
+      "url": "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/"
+    },
+    {
+      "category": "AI",
+      "title": "Starship’s triumph in Texas this week is a victory for NASA, too",
+      "source": "Ars Technica",
+      "date": "Wed, 23 Dec 2026 15:34:47 +0000",
+      "summary": "Starship may be an absurd lunar lander, but NASA needs it to succeed.",
+      "url": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/"
+    },
+    {
+      "category": "AI",
+      "title": "We found the crypto wallets used to funnel hundreds of millions to Trump and his sons",
+      "source": "Ars Technica",
+      "date": "Wed, 23 Dec 2026 15:30:14 +0000",
+      "summary": "Artificial intelligence detected patterns across tens of thousands of transactions between dozens of accounts.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/"
+    },
+    {
+      "category": "Science",
+      "title": " Gross alert! Can you sit through 10 minutes of flesh-eating superworms stripping a skeleton clean? ",
       "source": " Latest from Live Science ",
-      "date": "Tue, 22 Dec 2026 21:09:47 +0000",
-      "summary": "Filmmakers captured the moment a sea slug separated its head from the rest of its body and survived in National Geographic's upcoming series \"Animal Oddballs,\" narrated by Ryan Reynolds.",
-      "url": "https://www.livescience.com/animals/mollusks/we-cant-show-that-oh-were-gonna-show-that-ryan-reynolds-narrates-sea-slug-decapitation-in-upcoming-animal-oddballs-series"
-    },
-    {
-      "category": "Space",
-      "title": " 'Dune: Part Three' confirms it: Denis Villeneuve's trilogy really is the 'Star Wars' of our times ",
-      "source": " Latest from Space.com ",
-      "date": "Tue, 22 Dec 2026 21:00:00 +0000",
-      "summary": "In a complicated world, the morally gray 'Dune' is the ideal space opera for now",
-      "url": "https://www.space.com/entertainment/space-movies-shows/dune-part-three-seals-it-denis-villeneuves-trilogy-really-is-the-star-wars-of-our-times"
+      "date": "Wed, 23 Dec 2026 15:00:00 +0000",
+      "summary": "Darkling beetle larvae, also known as superworms, can remove soft tissue from museum specimens that might otherwise be too delicate to clean with other methods.",
+      "url": "https://www.livescience.com/animals/insects/gross-alert-can-sit-through-10-minutes-of-flesh-eating-superworms-stripping-a-skeleton-clean"
     },
     {
       "category": "AI",
-      "title": "Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws",
-      "source": "Ars Technica",
-      "date": "Tue, 22 Dec 2026 20:54:28 +0000",
-      "summary": "Who cuts it better: Japan's dual-arm robots or helicopters with circular saws?",
-      "url": "https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws/"
+      "title": "GLM-5.4 Weights Released",
+      "source": "Hacker News: Front Page",
+      "date": "Wed, 23 Dec 2026 14:42:01 +0000",
+      "summary": "Article URL: https://huggingface.co/zai-org/GLM-5.4\nComments URL: https://news.ycombinator.com/item?id=51023701\nPoints: 209\n# Comments: 47",
+      "url": "https://huggingface.co/zai-org/GLM-5.4"
+    },
+    {
+      "category": "AI",
+      "title": "Calgary Compression Challenge",
+      "source": "Hacker News: Front Page",
+      "date": "Wed, 23 Dec 2026 14:32:22 +0000",
+      "summary": "Article URL: https://mattmahoney.net/dc/calgary.html\nComments URL: https://news.ycombinator.com/item?id=51023585\nPoints: 22\n# Comments: 2",
+      "url": "https://mattmahoney.net/dc/calgary.html"
+    },
+    {
+      "category": "Science",
+      "title": " What does 'absolute zero' mean? ",
+      "source": " Latest from Live Science ",
+      "date": "Wed, 23 Dec 2026 14:00:00 +0000",
+      "summary": "Pronunciation: ab-suh-LOOT' ZEER'-o",
+      "url": "https://www.livescience.com/physics-mathematics/science-word-of-the-day-absolute-zero"
+    },
+    {
+      "category": "Science",
+      "title": " Einstein's relativity rewrites decades-old rule of chemical bonding ",
+      "source": " Latest from Live Science ",
+      "date": "Wed, 23 Dec 2026 13:00:00 +0000",
+      "summary": "Chemists have found that the normal rules of chemical bonding fall apart when Einstein's relativity takes over.",
+      "url": "https://www.livescience.com/chemistry/einsteins-relativity-rewrites-decades-old-rule-of-chemical-bonding"
+    },
+    {
+      "category": "Biblical Studies",
+      "title": "Do Ancient Amulets Preserve the Earliest Christian Texts?",
+      "source": "Biblical Archaeology Society",
+      "date": "Wed, 23 Dec 2026 11:45:46 +0000",
+      "summary": "Sometime in the fifth century CE, in the Egyptian town of Oxyrhynchus, a woman named Joannia, daughter of Anastasia, was suffering from recurring fevers and […]\nThe post Do Ancient Amulets Preserve the Earliest Christian Texts? appeared first on Biblical Archaeology Society.",
+      "url": "https://www.biblicalarchaeology.org/daily/biblical-topics/bible-versions-and-translations/do-ancient-amulets-preserve-the-earliest-christian-texts/"
+    },
+    {
+      "category": "Biblical Studies",
+      "title": "Top Ten Biblical Archaeology Stories of 2025",
+      "source": "Biblical Archaeology Society",
+      "date": "Wed, 23 Dec 2026 11:00:33 +0000",
+      "summary": "What were the top ten biblical archaeology stories of 2025? As the year winds down, we look back at some of the most popular news stories published […]\nThe post Top Ten Biblical Archaeology Stories of 2025 appeared first on Biblical Archaeology Society.",
+      "url": "https://www.biblicalarchaeology.org/daily/archaeology-today/top-ten-biblical-archaeology-stories-of-2025/"
     },
     {
       "category": "Space",
-      "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
+      "title": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
       "source": "NASA",
-      "date": "Tue, 22 Dec 2026 20:29:55 +0000",
-      "summary": "2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning. This year NASA also announced plans for building humanity’s first Moon Base and launched its next-generation Nancy Grace Roman Space […]",
-      "url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/"
+      "date": "Wed, 23 Dec 2026 05:05:00 +0000",
+      "summary": "APOD Science APOD APOD: 2026 December 23 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. The Missing […]",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/"
     },
     {
-      "category": "Space",
-      "title": " NASA looks to legendary Apollo director Gene Kranz for advice on Moon Base command and control ",
-      "source": " Latest from Space.com ",
-      "date": "Tue, 22 Dec 2026 19:00:00 +0000",
-      "summary": "NASA welcomed back legendary Apollo flight director Gene Kranz for a discussion about the past and soon-to-be-future of command and control, with a focus on the moon.",
-      "url": "https://www.space.com/space-exploration/artemis/nasa-looks-to-legendary-apollo-director-gene-kranz-for-advice-on-moon-base-command-and-control"
+      "category": "Theology",
+      "title": "The Artist Who Couldn’t Stop Painting Peace",
+      "source": "The Gospel Coalition",
+      "date": "Wed, 23 Dec 2026 05:00:00 +0000",
+      "summary": "The genius of Edward Hicks’s paintings is that they hold both truths together: We want a peaceable kingdom, and we know how much we struggle to reach it.",
+      "url": "https://www.thegospelcoalition.org/article/artist-painting-peace/"
     },
     {
       "category": "AI",
@@ -132,35 +180,11 @@
     },
     {
       "category": "Science",
-      "title": " 'I spent the next decade second-guessing myself': How researchers discovered the first new US land mammal in 88 years ",
-      "source": " Latest from Live Science ",
-      "date": "Tue, 22 Dec 2026 18:58:43 +0000",
-      "summary": "The Miipʉvʉchi shrew (Sorex miipuvuchi) is the first U.S. land mammal to be discovered since 1938.",
-      "url": "https://www.livescience.com/animals/land-mammals/i-spent-the-next-decade-second-guessing-myself-how-researchers-discovered-the-first-new-us-land-mammal-in-88-years"
-    },
-    {
-      "category": "Space",
-      "title": " On this day in space! Dec. 22, 1966: The experimental HL-10 Lifting Body aircaft takes flight for the 1st time to test reentry vehicle concepts ",
-      "source": " Latest from Space.com ",
-      "date": "Tue, 22 Dec 2026 18:16:43 +0000",
-      "summary": "On Dec. 22, 1966, the strange HL-10 Lifting Body took its first flight over the California desert. Here's why it mattered.",
-      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-22-2026"
-    },
-    {
-      "category": "Science",
       "title": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
       "source": "All Top News -- ScienceDaily",
       "date": "Tue, 22 Dec 2026 10:37:12 EST",
       "summary": "Naturally occurring compounds found in sea squirts improved memory, reduced brain inflammation, and stimulated youthful hair growth in aged mice. The findings suggest that plasmalogens could potentially help reverse age-related cognitive decline and promote brain regeneration.",
       "url": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm"
-    },
-    {
-      "category": "Science",
-      "title": " Are these the world’s oldest known poison weapons? ",
-      "source": " Latest from Live Science ",
-      "date": "Tue, 22 Dec 2026 15:00:00 +0000",
-      "summary": "A handful of 60,000-year-old arrow tips unearthed in a South African rock shelter are the oldest evidence of poison weapons in the world, a new study finds.",
-      "url": "https://www.livescience.com/archaeology/are-these-the-worlds-oldest-known-poison-weapons"
     },
     {
       "category": "Science",
@@ -177,14 +201,6 @@
       "date": "Tue, 22 Dec 2026 12:00:58 +0000",
       "summary": "In which year was Jesus born? While this is sometimes debated, the majority of New Testament scholars place Jesus’ birth in 4 B.C. or before. \nThe post When Was Jesus Born—B.C. or A.D.? appeared first on Biblical Archaeology Society.",
       "url": "https://www.biblicalarchaeology.org/daily/people-cultures-in-the-bible/jesus-historical-jesus/when-was-jesus-born-bc-or-ad/"
-    },
-    {
-      "category": "Biblical Studies",
-      "title": "How Bad Was Jezebel?",
-      "source": "Biblical Archaeology Society",
-      "date": "Tue, 22 Dec 2026 12:00:01 +0000",
-      "summary": "For more than two thousand years, Jezebel has been saddled with a reputation as the bad girl of the Bible, the wickedest of women. But just how depraved was she?\nThe post How Bad Was Jezebel? appeared first on Biblical Archaeology Society.",
-      "url": "https://www.biblicalarchaeology.org/daily/people-cultures-in-the-bible/people-in-the-bible/how-bad-was-jezebel/"
     },
     {
       "category": "AI",
@@ -211,14 +227,6 @@
       "url": "https://www.thegospelcoalition.org/reviews/age-reconstruction-civilization/"
     },
     {
-      "category": "Theology",
-      "title": "Was Mary Really the Mother of God?",
-      "source": "The Gospel Coalition",
-      "date": "Tue, 22 Dec 2026 05:00:00 +0000",
-      "summary": "Protestants need not shrink back from the claim that Mary is the mother of God.",
-      "url": "https://www.thegospelcoalition.org/article/was-mary-mother-god/"
-    },
-    {
       "category": "AI",
       "title": "Opening an OpenAI Office in Canada",
       "source": "OpenAI News",
@@ -241,14 +249,6 @@
       "date": "Mon, 21 Dec 2026 07:31:27 EST",
       "summary": "Scientists have unlocked a natural brain cleanup mechanism that removes existing Alzheimer’s-related plaques and preserves cognitive function in mice. The discovery could pave the way for therapies that harness the remarkable abilities of the brain’s own support cells.",
       "url": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm"
-    },
-    {
-      "category": "Biblical Studies",
-      "title": "Babylonian House of the Priests Discovered",
-      "source": "Biblical Archaeology Society",
-      "date": "Mon, 21 Dec 2026 11:45:03 +0000",
-      "summary": "The ancient Sumerian city of Girsu (modern Tello) in southern Iraq is one of the earliest known cities in the world. Occupied from around 5000 […]\nThe post Babylonian House of the Priests Discovered appeared first on Biblical Archaeology Society.",
-      "url": "https://www.biblicalarchaeology.org/daily/ancient-cultures/ancient-near-eastern-world/babylonian-house-of-the-priests-discovered/"
     },
     {
       "category": "Theology",
