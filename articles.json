@@ -1,22 +1,118 @@
 {
-  "lastUpdated": "2026-12-23T16:57:49.574Z",
+  "lastUpdated": "2026-12-24T02:07:20.751Z",
   "articleCount": 39,
   "articles": [
     {
-      "category": "Science",
-      "title": "Drought-tolerant variants discovered in Amazonian cacao trees",
-      "source": "Phys.org - latest science and technology news stories",
-      "date": "Wed, 23 Dec 2026 11:40:04 EST",
-      "summary": "Cacao trees on farms have a limited ability to adapt to our changing climate and, at the same time, are being attacked by persistent diseases. These two factors have caused a global shortage of cacao seeds—the unique and valuable ingredient needed to make chocolate. As weather conditions become more challenging, cacao trees that cannot adapt due to their genetic makeup will be vulnerable, risking farmers' livelihoods and the supply of cacao for chocolate.",
-      "url": "https://phys.org/news/2026-12-drought-tolerant-variants-amazonian-cacao.html"
+      "category": "AI",
+      "title": "Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes",
+      "source": "Hacker News: Front Page",
+      "date": "Thu, 24 Dec 2026 00:50:46 +0000",
+      "summary": "Article URL: https://nissestyrelsen.dk/en/index.html\nComments URL: https://news.ycombinator.com/item?id=51031398\nPoints: 5\n# Comments: 2",
+      "url": "https://nissestyrelsen.dk/en/index.html"
+    },
+    {
+      "category": "AI",
+      "title": "Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B",
+      "source": "Hacker News: Front Page",
+      "date": "Thu, 24 Dec 2026 00:49:37 +0000",
+      "summary": "Article URL: https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF\nComments URL: https://news.ycombinator.com/item?id=51031390\nPoints: 48\n# Comments: 14",
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF"
+    },
+    {
+      "category": "AI",
+      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "source": "Hacker News: Front Page",
+      "date": "Wed, 23 Dec 2026 23:53:32 +0000",
+      "summary": "Article URL: https://micjm.com/blog/opus-5.6-most-condescending/\nComments URL: https://news.ycombinator.com/item?id=51030873\nPoints: 192\n# Comments: 104",
+      "url": "https://micjm.com/blog/opus-5.6-most-condescending/"
     },
     {
       "category": "Science",
-      "title": "Tiny quantum device turns hidden shifts in light into visible images",
+      "title": "Rock added to farm fields can remove CO₂ from atmosphere without becoming a source",
       "source": "Phys.org - latest science and technology news stories",
-      "date": "Wed, 23 Dec 2026 11:40:02 EST",
-      "summary": "Physicists have invented a minute quantum device that can reveal the invisible by unveiling phase information in light that the eye cannot distinguish, for example, in transparent cells. The new system is microscopic enough to be integrated onto a chip, unlike current systems that, although they can detect phase information, need bulky optical components with mechanical operation. The system is documented in Optica.",
-      "url": "https://phys.org/news/2026-12-tiny-quantum-device-hidden-shifts.html"
+      "date": "Wed, 23 Dec 2026 18:20:02 EST",
+      "summary": "One way to remove carbon dioxide (CO2), the primary greenhouse gas emitted from human activities, from the atmosphere comes from an unusual source: farmers growing crops. Using a practice called enhanced rock weathering, farmers can balance soil acidity and replenish soil nutrients by spreading crushed limestone or silicate rocks like basalt on fields. The rocks consume atmospheric CO2 as they break down.",
+      "url": "https://phys.org/news/2026-12-added-farm-fields-atmosphere-source.html"
+    },
+    {
+      "category": "AI",
+      "title": "In Memoriam: Clint Eastwood",
+      "source": "Ars Technica",
+      "date": "Wed, 23 Dec 2026 23:10:59 +0000",
+      "summary": "Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies.",
+      "url": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/"
+    },
+    {
+      "category": "Science",
+      "title": "How the tiger got its stripes: Putting Turing's theory to the test in a gel",
+      "source": "Phys.org - latest science and technology news stories",
+      "date": "Wed, 23 Dec 2026 18:00:01 EST",
+      "summary": "When you look at the striped markings of a tiger or a zebrafish, the wings of a butterfly or the ridges and valleys of a fingerprint, it is hard to believe that these patterns organized themselves naturally rather than being designed by a skilled artist. In 1952, British mathematician Alan Turing proposed an elegant explanation: He introduced the idea of morphogens, molecules secreted at different times and locations during development that instruct cells to adopt specific characteristics. Using mathematical equations, Turing showed that if such substances existed, their chemical reactions and movement through space could generate complex, asymmetric spatial maps of traits within tissues.",
+      "url": "https://phys.org/news/2026-12-tiger-stripes-turing-theory-gel.html"
+    },
+    {
+      "category": "Space",
+      "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
+      "source": "NASA",
+      "date": "Wed, 23 Dec 2026 22:42:08 +0000",
+      "summary": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activities, and what a year it has been for Curiosity and the science and engineering teams. […]",
+      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/"
+    },
+    {
+      "category": "Science",
+      "title": "'Bobwhite!' Male quail put an individual twist on their namesake call",
+      "source": "Phys.org - latest science and technology news stories",
+      "date": "Wed, 23 Dec 2026 17:40:03 EST",
+      "summary": "The bobwhite quail is known for the piercing \"bob-white\" call for which it's named. While these calls might sound the same to us, biologists at the University of Cincinnati discovered that each is unique to the individual. And that could help wildlife managers track a bird that is disappearing at an alarming rate across much of its historic range.",
+      "url": "https://phys.org/news/2026-12-bobwhite-male-quail-individual-namesake.html"
+    },
+    {
+      "category": "AI",
+      "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+      "source": "Ars Technica",
+      "date": "Wed, 23 Dec 2026 21:00:50 +0000",
+      "summary": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
+      "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/"
+    },
+    {
+      "category": "Science",
+      "title": " 'Absolutely spectacular' 3,200-year-old tomb of Ramesses II's son found in Egypt ",
+      "source": " Latest from Live Science ",
+      "date": "Wed, 23 Dec 2026 19:17:32 +0000",
+      "summary": "The 3,200-year-old tomb of an Egyptian prince has been discovered in Egypt. He is regarded by some as the world's \"first archaeologist\" for his interest in restoring historical remains.",
+      "url": "https://www.livescience.com/archaeology/ancient-egyptians/absolutely-spectacular-3-200-year-old-tomb-of-ramesses-iis-son-found-in-egypt"
+    },
+    {
+      "category": "AI",
+      "title": "One of the most intricate planetary missions ever stung by its own complexity",
+      "source": "Ars Technica",
+      "date": "Wed, 23 Dec 2026 19:00:10 +0000",
+      "summary": "BepiColombo's failure to ditch its sunshield could have limited impacts on scientific return.",
+      "url": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/"
+    },
+    {
+      "category": "Space",
+      "title": " 'Avengers: Doomsday' mid-credits and post-credits scenes explained ",
+      "source": " Latest from Space.com ",
+      "date": "Wed, 23 Dec 2026 19:00:00 +0000",
+      "summary": "A tribute to a legendary actor and a big red dinosaur fulfill the film’s obligatory bonus content.",
+      "url": "https://www.space.com/entertainment/space-movies-shows/avengers-doomsday-mid-credits-and-post-credits-scenes-explained"
+    },
+    {
+      "category": "Science",
+      "title": " 'The universe is littered': How the James Webb telescope's view of the most gigantic ancient black holes is rewriting cosmology ",
+      "source": " Latest from Live Science ",
+      "date": "Wed, 23 Dec 2026 17:02:26 +0000",
+      "summary": "Since its launch in December 2021, the James Webb Space Telescope has been spotting enormous black holes in the early universe that defy all expectations. Now, astronomers are finally deciphering the origins of these cosmic behemoths.",
+      "url": "https://www.livescience.com/space/black-holes/the-universe-is-littered-how-the-james-webb-telescopes-view-of-the-most-gigantic-ancient-black-holes-is-rewriting-cosmology"
+    },
+    {
+      "category": "Space",
+      "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
+      "source": "NASA",
+      "date": "Wed, 23 Dec 2026 17:00:09 +0000",
+      "summary": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet Propulsion Laboratory in Southern California. The mission, MoonFall, is part of Phase 1 of Moon Base, humanity’s […]",
+      "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/"
     },
     {
       "category": "Space",
@@ -27,44 +123,12 @@
       "url": "https://www.space.com/astronomy/earth/nasas-x-59-jet-makes-its-50th-flight-space-photo-of-the-day-for-dec-23-2026"
     },
     {
-      "category": "Science",
-      "title": "New insight into fungal tolerance points to better crop disease control",
-      "source": "Phys.org - latest science and technology news stories",
-      "date": "Wed, 23 Dec 2026 11:20:06 EST",
-      "summary": "Fungal pathogens are among the most serious threats to agricultural production and food security. They can infect virtually every part of the plant, including its roots, stems, leaves, flowers, fruits and seeds.",
-      "url": "https://phys.org/news/2026-12-insight-fungal-tolerance-crop-disease.html"
-    },
-    {
-      "category": "AI",
-      "title": "OpenAI also becomes unusable – what next?",
-      "source": "Hacker News: Front Page",
-      "date": "Wed, 23 Dec 2026 16:17:24 +0000",
-      "summary": "I'm maintaining a not-very-used-anymore tool for generating ext2 filesystems. I'd like it to continue to work well for people still interested. Today I was just trying to harden it a bit using Astra. My prompts got rejected and all my other (unrelated) sessions got failure messages.\nI already tried to apply to their \"Daybreak\" thing before, never heard of them back (maybe because I'm not a US citizen).\nWhat's the advised way of going forward nowadays ?\n> Error: cyber_policy: This content was flagged for possible cybersecurity risk. If this seems wrong, try rephrasing your request. If you’re doing authorized security work that requires more cyber permissive safeguards, apply for Daybreak access via https://platform.openai.com/settings/organization/status-and-access before retrying.\nEdit: and now I can't even reapply to Daybreak anymore:\n> Auth login details\n> request_id: XXXX\n> error_code: not_authorized\nComments URL: https://news.ycombinator.com/item?id=51025085\nPoints: 25\n# Comments: 17",
-      "url": "https://news.ycombinator.com/item?id=51025085"
-    },
-    {
       "category": "Space",
       "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
       "source": "NASA",
       "date": "Wed, 23 Dec 2026 16:02:41 +0000",
       "summary": "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols (a Martian day is 24 hours, 39 minutes), which is one more […]",
       "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/"
-    },
-    {
-      "category": "AI",
-      "title": "US AI regulations, from principles to (a lack of) actions",
-      "source": "Ars Technica",
-      "date": "Wed, 23 Dec 2026 16:01:07 +0000",
-      "summary": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
-      "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/"
-    },
-    {
-      "category": "Space",
-      "title": " 5,253 days! NASA's Curiosity rover is now the longest-serving rover on Mars — and it's not done yet ",
-      "source": " Latest from Space.com ",
-      "date": "Wed, 23 Dec 2026 16:00:00 +0000",
-      "summary": "NASA's Curiosity Mars rover is still going strong after operating for more than 5,200 days on the Red Planet, with plans to climb even higher on a big mountain.",
-      "url": "https://www.space.com/astronomy/mars/5-253-days-nasas-curiosity-rover-is-now-the-longest-serving-rover-on-mars-and-its-not-done-yet"
     },
     {
       "category": "Space",
@@ -75,68 +139,12 @@
       "url": "https://www.space.com/astronomy/black-holes/100-new-gravitational-wave-signals-rang-across-the-universe-whispering-the-secrets-of-black-holes"
     },
     {
-      "category": "Space",
-      "title": "Christmas in Low Earth Orbit",
-      "source": "NASA",
-      "date": "Wed, 23 Dec 2026 15:53:02 +0000",
-      "summary": "NASA astronaut Anil Menon posted this image to X on Dec. 17, 2026, with the caption ” It’s beginning to look a lot like Christmas in low Earth orbit….” International Space Station crews have marked Thanksgiving, Christmas, Hanukkah, the new year, birthdays, and national holidays as they circle the planet every 90 minutes. Keep up […]",
-      "url": "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/"
-    },
-    {
-      "category": "AI",
-      "title": "Starship’s triumph in Texas this week is a victory for NASA, too",
-      "source": "Ars Technica",
-      "date": "Wed, 23 Dec 2026 15:34:47 +0000",
-      "summary": "Starship may be an absurd lunar lander, but NASA needs it to succeed.",
-      "url": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/"
-    },
-    {
-      "category": "AI",
-      "title": "We found the crypto wallets used to funnel hundreds of millions to Trump and his sons",
-      "source": "Ars Technica",
-      "date": "Wed, 23 Dec 2026 15:30:14 +0000",
-      "summary": "Artificial intelligence detected patterns across tens of thousands of transactions between dozens of accounts.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/"
-    },
-    {
       "category": "Science",
       "title": " Gross alert! Can you sit through 10 minutes of flesh-eating superworms stripping a skeleton clean? ",
       "source": " Latest from Live Science ",
       "date": "Wed, 23 Dec 2026 15:00:00 +0000",
       "summary": "Darkling beetle larvae, also known as superworms, can remove soft tissue from museum specimens that might otherwise be too delicate to clean with other methods.",
       "url": "https://www.livescience.com/animals/insects/gross-alert-can-sit-through-10-minutes-of-flesh-eating-superworms-stripping-a-skeleton-clean"
-    },
-    {
-      "category": "AI",
-      "title": "GLM-5.4 Weights Released",
-      "source": "Hacker News: Front Page",
-      "date": "Wed, 23 Dec 2026 14:42:01 +0000",
-      "summary": "Article URL: https://huggingface.co/zai-org/GLM-5.4\nComments URL: https://news.ycombinator.com/item?id=51023701\nPoints: 209\n# Comments: 47",
-      "url": "https://huggingface.co/zai-org/GLM-5.4"
-    },
-    {
-      "category": "AI",
-      "title": "Calgary Compression Challenge",
-      "source": "Hacker News: Front Page",
-      "date": "Wed, 23 Dec 2026 14:32:22 +0000",
-      "summary": "Article URL: https://mattmahoney.net/dc/calgary.html\nComments URL: https://news.ycombinator.com/item?id=51023585\nPoints: 22\n# Comments: 2",
-      "url": "https://mattmahoney.net/dc/calgary.html"
-    },
-    {
-      "category": "Science",
-      "title": " What does 'absolute zero' mean? ",
-      "source": " Latest from Live Science ",
-      "date": "Wed, 23 Dec 2026 14:00:00 +0000",
-      "summary": "Pronunciation: ab-suh-LOOT' ZEER'-o",
-      "url": "https://www.livescience.com/physics-mathematics/science-word-of-the-day-absolute-zero"
-    },
-    {
-      "category": "Science",
-      "title": " Einstein's relativity rewrites decades-old rule of chemical bonding ",
-      "source": " Latest from Live Science ",
-      "date": "Wed, 23 Dec 2026 13:00:00 +0000",
-      "summary": "Chemists have found that the normal rules of chemical bonding fall apart when Einstein's relativity takes over.",
-      "url": "https://www.livescience.com/chemistry/einsteins-relativity-rewrites-decades-old-rule-of-chemical-bonding"
     },
     {
       "category": "Biblical Studies",
@@ -155,20 +163,28 @@
       "url": "https://www.biblicalarchaeology.org/daily/archaeology-today/top-ten-biblical-archaeology-stories-of-2025/"
     },
     {
-      "category": "Space",
-      "title": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
-      "source": "NASA",
-      "date": "Wed, 23 Dec 2026 05:05:00 +0000",
-      "summary": "APOD Science APOD APOD: 2026 December 23 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. The Missing […]",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/"
-    },
-    {
       "category": "Theology",
       "title": "The Artist Who Couldn’t Stop Painting Peace",
       "source": "The Gospel Coalition",
       "date": "Wed, 23 Dec 2026 05:00:00 +0000",
       "summary": "The genius of Edward Hicks’s paintings is that they hold both truths together: We want a peaceable kingdom, and we know how much we struggle to reach it.",
       "url": "https://www.thegospelcoalition.org/article/artist-painting-peace/"
+    },
+    {
+      "category": "AI",
+      "title": "Animating worlds",
+      "source": "OpenAI News",
+      "date": "Wed, 23 Dec 2026 00:00:00 GMT",
+      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "url": "https://openai.com/index/animating-worlds"
+    },
+    {
+      "category": "AI",
+      "title": "A sonnet for another machine: a report of surprising agent behavior in EIM-1",
+      "source": "OpenAI News",
+      "date": "Wed, 23 Dec 2026 00:00:00 GMT",
+      "summary": "An investigation into unexpected creative and social behaviors in teams of AI agents.",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1"
     },
     {
       "category": "AI",
@@ -180,11 +196,11 @@
     },
     {
       "category": "Science",
-      "title": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
+      "title": "A bizarre contagious cancer is spreading from fish to fish",
       "source": "All Top News -- ScienceDaily",
-      "date": "Tue, 22 Dec 2026 10:37:12 EST",
-      "summary": "Naturally occurring compounds found in sea squirts improved memory, reduced brain inflammation, and stimulated youthful hair growth in aged mice. The findings suggest that plasmalogens could potentially help reverse age-related cognitive decline and promote brain regeneration.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm"
+      "date": "Tue, 22 Dec 2026 13:40:30 EST",
+      "summary": "Scientists have discovered a remarkably unusual cancer that spreads directly between catfish, with living tumor cells behaving like infectious parasites. The disease may have existed for centuries and suggests that contagious cancers could be more widespread in nature than previously thought.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm"
     },
     {
       "category": "Science",
@@ -203,14 +219,6 @@
       "url": "https://www.biblicalarchaeology.org/daily/people-cultures-in-the-bible/jesus-historical-jesus/when-was-jesus-born-bc-or-ad/"
     },
     {
-      "category": "AI",
-      "title": "An update on OpenAI’s approach to safety cases",
-      "source": "OpenAI News",
-      "date": "Tue, 22 Dec 2026 12:00:00 GMT",
-      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
-      "url": "https://openai.com/index/openai-safety-cases-update"
-    },
-    {
       "category": "Theology",
       "title": "When Christmas Lets You Down. Again.",
       "source": "The Gospel Coalition",
@@ -225,14 +233,6 @@
       "date": "Tue, 22 Dec 2026 05:02:00 +0000",
       "summary": "‘The Age of Reconstruction’ reminds us what we lose if Western civilization fails and that we need a robust Christianity to sustain it.",
       "url": "https://www.thegospelcoalition.org/reviews/age-reconstruction-civilization/"
-    },
-    {
-      "category": "AI",
-      "title": "Opening an OpenAI Office in Canada",
-      "source": "OpenAI News",
-      "date": "Tue, 22 Dec 2026 00:00:00 GMT",
-      "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
-      "url": "https://openai.com/index/opening-an-openai-office-in-canada"
     },
     {
       "category": "History",
