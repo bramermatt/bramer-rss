@@ -1,62 +1,142 @@
 {
-  "lastUpdated": "2026-12-25T02:01:21.351Z",
+  "lastUpdated": "2026-12-25T16:57:41.045Z",
   "articleCount": 39,
   "articles": [
     {
       "category": "AI",
-      "title": "Ombrine – a web browser written from scratch in Go",
+      "title": "Christmas HN Edition?",
       "source": "Hacker News: Front Page",
-      "date": "Thu, 24 Dec 2026 22:37:23 +0000",
-      "summary": "Article URL: https://github.com/ombrine/ombrine\nComments URL: https://news.ycombinator.com/item?id=51043687\nPoints: 51\n# Comments: 36",
-      "url": "https://github.com/ombrine/ombrine"
-    },
-    {
-      "category": "AI",
-      "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
-      "source": "Hacker News: Front Page",
-      "date": "Thu, 24 Dec 2026 21:58:46 +0000",
-      "summary": "Article URL: https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/\nComments URL: https://news.ycombinator.com/item?id=51043296\nPoints: 154\n# Comments: 45",
-      "url": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/"
-    },
-    {
-      "category": "AI",
-      "title": "A full 0-click AirDrop chain from a TLS bug",
-      "source": "Hacker News: Front Page",
-      "date": "Thu, 24 Dec 2026 21:42:31 +0000",
-      "summary": "Article URL: https://calif.io/research/airdrop\nComments URL: https://news.ycombinator.com/item?id=51043148\nPoints: 131\n# Comments: 32",
-      "url": "https://calif.io/research/airdrop"
-    },
-    {
-      "category": "Science",
-      "title": "JWST spots 'The Bazaar,' a group of early galaxies taking shape as a galaxy cluster core",
-      "source": "Phys.org - latest science and technology news stories",
-      "date": "Thu, 24 Dec 2026 15:20:05 EST",
-      "summary": "Astronomers have found a compact group of five galaxies at redshift 3.74, nicknamed \"The Bazaar.\" Just 1.7 billion years after the Big Bang, this group appears to be assembling into a brightest cluster galaxy (BCG). Observed with the James Webb Space Telescope (JWST), the system contains a massive central galaxy and several close companions, including a gas-rich merging galaxy hosting an active black hole. The discovery paper was posted to the arXiv preprint server on Dec. 8.",
-      "url": "https://phys.org/news/2026-12-jwst-bazaar-group-early-galaxies.html"
+      "date": "Fri, 25 Dec 2026 16:21:43 +0000",
+      "summary": "I noticed the numbers on HN are alternating red and green, is it just me? Love these Easter eggs. Wishing all much joy and love today, may you also appreciate life for the little things.\nComments URL: https://news.ycombinator.com/item?id=51050983\nPoints: 19\n# Comments: 10",
+      "url": "https://news.ycombinator.com/item?id=51050983"
     },
     {
       "category": "Space",
-      "title": " Astronauts on Christmas Eve spacewalk begin ISS cooling system fix but are thwarted by stuck fluid line ",
+      "title": " On this day in space! Dec. 25, 2004: Cassini spacecraft at Saturn deploys Huygens probe to land on Titan ",
       "source": " Latest from Space.com ",
-      "date": "Thu, 24 Dec 2026 19:08:06 +0000",
-      "summary": "NASA astronaut Anil Menon and Joshua Kutryk with the Canadian Space Agency performed a Christmas Eve spacewalk outside the International Space Station to begin replacing a failed coolant pump.",
-      "url": "https://www.space.com/space-exploration/international-space-station/astronauts-on-christmas-eve-spacewalk-begin-iss-cooling-system-fix-but-are-thwarted-by-stuck-fluid-line"
+      "date": "Fri, 25 Dec 2026 16:02:17 +0000",
+      "summary": "On Dec. 25, 2004, NASA's Cassini spacecraft dropped a lander named Huygens at Titan, Saturn's largest moon. Here's why it mattered.",
+      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-25-2026"
     },
     {
       "category": "Science",
-      "title": "Custom protein scaffolds guide crystal growth with atomic precision",
+      "title": "New mouse brain map offers a clearer picture of how mammalian brains are wired",
       "source": "Phys.org - latest science and technology news stories",
-      "date": "Thu, 24 Dec 2026 14:00:05 EST",
-      "summary": "Researchers at the UW Medicine Institute for Protein Design have taken a major step toward programming the assembly of inorganic materials: They've created proteins that can guide the growth of minerals and do so with atomic-level precision.",
-      "url": "https://phys.org/news/2026-12-custom-protein-scaffolds-crystal-growth.html"
+      "date": "Fri, 25 Dec 2026 11:00:02 EST",
+      "summary": "Scientists have spent decades working to understand how billions of interconnected brain cells produce everything from movement and memory to thought and behavior. Now, an international team that includes George Mason University researchers in a leading role has taken a major step toward that goal.",
+      "url": "https://phys.org/news/2026-12-mouse-brain-clearer-picture-mammalian.html"
     },
     {
       "category": "Space",
-      "title": " 'A historic decision': Europe pushing for greater autonomy in space, less reliance on the US ",
+      "title": " Explore the Christmas night sky: From a celestial cross to a heavenly manger ",
       "source": " Latest from Space.com ",
-      "date": "Thu, 24 Dec 2026 19:00:00 +0000",
-      "summary": "Growing geopolitical tensions, Russia's invasion of Ukraine and doubts about America's reliability have convinced Europe that it needs greater autonomy in space.",
-      "url": "https://www.space.com/space-exploration/a-historic-decision-europe-pushing-for-greater-autonomy-in-space-less-reliance-on-the-us"
+      "date": "Fri, 25 Dec 2026 15:56:46 +0000",
+      "summary": "From Orion's festive Christmas package to the Three Kings and the Shepherd's Star, the December sky is brimming with seasonal celestial treasures.",
+      "url": "https://www.space.com/stargazing/explore-the-christmas-night-sky-from-a-celestial-cross-to-a-heavenly-manger"
+    },
+    {
+      "category": "Space",
+      "title": " Astronauts beam Christmas cheer to the people of Earth: 'I've spent Christmas away a lot before, but never away from the planet' (video) ",
+      "source": " Latest from Space.com ",
+      "date": "Fri, 25 Dec 2026 15:53:27 +0000",
+      "summary": "Astronauts on the International Space Station may not be home for Christmas, but they are spreading the cheer high above Earth.",
+      "url": "https://www.space.com/space-exploration/international-space-station/astronauts-beam-christmas-cheer-to-the-people-of-earth-ive-spent-christmas-away-a-lot-before-but-never-away-from-the-planet-video"
+    },
+    {
+      "category": "AI",
+      "title": "Inference Cooperative is AI under users' control",
+      "source": "Hacker News: Front Page",
+      "date": "Fri, 25 Dec 2026 15:49:54 +0000",
+      "summary": "Article URL: https://docs.inference.coop/\nComments URL: https://news.ycombinator.com/item?id=51050669\nPoints: 28\n# Comments: 1",
+      "url": "https://docs.inference.coop/"
+    },
+    {
+      "category": "AI",
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "source": "Hacker News: Front Page",
+      "date": "Fri, 25 Dec 2026 15:34:21 +0000",
+      "summary": "Just read through Anthropic’s privacy policy\nhttps://www.anthropic.com/legal/privacy\nSection 10 says about my inputs and outputs:\nTo improve the Services and conduct research (excluding model training)\nSection 2 says:\n...to train and improve Anthropic AI models, unless you opt out through your account settings.\nQ: If I opt out, can they still use my traces to build RL environments to solve problems that are \"alike\" to mine?\nThat would explain these subsidized $20/$200 subscriptions.\nComments URL: https://news.ycombinator.com/item?id=51050528\nPoints: 60\n# Comments: 42",
+      "url": "https://news.ycombinator.com/item?id=51050528"
+    },
+    {
+      "category": "Science",
+      "title": " This youthful amphibian never grows up! ",
+      "source": " Latest from Live Science ",
+      "date": "Fri, 25 Dec 2026 15:00:00 +0000",
+      "summary": "Meet the critically endangered salamander that scientists are studying to understand how its remarkable regenerative abilities work.",
+      "url": "https://www.livescience.com/animals/amphibians/this-youthful-amphibian-never-grows-up"
+    },
+    {
+      "category": "Science",
+      "title": "Two intensely star-forming galaxies confirmed in the universe's first billion years",
+      "source": "Phys.org - latest science and technology news stories",
+      "date": "Fri, 25 Dec 2026 09:30:01 EST",
+      "summary": "In a new study led by Shuowen Jin of the Institut d'Astrophysique Spatiale—Université Paris-Saclay, astronomers have confirmed two exceptionally luminous, dust-obscured galaxies from when the universe was less than a billion years old. The two galaxies, AzTECC63 and S2COS-84, are forming stars at exceptional rates of around 1,000 and 2,300 times the sun's mass every year, respectively. Their paper was posted to the arXiv preprint server on Nov. 22.",
+      "url": "https://phys.org/news/2026-12-intensely-star-galaxies-universe-billion.html"
+    },
+    {
+      "category": "Science",
+      "title": " What does 'Brownian motion' mean? ",
+      "source": " Latest from Live Science ",
+      "date": "Fri, 25 Dec 2026 14:00:00 +0000",
+      "summary": "Pronunciation: BROW'-nee-an MOH'-shuhn",
+      "url": "https://www.livescience.com/physics-mathematics/science-word-of-the-day-brownian-motion"
+    },
+    {
+      "category": "Science",
+      "title": " 7 things the James Webb telescope taught us since its Christmas Day launch 5 years ago ",
+      "source": " Latest from Live Science ",
+      "date": "Fri, 25 Dec 2026 13:00:00 +0000",
+      "summary": "After more than a decade of delays, the $10 billion James Webb Space Telescope finally launched on Christmas Day 2021. Five years on, anxiety has given way to awe.",
+      "url": "https://www.livescience.com/space/5-years-since-launch-the-james-webb-telescope-has-revolutionized-our-view-of-the-universe"
+    },
+    {
+      "category": "Science",
+      "title": "Which molecular properties allow us to detect smells? It depends on the smell",
+      "source": "Phys.org - latest science and technology news stories",
+      "date": "Fri, 25 Dec 2026 07:00:01 EST",
+      "summary": "Smells are registered in the brain when airborne molecules activate receptors in the nose and the brain interprets the resulting pattern of signals. But scientists have long debated which molecular properties translate into odor signals. According to a new study, published in Physical Review E, different categories of smells rely on different properties for detection—and some rely on a distinct combination of properties.",
+      "url": "https://phys.org/news/2026-12-molecular-properties.html"
+    },
+    {
+      "category": "Biblical Studies",
+      "title": "The Nativity According to Luke",
+      "source": "Biblical Archaeology Society",
+      "date": "Fri, 25 Dec 2026 11:45:02 +0000",
+      "summary": "The Christmas portions of the gospel are, perhaps, the most beloved, and the most belabored, texts in the New Testament. Like works of art that […]\nThe post The Nativity According to Luke appeared first on Biblical Archaeology Society.",
+      "url": "https://www.biblicalarchaeology.org/daily/biblical-topics/bible-interpretation/the-nativity-according-to-luke/"
+    },
+    {
+      "category": "AI",
+      "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+      "source": "Ars Technica",
+      "date": "Fri, 25 Dec 2026 11:00:28 +0000",
+      "summary": "This holiday season, give the gift of repairability.",
+      "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/"
+    },
+    {
+      "category": "Space",
+      "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
+      "source": "NASA",
+      "date": "Fri, 25 Dec 2026 05:05:00 +0000",
+      "summary": "APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Star Forming Region […]",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/"
+    },
+    {
+      "category": "Theology",
+      "title": "Christmas in Dark Places",
+      "source": "The Gospel Coalition",
+      "date": "Fri, 25 Dec 2026 05:02:00 +0000",
+      "summary": "Real Christmas shines in the darkest of places.",
+      "url": "https://www.thegospelcoalition.org/podcasts/tgc-podcast/christmas-dark-places/"
+    },
+    {
+      "category": "Theology",
+      "title": "Babe in a Manger or King on a Throne? Yes.",
+      "source": "The Gospel Coalition",
+      "date": "Fri, 25 Dec 2026 05:00:00 +0000",
+      "summary": "Our lives must be patterned after Christ’s. We look for opportunities to humble ourselves and serve others.",
+      "url": "https://www.thegospelcoalition.org/article/babe-manger-king-throne/"
     },
     {
       "category": "AI",
@@ -67,60 +147,12 @@
       "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/"
     },
     {
-      "category": "Science",
-      "title": "Europe's love‑hate relationship with foie gras and why it's still on the Christmas menu",
-      "source": "Phys.org - latest science and technology news stories",
-      "date": "Thu, 24 Dec 2026 13:00:04 EST",
-      "summary": "Most French people eat foie gras, but for many, the once-revered delicacy comes with a side of doubt. Our research, published in the European Management Review, shows that the controversy is not just about the product itself but also about how the industry represents it.",
-      "url": "https://phys.org/news/2026-12-europe-lovehate-relationship-foie-gras.html"
-    },
-    {
-      "category": "Science",
-      "title": " Scientists have invented batteries you can eat, and they're shaped like noodles ",
-      "source": " Latest from Live Science ",
-      "date": "Thu, 24 Dec 2026 18:00:00 +0000",
-      "summary": "A new noodle-shape battery can be safely consumed, early animal tests suggest. Scientists hope to use the battery to power implanted medical devices.",
-      "url": "https://www.livescience.com/health/scientists-have-invented-batteries-you-can-eat-and-theyre-shaped-like-noodles"
-    },
-    {
-      "category": "Space",
-      "title": " 'What we're doing is truly revolutionary': Air-breathing, low-orbiting satellites could help solve space's sustainability crisis ",
-      "source": " Latest from Space.com ",
-      "date": "Thu, 24 Dec 2026 18:00:00 +0000",
-      "summary": "Forget orbital petrol stations: Future satellites could simply dip into the atmosphere to replenish their gas tank.",
-      "url": "https://www.space.com/space-exploration/satellites/what-were-doing-is-truly-revolutionary-air-breathing-low-orbiting-satellites-could-help-solve-spaces-sustainability-crisis"
-    },
-    {
-      "category": "Science",
-      "title": " 9 biggest Neanderthal findings of 2026, from an ancient stabbing victim to interior decorating with animal skulls ",
-      "source": " Latest from Live Science ",
-      "date": "Thu, 24 Dec 2026 16:00:00 +0000",
-      "summary": "Findings about our extinct relatives, the Neanderthals, continue to surprise us, especially those from 2026.",
-      "url": "https://www.livescience.com/archaeology/neanderthals/9-biggest-neanderthal-findings-of-2026-from-an-ancient-stabbing-victim-to-interior-decorating-with-animal-skulls"
-    },
-    {
       "category": "AI",
       "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
       "source": "Ars Technica",
       "date": "Thu, 24 Dec 2026 15:00:23 +0000",
       "summary": "Watching Earth from spacecraft to understand what living planets look like.",
       "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/"
-    },
-    {
-      "category": "Science",
-      "title": " Swarovski NL Pure 10x52 review: Can they master both birdwatching and stargazing? ",
-      "source": " Latest from Live Science ",
-      "date": "Thu, 24 Dec 2026 15:00:00 +0000",
-      "summary": "We already know Swarovski produces some outstanding optics — so could the NL Pure 10x52s be the perfect happy medium for both stargazing and birdwatching in one?",
-      "url": "https://www.livescience.com/products/optics/swarovski-nl-pure-10x52-review-can-they-master-both-birdwatching-and-stargazing"
-    },
-    {
-      "category": "AI",
-      "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
-      "source": "Ars Technica",
-      "date": "Thu, 24 Dec 2026 13:00:41 +0000",
-      "summary": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself.",
-      "url": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/"
     },
     {
       "category": "Science",
@@ -155,14 +187,6 @@
       "url": "https://www.thegospelcoalition.org/article/good-shepherd-helpless-sheep/"
     },
     {
-      "category": "Space",
-      "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
-      "source": "NASA",
-      "date": "Wed, 23 Dec 2026 22:42:08 +0000",
-      "summary": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activities, and what a year it has been for Curiosity and the science and engineering teams. […]",
-      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/"
-    },
-    {
       "category": "Biblical Studies",
       "title": "Do Ancient Amulets Preserve the Earliest Christian Texts?",
       "source": "Biblical Archaeology Society",
@@ -177,14 +201,6 @@
       "date": "Wed, 23 Dec 2026 11:00:33 +0000",
       "summary": "What were the top ten biblical archaeology stories of 2025? As the year winds down, we look back at some of the most popular news stories published […]\nThe post Top Ten Biblical Archaeology Stories of 2025 appeared first on Biblical Archaeology Society.",
       "url": "https://www.biblicalarchaeology.org/daily/archaeology-today/top-ten-biblical-archaeology-stories-of-2025/"
-    },
-    {
-      "category": "Theology",
-      "title": "The Artist Who Couldn’t Stop Painting Peace",
-      "source": "The Gospel Coalition",
-      "date": "Wed, 23 Dec 2026 05:00:00 +0000",
-      "summary": "The genius of Edward Hicks’s paintings is that they hold both truths together: We want a peaceable kingdom, and we know how much we struggle to reach it.",
-      "url": "https://www.thegospelcoalition.org/article/artist-painting-peace/"
     },
     {
       "category": "AI",
@@ -225,22 +241,6 @@
       "date": "Tue, 22 Dec 2026 08:59:40 EST",
       "summary": "Scientists analyzing Apollo 17 samples discovered a mysterious sulfur signature unlike anything found on Earth. It could reveal evidence of the Moon’s ancient atmosphere or preserve chemical traces of the planetary collision that created it.",
       "url": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm"
-    },
-    {
-      "category": "Biblical Studies",
-      "title": "When Was Jesus Born—B.C. or A.D.?",
-      "source": "Biblical Archaeology Society",
-      "date": "Tue, 22 Dec 2026 12:00:58 +0000",
-      "summary": "In which year was Jesus born? While this is sometimes debated, the majority of New Testament scholars place Jesus’ birth in 4 B.C. or before. \nThe post When Was Jesus Born—B.C. or A.D.? appeared first on Biblical Archaeology Society.",
-      "url": "https://www.biblicalarchaeology.org/daily/people-cultures-in-the-bible/jesus-historical-jesus/when-was-jesus-born-bc-or-ad/"
-    },
-    {
-      "category": "Theology",
-      "title": "When Christmas Lets You Down. Again.",
-      "source": "The Gospel Coalition",
-      "date": "Tue, 22 Dec 2026 05:06:00 +0000",
-      "summary": "Jesus offers rest in himself, the kind of rest only the God of the universe can give.",
-      "url": "https://www.thegospelcoalition.org/article/christmas-lets-down-again/"
     },
     {
       "category": "History",
