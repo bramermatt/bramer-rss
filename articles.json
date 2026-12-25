@@ -1,38 +1,94 @@
 {
-  "lastUpdated": "2026-12-24T16:57:18.134Z",
+  "lastUpdated": "2026-12-25T02:01:21.351Z",
   "articleCount": 39,
   "articles": [
     {
-      "category": "Science",
-      "title": "Wider pay gaps within unions can weaken their ability to collectively bargain",
-      "source": "Phys.org - latest science and technology news stories",
-      "date": "Thu, 24 Dec 2026 11:40:01 EST",
-      "summary": "Labor unions operate on challenging terrain in the U.S., trying to earn pay-and-benefits increases in settings where management is often focused on limiting compensation and public support is not guaranteed. A new study co-authored by MIT economists illuminates another challenge: Greater wage inequality within unions further limits their scope for collective action.",
-      "url": "https://phys.org/news/2026-12-wider-pay-gaps-unions-weaken.html"
+      "category": "AI",
+      "title": "Ombrine – a web browser written from scratch in Go",
+      "source": "Hacker News: Front Page",
+      "date": "Thu, 24 Dec 2026 22:37:23 +0000",
+      "summary": "Article URL: https://github.com/ombrine/ombrine\nComments URL: https://news.ycombinator.com/item?id=51043687\nPoints: 51\n# Comments: 36",
+      "url": "https://github.com/ombrine/ombrine"
     },
     {
       "category": "AI",
-      "title": "SpaceX employee died after pressured to work 80 hrs/wk, denied medical leave",
+      "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
       "source": "Hacker News: Front Page",
-      "date": "Thu, 24 Dec 2026 16:31:38 +0000",
-      "summary": "Article URL: https://www.nbcnews.com/news/us-news/spacex-employee-died-pressured-work-80-hours-week-denied-medical-leave-rcna616169\nComments URL: https://news.ycombinator.com/item?id=51039616\nPoints: 37\n# Comments: 1",
-      "url": "https://www.nbcnews.com/news/us-news/spacex-employee-died-pressured-work-80-hours-week-denied-medical-leave-rcna616169"
+      "date": "Thu, 24 Dec 2026 21:58:46 +0000",
+      "summary": "Article URL: https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/\nComments URL: https://news.ycombinator.com/item?id=51043296\nPoints: 154\n# Comments: 45",
+      "url": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/"
+    },
+    {
+      "category": "AI",
+      "title": "A full 0-click AirDrop chain from a TLS bug",
+      "source": "Hacker News: Front Page",
+      "date": "Thu, 24 Dec 2026 21:42:31 +0000",
+      "summary": "Article URL: https://calif.io/research/airdrop\nComments URL: https://news.ycombinator.com/item?id=51043148\nPoints: 131\n# Comments: 32",
+      "url": "https://calif.io/research/airdrop"
     },
     {
       "category": "Science",
-      "title": "Ultrastrong fields reveal a fractional magnetization plateau in a kagome quantum magnet",
+      "title": "JWST spots 'The Bazaar,' a group of early galaxies taking shape as a galaxy cluster core",
       "source": "Phys.org - latest science and technology news stories",
-      "date": "Thu, 24 Dec 2026 11:20:06 EST",
-      "summary": "An international research team has observed a 5/9 fractional magnetization plateau in a kagome quantum magnet for the first time. Using ultrahigh magnetic fields of up to 120 teslas (T) at the Institute for Solid State Physics (ISSP) of the University of Tokyo, the researchers identified this exotic quantum state, providing new insights into the quantum behavior of geometrically frustrated magnets.",
-      "url": "https://phys.org/news/2026-12-ultrastrong-fields-reveal-fractional-magnetization.html"
+      "date": "Thu, 24 Dec 2026 15:20:05 EST",
+      "summary": "Astronomers have found a compact group of five galaxies at redshift 3.74, nicknamed \"The Bazaar.\" Just 1.7 billion years after the Big Bang, this group appears to be assembling into a brightest cluster galaxy (BCG). Observed with the James Webb Space Telescope (JWST), the system contains a massive central galaxy and several close companions, including a gas-rich merging galaxy hosting an active black hole. The discovery paper was posted to the arXiv preprint server on Dec. 8.",
+      "url": "https://phys.org/news/2026-12-jwst-bazaar-group-early-galaxies.html"
+    },
+    {
+      "category": "Space",
+      "title": " Astronauts on Christmas Eve spacewalk begin ISS cooling system fix but are thwarted by stuck fluid line ",
+      "source": " Latest from Space.com ",
+      "date": "Thu, 24 Dec 2026 19:08:06 +0000",
+      "summary": "NASA astronaut Anil Menon and Joshua Kutryk with the Canadian Space Agency performed a Christmas Eve spacewalk outside the International Space Station to begin replacing a failed coolant pump.",
+      "url": "https://www.space.com/space-exploration/international-space-station/astronauts-on-christmas-eve-spacewalk-begin-iss-cooling-system-fix-but-are-thwarted-by-stuck-fluid-line"
     },
     {
       "category": "Science",
-      "title": "Model screens CO₂ storage scenarios faster than full-physics simulations",
+      "title": "Custom protein scaffolds guide crystal growth with atomic precision",
       "source": "Phys.org - latest science and technology news stories",
-      "date": "Thu, 24 Dec 2026 11:20:04 EST",
-      "summary": "Long-term geological CO₂ storage depends on knowing how much injected carbon remains mobile and how much becomes dissolved, residually trapped or mineralized. Full-physics reservoir simulations can provide this information, but they are computationally expensive and difficult to use for rapid screening across many scenarios.",
-      "url": "https://phys.org/news/2026-12-screens-storage-scenarios-faster-full.html"
+      "date": "Thu, 24 Dec 2026 14:00:05 EST",
+      "summary": "Researchers at the UW Medicine Institute for Protein Design have taken a major step toward programming the assembly of inorganic materials: They've created proteins that can guide the growth of minerals and do so with atomic-level precision.",
+      "url": "https://phys.org/news/2026-12-custom-protein-scaffolds-crystal-growth.html"
+    },
+    {
+      "category": "Space",
+      "title": " 'A historic decision': Europe pushing for greater autonomy in space, less reliance on the US ",
+      "source": " Latest from Space.com ",
+      "date": "Thu, 24 Dec 2026 19:00:00 +0000",
+      "summary": "Growing geopolitical tensions, Russia's invasion of Ukraine and doubts about America's reliability have convinced Europe that it needs greater autonomy in space.",
+      "url": "https://www.space.com/space-exploration/a-historic-decision-europe-pushing-for-greater-autonomy-in-space-less-reliance-on-the-us"
+    },
+    {
+      "category": "AI",
+      "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
+      "source": "Ars Technica",
+      "date": "Thu, 24 Dec 2026 18:44:38 +0000",
+      "summary": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs",
+      "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/"
+    },
+    {
+      "category": "Science",
+      "title": "Europe's love‑hate relationship with foie gras and why it's still on the Christmas menu",
+      "source": "Phys.org - latest science and technology news stories",
+      "date": "Thu, 24 Dec 2026 13:00:04 EST",
+      "summary": "Most French people eat foie gras, but for many, the once-revered delicacy comes with a side of doubt. Our research, published in the European Management Review, shows that the controversy is not just about the product itself but also about how the industry represents it.",
+      "url": "https://phys.org/news/2026-12-europe-lovehate-relationship-foie-gras.html"
+    },
+    {
+      "category": "Science",
+      "title": " Scientists have invented batteries you can eat, and they're shaped like noodles ",
+      "source": " Latest from Live Science ",
+      "date": "Thu, 24 Dec 2026 18:00:00 +0000",
+      "summary": "A new noodle-shape battery can be safely consumed, early animal tests suggest. Scientists hope to use the battery to power implanted medical devices.",
+      "url": "https://www.livescience.com/health/scientists-have-invented-batteries-you-can-eat-and-theyre-shaped-like-noodles"
+    },
+    {
+      "category": "Space",
+      "title": " 'What we're doing is truly revolutionary': Air-breathing, low-orbiting satellites could help solve space's sustainability crisis ",
+      "source": " Latest from Space.com ",
+      "date": "Thu, 24 Dec 2026 18:00:00 +0000",
+      "summary": "Forget orbital petrol stations: Future satellites could simply dip into the atmosphere to replenish their gas tank.",
+      "url": "https://www.space.com/space-exploration/satellites/what-were-doing-is-truly-revolutionary-air-breathing-low-orbiting-satellites-could-help-solve-spaces-sustainability-crisis"
     },
     {
       "category": "Science",
@@ -41,38 +97,6 @@
       "date": "Thu, 24 Dec 2026 16:00:00 +0000",
       "summary": "Findings about our extinct relatives, the Neanderthals, continue to surprise us, especially those from 2026.",
       "url": "https://www.livescience.com/archaeology/neanderthals/9-biggest-neanderthal-findings-of-2026-from-an-ancient-stabbing-victim-to-interior-decorating-with-animal-skulls"
-    },
-    {
-      "category": "Space",
-      "title": " My favorite 'Christmas Star' is back, but why is it flashing red and blue? ",
-      "source": " Latest from Space.com ",
-      "date": "Thu, 24 Dec 2026 16:00:00 +0000",
-      "summary": "Sirius, the brightest star in the night sky, puts on a scintillating show at this time of year. Here's why.",
-      "url": "https://www.space.com/stargazing/my-favorite-christmas-star-is-back-but-why-is-it-flashing-red-and-blue"
-    },
-    {
-      "category": "AI",
-      "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
-      "source": "Hacker News: Front Page",
-      "date": "Thu, 24 Dec 2026 15:58:39 +0000",
-      "summary": "Forgive my Grug-brained question here but I've been stuck on this the last few days so I'm hoping someone will talk me out of making a foolish spending decision.\nThe setup in the title costs $10,799.00 or you can lease it for $224.16 a month for 36 months. At the end of the lease you can buy the hardware by paying the purchase price + sales tax - lease payments. So effectively it's 36 month 0% financing.\nRecently there's been a trend of companies (eg. Mount Thor) setting up Apple Silicon cloud infra for agentic tasks. If this trend continues alongside the chip shortages it's likely that these high power machines will depreciate in value at a much slower rate.\nThe setup is capable of running  4-7 1M context Muse Spark Glimmer models concurrently, so comfortably powering a swarm of agents. It also has enough processing and memory for fine tuning experimentation with smaller models. I get that it's not frontier intelligence but the models its capable of running will only get more powerful over the 3 years.\nSo for $224.16 a month I get plenty of compute for open weight tokenmaxxing, enough power to fine tune some of the models to my own tasks, and at the end of 36 months I can spend ~$3000 more to own the hardware. Then I'm free to resell it if I want to further reduce my effective monthly costs. What am I missing? Please talk me out of getting this lease!\nComments URL: https://news.ycombinator.com/item?id=51039208\nPoints: 45\n# Comments: 36",
-      "url": "https://news.ycombinator.com/item?id=51039208"
-    },
-    {
-      "category": "AI",
-      "title": "Merry Christmas!",
-      "source": "Hacker News: Front Page",
-      "date": "Thu, 24 Dec 2026 15:58:26 +0000",
-      "summary": "Virtual UM66T -- melody ROM dump (reconstruction)\n  Source: Ken Shirriff, 'Reverse-engineering a tiny 1980s chip that plays Christmas tunes'\n  Word = 6 bits: 4-bit pitch code + 2-bit duration (00=8th, 01=quarter, 10=half)\n\n  w00: 000100  START/loop code             \n  w01: 011100  E5  eighth                  Jingle Bells\n  w02: 011100  E5  eighth                  \n  w03: 011101  E5  quarter                 \n  w04: 011100  E5  eighth                  \n  w05: 011100  E5  eighth                  \n  w06: 011101  E5  quarter                 \n  w07: 011100  E5  eighth                  \n  w08: 100100  G5  eighth                  \n  w09: 010100  C5  eighth                  \n  w10: 011000  D5  eighth                  \n  w11: 011110  E5  half                    \n  w12: 100000  F5  eighth                  \n  w13: 100000  F5  eighth                  \n  w14: 100000  F5  eighth                  \n  w15: 100001  F5  quarter                 \n  w16: 100000  F5  eighth                  \n  w17: 011100  E5  eighth                  \n  w18: 011101  E5  quarter                 \n  w19: 011100  E5  eighth                  \n  w20: 011000  D5  eighth                  \n  w21: 011001  D5  quarter                 \n  w22: 011100  E5  eighth                  \n  w23: 011001  D5  quarter                 \n  w24: 100110  G5  half                    \n\n  w25: 001000  G4  eighth                  Santa Claus Is Coming to Town\n  w26: 001000  G4  eighth                  \n  w27: 011100  E5  eighth                  \n  w28: 100000  F5  eighth                  \n  w29: 100101  G5  quarter                 \n  w30: 001100  A4  eighth                  \n  w31: 001100  A4  eighth                  \n  w32: 100000  F5  eighth                  \n  w33: 100100  G5  eighth                  \n  w34: 101001  A5  quarter                 \n  w35: 010000  B4  eighth                  \n  w36: 010000  B4  eighth                  \n  w37: 100100  G5  eighth                  \n  w38: 101000  A5  eighth                  \n  w39: 101101  B5  quarter                 \n  w40: 110010  C6  half                    \n\n  w41: 010101  C5  quarter                 We Wish You a Merry Christmas\n  w42: 100000  F5  eighth                  \n  w43: 100000  F5  eighth                  \n  w44: 100100  G5  eighth                  \n  w45: 100000  F5  eighth                  \n  w46: 011100  E5  eighth                  \n  w47: 011001  D5  quarter                 \n  w48: 011001  D5  quarter                 \n  w49: 010101  C5  quarter                 \n  w50: 100000  F5  eighth                  \n  w51: 100000  F5  eighth                  \n  w52: 100100  G5  eighth                  \n  w53: 100000  F5  eighth                  \n  w54: 011100  E5  eighth                  \n  w55: 011101  E5  quarter                 \n  w56: 011101  E5  quarter                 \n  w57: 100100  G5  eighth                  \n  w58: 100100  G5  eighth                  \n  w59: 101000  A5  eighth                  \n  w60: 100100  G5  eighth                  \n  w61: 100000  F5  eighth                  \n  w62: 011110  E5  half                    \n  w63: 000100  START/loop code             (loop back)\n\n  Scale ROM (reconstructed; N = LFSR shifts, f = 32768/N):\n    code  note     start    N    f_out  cents off\n  000010    G4 1001010   84   390.1      -8.4\n  000011    A4 0000101   74   442.8     +11.0\n  000100    B4 0100011   66   496.5      +9.1\n  000101    C5 0100100   63   520.1     -10.4\n  000110    D5 0110110   56   585.1      -6.5\n  000111    E5 1011010   50   655.4     -10.3\n  001000    F5 1111011   47   697.2      -3.1\n  001001    G5 0011011   42   780.2      -8.4\n  001010    A5 1011000   37   885.6     +11.0\n  001011    B5 0100101   33   993.0      +9.1\n  001100    C6 1101001   31  1057.0     +17.3\n\n\nComments URL: https://news.ycombinator.com/item?id=51039205\nPoints: 135\n# Comments: 31",
-      "url": "https://news.ycombinator.com/item?id=51039205"
-    },
-    {
-      "category": "Space",
-      "title": " Earth glows like Christmas lights | Space photo of the day for Dec. 24, 2026 ",
-      "source": " Latest from Space.com ",
-      "date": "Thu, 24 Dec 2026 15:24:19 +0000",
-      "summary": "NASA astronaut Luke Delaney on the International Space Station captured this long exposure shot of the colorful lights from fishing boats and cities across Southeast Asia on Nov. 28, 2026.",
-      "url": "https://www.space.com/astronomy/earth/earth-glows-like-christmas-lights-space-photo-of-the-day-for-dec-24-2026"
     },
     {
       "category": "AI",
@@ -91,22 +115,6 @@
       "url": "https://www.livescience.com/products/optics/swarovski-nl-pure-10x52-review-can-they-master-both-birdwatching-and-stargazing"
     },
     {
-      "category": "Science",
-      "title": " Can we mine Earth's hydrogen? ",
-      "source": " Latest from Live Science ",
-      "date": "Thu, 24 Dec 2026 15:00:00 +0000",
-      "summary": "Reservoirs of hydrogen gas that form naturally in Earth's crust could help humans decarbonize. The challenges now are finding these accumulations and working out how best to mine them, experts say.",
-      "url": "https://www.livescience.com/planet-earth/energy/can-we-mine-earths-hydrogen"
-    },
-    {
-      "category": "Space",
-      "title": " Emmy-winning puppeteer John Tartaglia on filming at the Kennedy Space Center for 'Fraggle Rock: A Holiday Gift' (video) ",
-      "source": " Latest from Space.com ",
-      "date": "Thu, 24 Dec 2026 14:00:00 +0000",
-      "summary": "\"From the very beginning, it's always been a show made with the utmost detail and respect and creativity.\"",
-      "url": "https://www.space.com/entertainment/space-movies-shows/emmy-winning-puppeteer-john-tartaglia-on-filming-at-the-kennedy-space-center-for-fraggle-rock-a-holiday-gift-video"
-    },
-    {
       "category": "AI",
       "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
       "source": "Ars Technica",
@@ -115,12 +123,12 @@
       "url": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/"
     },
     {
-      "category": "AI",
-      "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
-      "source": "Ars Technica",
-      "date": "Thu, 24 Dec 2026 12:00:10 +0000",
-      "summary": "We're still waiting on 14 of the 20 things we thought might happen in 2026.",
-      "url": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/"
+      "category": "Science",
+      "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
+      "source": "All Top News -- ScienceDaily",
+      "date": "Thu, 24 Dec 2026 06:11:57 EST",
+      "summary": "A five-minute conversation with an AI chatbot convinced nearly one in three participants to abandon a false belief. Surprisingly, the chatbot was most persuasive when people thought they were speaking with a human expert.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm"
     },
     {
       "category": "Space",
@@ -241,14 +249,6 @@
       "date": "Mon, 21 Dec 2026 21:51:32 +0000",
       "summary": "He was in a mood. But then again, when wasn’t John Adams in a mood? At this moment though, perhaps few could blame him. Thirty-eight years old, he had never been so far away from his home and his family, nor for so very long. He and his fellow delegates had left the Boston area […]\nThe post John Adams Goes to Mass appeared first on Journal of the American Revolution.",
       "url": "https://allthingsliberty.com/2026/12/john-adams-goes-to-mass/"
-    },
-    {
-      "category": "Science",
-      "title": "Boosting one protein helps the brain clear its own Alzheimer’s plaques",
-      "source": "All Top News -- ScienceDaily",
-      "date": "Mon, 21 Dec 2026 07:31:27 EST",
-      "summary": "Scientists have unlocked a natural brain cleanup mechanism that removes existing Alzheimer’s-related plaques and preserves cognitive function in mice. The discovery could pave the way for therapies that harness the remarkable abilities of the brain’s own support cells.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm"
     },
     {
       "category": "Theology",
