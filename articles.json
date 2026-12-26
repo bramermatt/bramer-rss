@@ -1,30 +1,70 @@
 {
-  "lastUpdated": "2026-12-26T15:58:26.111Z",
+  "lastUpdated": "2026-12-26T19:57:14.340Z",
   "articleCount": 39,
   "articles": [
     {
-      "category": "AI",
-      "title": "Using Opus 5.6? Check your projects/skills with another provider immediately",
-      "source": "Hacker News: Front Page",
-      "date": "Sat, 26 Dec 2026 15:33:02 +0000",
-      "summary": "Article URL: https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/\nComments URL: https://news.ycombinator.com/item?id=51062162\nPoints: 8\n# Comments: 0",
-      "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/"
+      "category": "Science",
+      "title": "Antelope skull found by villager 30 years ago suggests two extinct species were actually one",
+      "source": "Phys.org - latest science and technology news stories",
+      "date": "Sat, 26 Dec 2026 14:40:01 EST",
+      "summary": "In the summer of 1996, local villager Zhang Yongsheng was digging for sand near his home in Dazhai village in northern China to build his house when he came across a chunk of sand. When he broke it open, he discovered the remains of an extinct antelope known for its straight, corkscrew-like horns: Spirocerus kiakhtensis.",
+      "url": "https://phys.org/news/2026-12-antelope-skull-villager-years-extinct.html"
+    },
+    {
+      "category": "Science",
+      "title": " 10 of the most lavish treasures archaeologists and amateurs found in 2026 ",
+      "source": " Latest from Live Science ",
+      "date": "Sat, 26 Dec 2026 18:00:00 +0000",
+      "summary": "Archaeological treasures discovered in 2026 include the largest Viking Age hoards in Denmark, Norway and Finland.",
+      "url": "https://www.livescience.com/archaeology/10-of-the-most-lavish-treasures-archaeologists-and-amateurs-found-in-2026"
     },
     {
       "category": "AI",
-      "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
       "source": "Hacker News: Front Page",
-      "date": "Sat, 26 Dec 2026 15:29:30 +0000",
-      "summary": "Article URL: https://github.com/CyberTofue/Superintelligence-1\nComments URL: https://news.ycombinator.com/item?id=51062125\nPoints: 19\n# Comments: 5",
-      "url": "https://github.com/CyberTofue/Superintelligence-1"
+      "date": "Sat, 26 Dec 2026 17:35:31 +0000",
+      "summary": "Article URL: https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root\nComments URL: https://news.ycombinator.com/item?id=51063954\nPoints: 67\n# Comments: 19",
+      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root"
     },
     {
       "category": "AI",
-      "title": "Turns Out OpenAI's Agents Going Rogue and Creating a Daughter Was Bologna",
+      "title": "Ask HN: How are you hoping build a business in the AI era?",
       "source": "Hacker News: Front Page",
-      "date": "Sat, 26 Dec 2026 15:20:23 +0000",
-      "summary": "Article URL: https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna\nComments URL: https://news.ycombinator.com/item?id=51062008\nPoints: 24\n# Comments: 3",
-      "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna"
+      "date": "Sat, 26 Dec 2026 17:23:59 +0000",
+      "summary": "Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses...\nWhat is the solution for the solo hacker out there?\nComments URL: https://news.ycombinator.com/item?id=51063812\nPoints: 43\n# Comments: 39",
+      "url": "https://news.ycombinator.com/item?id=51063812"
+    },
+    {
+      "category": "AI",
+      "title": "Why doesn't the compiler do that?",
+      "source": "Hacker News: Front Page",
+      "date": "Sat, 26 Dec 2026 17:00:32 +0000",
+      "summary": "Article URL: https://ianbarber.blog/2026/12/26/why-doesnt-the-compiler-do-that/\nComments URL: https://news.ycombinator.com/item?id=51063507\nPoints: 16\n# Comments: 9",
+      "url": "https://ianbarber.blog/2026/12/26/why-doesnt-the-compiler-do-that/"
+    },
+    {
+      "category": "Science",
+      "title": "People give up money for a chance at feedback that challenges their self-image, study finds",
+      "source": "Phys.org - latest science and technology news stories",
+      "date": "Sat, 26 Dec 2026 12:00:01 EST",
+      "summary": "What people believe about themselves, also referred to as their self-image or self-concept, can greatly influence decisions and behavior. A rigid or unhelpful self-image has also been linked to various psychiatric and personality disorders, including depression, borderline personality disorder, narcissistic personality disorder and avoidant personality disorder.",
+      "url": "https://phys.org/news/2026-12-people-money-chance-feedback-image.html"
+    },
+    {
+      "category": "Space",
+      "title": " On this day in space! Dec. 26, 1974: The Soviet Union launches the Salyut 4 space station into orbit ",
+      "source": " Latest from Space.com ",
+      "date": "Sat, 26 Dec 2026 16:26:51 +0000",
+      "summary": "On Dec. 26, 1974, Salyut 4, a Soviet space station, launched into orbit around Earth. Here's why it mattered.",
+      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-26-2026"
+    },
+    {
+      "category": "Space",
+      "title": " January full moon 2027: When, where and how to see the Wolf Moon ",
+      "source": " Latest from Space.com ",
+      "date": "Sat, 26 Dec 2026 16:00:00 +0000",
+      "summary": "Your guide to January's full Wolf Moon, from peak times to skywatching highlights.",
+      "url": "https://www.space.com/stargazing/january-full-moon-2027-when-where-and-how-to-see-the-wolf-moon"
     },
     {
       "category": "Science",
@@ -51,22 +91,6 @@
       "url": "https://www.livescience.com/animals/fish/science-word-of-the-day-coelacanth"
     },
     {
-      "category": "Science",
-      "title": "Honeybees maintain cooling behavior even when some workers are impaired",
-      "source": "Phys.org - latest science and technology news stories",
-      "date": "Sat, 26 Dec 2026 08:00:01 EST",
-      "summary": "Honeybees are social, highly organized insects that work together to complete shared tasks. Like other social animals, they need to rapidly adapt to unexpected changes to ensure that the collective needs of their colony are met.",
-      "url": "https://phys.org/news/2026-12-honeybees-cooling-behavior-workers-impaired.html"
-    },
-    {
-      "category": "Science",
-      "title": " 5 things you need to know before buying a smart telescope ",
-      "source": " Latest from Live Science ",
-      "date": "Sat, 26 Dec 2026 12:00:00 +0000",
-      "summary": "Smart telescopes promise best-ever urban observing and effortless astrophotography, but it pays to choose wisely.",
-      "url": "https://www.livescience.com/products/optics/5-things-you-need-to-know-before-buying-a-smart-telescope"
-    },
-    {
       "category": "Space",
       "title": " Don't miss the moon, Jupiter and Mars complete a stunning celestial lineup tonight ",
       "source": " Latest from Space.com ",
@@ -89,30 +113,6 @@
       "date": "Sat, 26 Dec 2026 05:00:00 +0000",
       "summary": "Being early to church isn’t as easy as one may think. But it soon became clear that I gave up a mere 20 minutes to gain a glimpse of earth as it is in heaven.",
       "url": "https://www.thegospelcoalition.org/article/young-moms-church-early/"
-    },
-    {
-      "category": "Science",
-      "title": "Fossils reveal a tiny hoofed mammal that roamed India millions of years ago",
-      "source": "Phys.org - latest science and technology news stories",
-      "date": "Fri, 25 Dec 2026 15:20:01 EST",
-      "summary": "Deer, pigs, cattle and various other hoofed animals belong to a group of mammals called artiodactyls. While most living artiodactyls are medium-sized or large animals, some of their extinct relatives were exceptionally small.",
-      "url": "https://phys.org/news/2026-12-fossils-reveal-tiny-hoofed-mammal.html"
-    },
-    {
-      "category": "Space",
-      "title": " Scientists make Dune sandworms a reality for underground and undersea exploration ",
-      "source": " Latest from Space.com ",
-      "date": "Fri, 25 Dec 2026 17:00:00 +0000",
-      "summary": "A self-burrowing probe inspired by the movement of sandworms from “Dune” could offer a new way to investigate what lies beneath Earth's surface.",
-      "url": "https://www.space.com/technology/scientists-make-dune-sandworms-a-reality-for-underground-and-undersea-exploration"
-    },
-    {
-      "category": "Space",
-      "title": " High-flying holiday portrait | Space photo of the day for Dec. 25, 2026 ",
-      "source": " Latest from Space.com ",
-      "date": "Fri, 25 Dec 2026 16:57:39 +0000",
-      "summary": "Four Expedition 75 flight engineers pose for a festive holiday portrait inside the Unity node aboard the International Space Station.",
-      "url": "https://www.space.com/space-exploration/international-space-station/high-flying-holiday-portrait-space-photo-of-the-day-for-dec-25-2026"
     },
     {
       "category": "Biblical Studies",
