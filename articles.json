@@ -1,30 +1,94 @@
 {
-  "lastUpdated": "2026-12-26T01:57:30.562Z",
+  "lastUpdated": "2026-12-26T15:58:26.111Z",
   "articleCount": 39,
   "articles": [
     {
       "category": "AI",
-      "title": "Dolphin Progress Release 2612",
+      "title": "Using Opus 5.6? Check your projects/skills with another provider immediately",
       "source": "Hacker News: Front Page",
-      "date": "Sat, 26 Dec 2026 00:37:41 +0000",
-      "summary": "Article URL: https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/\nComments URL: https://news.ycombinator.com/item?id=51055724\nPoints: 11\n# Comments: 1",
-      "url": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/"
+      "date": "Sat, 26 Dec 2026 15:33:02 +0000",
+      "summary": "Article URL: https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/\nComments URL: https://news.ycombinator.com/item?id=51062162\nPoints: 8\n# Comments: 0",
+      "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/"
     },
     {
       "category": "AI",
-      "title": "Bash is the only tool a coding agent needs",
+      "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
       "source": "Hacker News: Front Page",
-      "date": "Sat, 26 Dec 2026 00:25:10 +0000",
-      "summary": "Article URL: https://ytimesy.com/blog/bash-only\nComments URL: https://news.ycombinator.com/item?id=51055600\nPoints: 41\n# Comments: 30",
-      "url": "https://ytimesy.com/blog/bash-only"
+      "date": "Sat, 26 Dec 2026 15:29:30 +0000",
+      "summary": "Article URL: https://github.com/CyberTofue/Superintelligence-1\nComments URL: https://news.ycombinator.com/item?id=51062125\nPoints: 19\n# Comments: 5",
+      "url": "https://github.com/CyberTofue/Superintelligence-1"
     },
     {
       "category": "AI",
-      "title": "Hardening Neural Networks for Space",
+      "title": "Turns Out OpenAI's Agents Going Rogue and Creating a Daughter Was Bologna",
       "source": "Hacker News: Front Page",
-      "date": "Sat, 26 Dec 2026 00:19:57 +0000",
-      "summary": "Article URL: https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/\nComments URL: https://news.ycombinator.com/item?id=51055548\nPoints: 7\n# Comments: 0",
-      "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/"
+      "date": "Sat, 26 Dec 2026 15:20:23 +0000",
+      "summary": "Article URL: https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna\nComments URL: https://news.ycombinator.com/item?id=51062008\nPoints: 24\n# Comments: 3",
+      "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna"
+    },
+    {
+      "category": "Science",
+      "title": "Computer simulations challenge the idea that the womb is completely dark",
+      "source": "Phys.org - latest science and technology news stories",
+      "date": "Sat, 26 Dec 2026 10:00:01 EST",
+      "summary": "The human womb may not be the completely dark environment we once assumed it to be. Given the layers of skin, fat and muscle that light must pass through to reach the womb, it was thought that very little, if any, would make it that far.",
+      "url": "https://phys.org/news/2026-12-simulations-idea-womb-dark.html"
+    },
+    {
+      "category": "Science",
+      "title": " Have you ever seen a funnier set of animal videos than this? ",
+      "source": " Latest from Live Science ",
+      "date": "Sat, 26 Dec 2026 15:00:00 +0000",
+      "summary": "Nikon's Comedy Wildlife Awards had us cracking up this year — check out the finalists from the video category.",
+      "url": "https://www.livescience.com/animals/have-you-ever-seen-a-funnier-set-of-animal-videos-than-this"
+    },
+    {
+      "category": "Science",
+      "title": " What does 'coelacanth' mean? ",
+      "source": " Latest from Live Science ",
+      "date": "Sat, 26 Dec 2026 14:00:00 +0000",
+      "summary": "Pronunciation: SEE'-luh-kanth",
+      "url": "https://www.livescience.com/animals/fish/science-word-of-the-day-coelacanth"
+    },
+    {
+      "category": "Science",
+      "title": "Honeybees maintain cooling behavior even when some workers are impaired",
+      "source": "Phys.org - latest science and technology news stories",
+      "date": "Sat, 26 Dec 2026 08:00:01 EST",
+      "summary": "Honeybees are social, highly organized insects that work together to complete shared tasks. Like other social animals, they need to rapidly adapt to unexpected changes to ensure that the collective needs of their colony are met.",
+      "url": "https://phys.org/news/2026-12-honeybees-cooling-behavior-workers-impaired.html"
+    },
+    {
+      "category": "Science",
+      "title": " 5 things you need to know before buying a smart telescope ",
+      "source": " Latest from Live Science ",
+      "date": "Sat, 26 Dec 2026 12:00:00 +0000",
+      "summary": "Smart telescopes promise best-ever urban observing and effortless astrophotography, but it pays to choose wisely.",
+      "url": "https://www.livescience.com/products/optics/5-things-you-need-to-know-before-buying-a-smart-telescope"
+    },
+    {
+      "category": "Space",
+      "title": " Don't miss the moon, Jupiter and Mars complete a stunning celestial lineup tonight ",
+      "source": " Latest from Space.com ",
+      "date": "Sat, 26 Dec 2026 11:00:00 +0000",
+      "summary": "The gas giant Jupiter and the waning moon will meet for a gorgeous rendezvous overnight on Dec. 26-27. Here's how to see it.",
+      "url": "https://www.space.com/stargazing/dont-miss-the-moon-jupiter-and-mars-complete-a-stunning-celestial-lineup-on-dec-26-27"
+    },
+    {
+      "category": "Space",
+      "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
+      "source": "NASA",
+      "date": "Sat, 26 Dec 2026 05:05:00 +0000",
+      "summary": "APOD Science APOD APOD: 2026 December 26 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Starry Night by […]",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/"
+    },
+    {
+      "category": "Theology",
+      "title": "Young Moms, Don’t Miss Out on Getting to Church Early",
+      "source": "The Gospel Coalition",
+      "date": "Sat, 26 Dec 2026 05:00:00 +0000",
+      "summary": "Being early to church isn’t as easy as one may think. But it soon became clear that I gave up a mere 20 minutes to gain a glimpse of earth as it is in heaven.",
+      "url": "https://www.thegospelcoalition.org/article/young-moms-church-early/"
     },
     {
       "category": "Science",
@@ -33,30 +97,6 @@
       "date": "Fri, 25 Dec 2026 15:20:01 EST",
       "summary": "Deer, pigs, cattle and various other hoofed animals belong to a group of mammals called artiodactyls. While most living artiodactyls are medium-sized or large animals, some of their extinct relatives were exceptionally small.",
       "url": "https://phys.org/news/2026-12-fossils-reveal-tiny-hoofed-mammal.html"
-    },
-    {
-      "category": "Science",
-      "title": " An experimental hair-loss treatment reawakens sleeping follicles — what to know ",
-      "source": " Latest from Live Science ",
-      "date": "Fri, 25 Dec 2026 19:00:00 +0000",
-      "summary": "A new treatment promises to awaken dormant hair follicles and reverse hair loss. However, \"the publicity is substantially ahead of the clinical evidence,\" an expert told Live Science.",
-      "url": "https://www.livescience.com/health/medicine-drugs/an-experimental-hair-loss-treatment-reawakens-sleeping-follicles-what-to-know"
-    },
-    {
-      "category": "Science",
-      "title": "Ancient bones suggest Neanderthals may not have been the cannibals we thought they were",
-      "source": "Phys.org - latest science and technology news stories",
-      "date": "Fri, 25 Dec 2026 12:20:01 EST",
-      "summary": "Our Neanderthal cousins have a somewhat grim reputation for eating their own kind. While they may well have done so in some instances, the view of them as occasional cannibals could be due for a rethink following the findings of a new study published in the journal Science Advances.",
-      "url": "https://phys.org/news/2026-12-ancient-bones-neanderthals-cannibals-thought.html"
-    },
-    {
-      "category": "Science",
-      "title": " 'The kidneys can be 100 times the normal size': What happens when tiny 'antenna' on cells malfunction ",
-      "source": " Latest from Live Science ",
-      "date": "Fri, 25 Dec 2026 17:00:00 +0000",
-      "summary": "The tiny thread-like structures do key jobs in kidneys, lungs, heart valves and more — and are implicated in a growing number of disorders.",
-      "url": "https://www.livescience.com/health/the-kidneys-can-be-100-times-the-normal-size-what-happens-when-tiny-antenna-on-cells-malfunction"
     },
     {
       "category": "Space",
@@ -73,30 +113,6 @@
       "date": "Fri, 25 Dec 2026 16:57:39 +0000",
       "summary": "Four Expedition 75 flight engineers pose for a festive holiday portrait inside the Unity node aboard the International Space Station.",
       "url": "https://www.space.com/space-exploration/international-space-station/high-flying-holiday-portrait-space-photo-of-the-day-for-dec-25-2026"
-    },
-    {
-      "category": "Space",
-      "title": " On this day in space! Dec. 25, 2004: Cassini spacecraft at Saturn deploys Huygens probe to land on Titan ",
-      "source": " Latest from Space.com ",
-      "date": "Fri, 25 Dec 2026 16:02:17 +0000",
-      "summary": "On Dec. 25, 2004, NASA's Cassini spacecraft dropped a lander named Huygens at Titan, Saturn's largest moon. Here's why it mattered.",
-      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-25-2026"
-    },
-    {
-      "category": "Science",
-      "title": "New mouse brain map offers a clearer picture of how mammalian brains are wired",
-      "source": "Phys.org - latest science and technology news stories",
-      "date": "Fri, 25 Dec 2026 11:00:02 EST",
-      "summary": "Scientists have spent decades working to understand how billions of interconnected brain cells produce everything from movement and memory to thought and behavior. Now, an international team that includes George Mason University researchers in a leading role has taken a major step toward that goal.",
-      "url": "https://phys.org/news/2026-12-mouse-brain-clearer-picture-mammalian.html"
-    },
-    {
-      "category": "Science",
-      "title": " This youthful amphibian never grows up! ",
-      "source": " Latest from Live Science ",
-      "date": "Fri, 25 Dec 2026 15:00:00 +0000",
-      "summary": "Meet the critically endangered salamander that scientists are studying to understand how its remarkable regenerative abilities work.",
-      "url": "https://www.livescience.com/animals/amphibians/this-youthful-amphibian-never-grows-up"
     },
     {
       "category": "Biblical Studies",
@@ -169,22 +185,6 @@
       "date": "Thu, 24 Dec 2026 10:00:00 +0000",
       "summary": "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.",
       "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/"
-    },
-    {
-      "category": "Space",
-      "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
-      "source": "NASA",
-      "date": "Thu, 24 Dec 2026 05:05:00 +0000",
-      "summary": "APOD Science APOD APOD: 2026 December 24 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Optical + […]",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/"
-    },
-    {
-      "category": "Theology",
-      "title": "Wanted: A Good Shepherd for Helpless Sheep",
-      "source": "The Gospel Coalition",
-      "date": "Thu, 24 Dec 2026 05:00:00 +0000",
-      "summary": "The Good Shepherd promises to tend, gather, carry, and lead his sheep all the way home.",
-      "url": "https://www.thegospelcoalition.org/article/good-shepherd-helpless-sheep/"
     },
     {
       "category": "Biblical Studies",
