@@ -1,14 +1,78 @@
 {
-  "lastUpdated": "2026-12-25T16:57:41.045Z",
+  "lastUpdated": "2026-12-26T01:57:30.562Z",
   "articleCount": 39,
   "articles": [
     {
       "category": "AI",
-      "title": "Christmas HN Edition?",
+      "title": "Dolphin Progress Release 2612",
       "source": "Hacker News: Front Page",
-      "date": "Fri, 25 Dec 2026 16:21:43 +0000",
-      "summary": "I noticed the numbers on HN are alternating red and green, is it just me? Love these Easter eggs. Wishing all much joy and love today, may you also appreciate life for the little things.\nComments URL: https://news.ycombinator.com/item?id=51050983\nPoints: 19\n# Comments: 10",
-      "url": "https://news.ycombinator.com/item?id=51050983"
+      "date": "Sat, 26 Dec 2026 00:37:41 +0000",
+      "summary": "Article URL: https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/\nComments URL: https://news.ycombinator.com/item?id=51055724\nPoints: 11\n# Comments: 1",
+      "url": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/"
+    },
+    {
+      "category": "AI",
+      "title": "Bash is the only tool a coding agent needs",
+      "source": "Hacker News: Front Page",
+      "date": "Sat, 26 Dec 2026 00:25:10 +0000",
+      "summary": "Article URL: https://ytimesy.com/blog/bash-only\nComments URL: https://news.ycombinator.com/item?id=51055600\nPoints: 41\n# Comments: 30",
+      "url": "https://ytimesy.com/blog/bash-only"
+    },
+    {
+      "category": "AI",
+      "title": "Hardening Neural Networks for Space",
+      "source": "Hacker News: Front Page",
+      "date": "Sat, 26 Dec 2026 00:19:57 +0000",
+      "summary": "Article URL: https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/\nComments URL: https://news.ycombinator.com/item?id=51055548\nPoints: 7\n# Comments: 0",
+      "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/"
+    },
+    {
+      "category": "Science",
+      "title": "Fossils reveal a tiny hoofed mammal that roamed India millions of years ago",
+      "source": "Phys.org - latest science and technology news stories",
+      "date": "Fri, 25 Dec 2026 15:20:01 EST",
+      "summary": "Deer, pigs, cattle and various other hoofed animals belong to a group of mammals called artiodactyls. While most living artiodactyls are medium-sized or large animals, some of their extinct relatives were exceptionally small.",
+      "url": "https://phys.org/news/2026-12-fossils-reveal-tiny-hoofed-mammal.html"
+    },
+    {
+      "category": "Science",
+      "title": " An experimental hair-loss treatment reawakens sleeping follicles — what to know ",
+      "source": " Latest from Live Science ",
+      "date": "Fri, 25 Dec 2026 19:00:00 +0000",
+      "summary": "A new treatment promises to awaken dormant hair follicles and reverse hair loss. However, \"the publicity is substantially ahead of the clinical evidence,\" an expert told Live Science.",
+      "url": "https://www.livescience.com/health/medicine-drugs/an-experimental-hair-loss-treatment-reawakens-sleeping-follicles-what-to-know"
+    },
+    {
+      "category": "Science",
+      "title": "Ancient bones suggest Neanderthals may not have been the cannibals we thought they were",
+      "source": "Phys.org - latest science and technology news stories",
+      "date": "Fri, 25 Dec 2026 12:20:01 EST",
+      "summary": "Our Neanderthal cousins have a somewhat grim reputation for eating their own kind. While they may well have done so in some instances, the view of them as occasional cannibals could be due for a rethink following the findings of a new study published in the journal Science Advances.",
+      "url": "https://phys.org/news/2026-12-ancient-bones-neanderthals-cannibals-thought.html"
+    },
+    {
+      "category": "Science",
+      "title": " 'The kidneys can be 100 times the normal size': What happens when tiny 'antenna' on cells malfunction ",
+      "source": " Latest from Live Science ",
+      "date": "Fri, 25 Dec 2026 17:00:00 +0000",
+      "summary": "The tiny thread-like structures do key jobs in kidneys, lungs, heart valves and more — and are implicated in a growing number of disorders.",
+      "url": "https://www.livescience.com/health/the-kidneys-can-be-100-times-the-normal-size-what-happens-when-tiny-antenna-on-cells-malfunction"
+    },
+    {
+      "category": "Space",
+      "title": " Scientists make Dune sandworms a reality for underground and undersea exploration ",
+      "source": " Latest from Space.com ",
+      "date": "Fri, 25 Dec 2026 17:00:00 +0000",
+      "summary": "A self-burrowing probe inspired by the movement of sandworms from “Dune” could offer a new way to investigate what lies beneath Earth's surface.",
+      "url": "https://www.space.com/technology/scientists-make-dune-sandworms-a-reality-for-underground-and-undersea-exploration"
+    },
+    {
+      "category": "Space",
+      "title": " High-flying holiday portrait | Space photo of the day for Dec. 25, 2026 ",
+      "source": " Latest from Space.com ",
+      "date": "Fri, 25 Dec 2026 16:57:39 +0000",
+      "summary": "Four Expedition 75 flight engineers pose for a festive holiday portrait inside the Unity node aboard the International Space Station.",
+      "url": "https://www.space.com/space-exploration/international-space-station/high-flying-holiday-portrait-space-photo-of-the-day-for-dec-25-2026"
     },
     {
       "category": "Space",
@@ -27,76 +91,12 @@
       "url": "https://phys.org/news/2026-12-mouse-brain-clearer-picture-mammalian.html"
     },
     {
-      "category": "Space",
-      "title": " Explore the Christmas night sky: From a celestial cross to a heavenly manger ",
-      "source": " Latest from Space.com ",
-      "date": "Fri, 25 Dec 2026 15:56:46 +0000",
-      "summary": "From Orion's festive Christmas package to the Three Kings and the Shepherd's Star, the December sky is brimming with seasonal celestial treasures.",
-      "url": "https://www.space.com/stargazing/explore-the-christmas-night-sky-from-a-celestial-cross-to-a-heavenly-manger"
-    },
-    {
-      "category": "Space",
-      "title": " Astronauts beam Christmas cheer to the people of Earth: 'I've spent Christmas away a lot before, but never away from the planet' (video) ",
-      "source": " Latest from Space.com ",
-      "date": "Fri, 25 Dec 2026 15:53:27 +0000",
-      "summary": "Astronauts on the International Space Station may not be home for Christmas, but they are spreading the cheer high above Earth.",
-      "url": "https://www.space.com/space-exploration/international-space-station/astronauts-beam-christmas-cheer-to-the-people-of-earth-ive-spent-christmas-away-a-lot-before-but-never-away-from-the-planet-video"
-    },
-    {
-      "category": "AI",
-      "title": "Inference Cooperative is AI under users' control",
-      "source": "Hacker News: Front Page",
-      "date": "Fri, 25 Dec 2026 15:49:54 +0000",
-      "summary": "Article URL: https://docs.inference.coop/\nComments URL: https://news.ycombinator.com/item?id=51050669\nPoints: 28\n# Comments: 1",
-      "url": "https://docs.inference.coop/"
-    },
-    {
-      "category": "AI",
-      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-      "source": "Hacker News: Front Page",
-      "date": "Fri, 25 Dec 2026 15:34:21 +0000",
-      "summary": "Just read through Anthropic’s privacy policy\nhttps://www.anthropic.com/legal/privacy\nSection 10 says about my inputs and outputs:\nTo improve the Services and conduct research (excluding model training)\nSection 2 says:\n...to train and improve Anthropic AI models, unless you opt out through your account settings.\nQ: If I opt out, can they still use my traces to build RL environments to solve problems that are \"alike\" to mine?\nThat would explain these subsidized $20/$200 subscriptions.\nComments URL: https://news.ycombinator.com/item?id=51050528\nPoints: 60\n# Comments: 42",
-      "url": "https://news.ycombinator.com/item?id=51050528"
-    },
-    {
       "category": "Science",
       "title": " This youthful amphibian never grows up! ",
       "source": " Latest from Live Science ",
       "date": "Fri, 25 Dec 2026 15:00:00 +0000",
       "summary": "Meet the critically endangered salamander that scientists are studying to understand how its remarkable regenerative abilities work.",
       "url": "https://www.livescience.com/animals/amphibians/this-youthful-amphibian-never-grows-up"
-    },
-    {
-      "category": "Science",
-      "title": "Two intensely star-forming galaxies confirmed in the universe's first billion years",
-      "source": "Phys.org - latest science and technology news stories",
-      "date": "Fri, 25 Dec 2026 09:30:01 EST",
-      "summary": "In a new study led by Shuowen Jin of the Institut d'Astrophysique Spatiale—Université Paris-Saclay, astronomers have confirmed two exceptionally luminous, dust-obscured galaxies from when the universe was less than a billion years old. The two galaxies, AzTECC63 and S2COS-84, are forming stars at exceptional rates of around 1,000 and 2,300 times the sun's mass every year, respectively. Their paper was posted to the arXiv preprint server on Nov. 22.",
-      "url": "https://phys.org/news/2026-12-intensely-star-galaxies-universe-billion.html"
-    },
-    {
-      "category": "Science",
-      "title": " What does 'Brownian motion' mean? ",
-      "source": " Latest from Live Science ",
-      "date": "Fri, 25 Dec 2026 14:00:00 +0000",
-      "summary": "Pronunciation: BROW'-nee-an MOH'-shuhn",
-      "url": "https://www.livescience.com/physics-mathematics/science-word-of-the-day-brownian-motion"
-    },
-    {
-      "category": "Science",
-      "title": " 7 things the James Webb telescope taught us since its Christmas Day launch 5 years ago ",
-      "source": " Latest from Live Science ",
-      "date": "Fri, 25 Dec 2026 13:00:00 +0000",
-      "summary": "After more than a decade of delays, the $10 billion James Webb Space Telescope finally launched on Christmas Day 2021. Five years on, anxiety has given way to awe.",
-      "url": "https://www.livescience.com/space/5-years-since-launch-the-james-webb-telescope-has-revolutionized-our-view-of-the-universe"
-    },
-    {
-      "category": "Science",
-      "title": "Which molecular properties allow us to detect smells? It depends on the smell",
-      "source": "Phys.org - latest science and technology news stories",
-      "date": "Fri, 25 Dec 2026 07:00:01 EST",
-      "summary": "Smells are registered in the brain when airborne molecules activate receptors in the nose and the brain interprets the resulting pattern of signals. But scientists have long debated which molecular properties translate into odor signals. According to a new study, published in Physical Review E, different categories of smells rely on different properties for detection—and some rely on a distinct combination of properties.",
-      "url": "https://phys.org/news/2026-12-molecular-properties.html"
     },
     {
       "category": "Biblical Studies",
