@@ -1,110 +1,198 @@
 {
-  "lastUpdated": "2026-12-28T01:52:02.312Z",
+  "lastUpdated": "2026-12-28T20:30:10.672Z",
   "articleCount": 39,
   "articles": [
     {
-      "category": "AI",
-      "title": "Ask HN: What are you building in your Christmas holidays?",
-      "source": "Hacker News: Front Page",
-      "date": "Mon, 28 Dec 2026 01:14:56 +0000",
-      "summary": "I've started working on my Commander Keen FPS puzzle quake like platformer remake, and it's tons of fun to work on!\nStill early stage, lots of bugs included, but that's what we're building things like this for, right?\nVideo: https://www.youtube.com/watch?v=cS_yhG3PGwI\nPS: Also, belated Merry Christmas everyone!\nComments URL: https://news.ycombinator.com/item?id=51080177\nPoints: 16\n# Comments: 17",
-      "url": "https://news.ycombinator.com/item?id=51080177"
-    },
-    {
-      "category": "AI",
-      "title": "M4 Max on Linux: up to 2.8× the battery life",
-      "source": "Hacker News: Front Page",
-      "date": "Mon, 28 Dec 2026 00:56:44 +0000",
-      "summary": "Article URL: https://axxzywastaken.github.io/aurora-feed/\nComments URL: https://news.ycombinator.com/item?id=51080048\nPoints: 54\n# Comments: 20",
-      "url": "https://axxzywastaken.github.io/aurora-feed/"
-    },
-    {
-      "category": "AI",
-      "title": "I want my MTV Rewind",
-      "source": "Hacker News: Front Page",
-      "date": "Mon, 28 Dec 2026 00:54:50 +0000",
-      "summary": "Article URL: https://wantmymtv.org/\nComments URL: https://news.ycombinator.com/item?id=51080029\nPoints: 3\n# Comments: 0",
-      "url": "https://wantmymtv.org/"
-    },
-    {
       "category": "Science",
-      "title": "Kea parrots and dolphins may use play calls to express joy beyond play",
+      "title": "Surveillance cameras more focused on diverse communities, study reveals",
       "source": "Phys.org - latest science and technology news stories",
-      "date": "Sun, 27 Dec 2026 17:00:01 EST",
-      "summary": "Research from the \"Joyful by Nature\" project compares expressions of joy in three distantly related, socially complex species. The study, published in the Proceedings of the National Academy of Sciences, is led by researchers from the University of California, Santa Barbara; the University of South Alabama; the University of Canterbury; Indiana University Bloomington; the University of St Andrews; and Universitat Autònoma de Barcelona.",
-      "url": "https://phys.org/news/2026-12-kea-parrots-dolphins-play-joy.html"
+      "date": "Mon, 28 Dec 2026 15:28:43 EST",
+      "summary": "Drive to Home Depot to pick up some paint, drop off your children at school or head across town for a doctor's appointment, and chances are your movements are being recorded in a database accessible to police.",
+      "url": "https://phys.org/news/2026-12-surveillance-cameras-focused-diverse-communities.html"
     },
     {
       "category": "Science",
-      "title": "Sex change could protect anemonefish populations against extinction risk, study finds",
+      "title": "New framework guides responsible use of generative AI in online higher education",
       "source": "Phys.org - latest science and technology news stories",
-      "date": "Sun, 27 Dec 2026 15:20:01 EST",
-      "summary": "Anemonefish, also known as clownfish, are small, brightly colored fish that inhabit coral reefs in the Indo-Pacific. These fish live in organized social hierarchies, where only the two highest-ranking individuals breed.",
-      "url": "https://phys.org/news/2026-12-sex-anemonefish-populations-extinction.html"
+      "date": "Mon, 28 Dec 2026 15:20:01 EST",
+      "summary": "Scholars from University of Phoenix have published a peer-reviewed study examining how higher education institutions can responsibly integrate generative artificial intelligence (AI) into online teaching and learning. The article, \"Harnessing ChatGPT in online higher education: Implications and teaching strategies through the lens of the diffusion of innovations theory,\" published in Artificial Intelligence in Education, offers research-informed recommendations for instructional design, faculty development, assessment practices and institutional policy.",
+      "url": "https://phys.org/news/2026-12-framework-responsible-generative-ai-online.html"
     },
     {
       "category": "Science",
-      "title": " A 'rectal explosion,' an eel in a man's colon, and disembodied voices predicting brain tumors: The strangest medical cases we covered in 2026 ",
-      "source": " Latest from Live Science ",
-      "date": "Sun, 27 Dec 2026 18:00:00 +0000",
-      "summary": "A dozen cases from the medical literature highlight myriad unusual conditions and the great lengths doctors took to diagnose them.",
-      "url": "https://www.livescience.com/health/a-rectal-explosion-an-eel-in-a-mans-colon-and-disembodied-voices-predicting-brain-tumors-the-strangest-medical-cases-we-covered-in-2026"
-    },
-    {
-      "category": "Space",
-      "title": " On this day in space! Dec. 27, 1984: Scientists discovery infamous Mars meteorite Allan Hills 84001 in Antarctica ",
-      "source": " Latest from Space.com ",
-      "date": "Sun, 27 Dec 2026 16:30:24 +0000",
-      "summary": "On Dec. 27, 1984, one of the most famous Mars meteorites was found in Antarctica. Here's why it matters to this day.",
-      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-27-2026"
-    },
-    {
-      "category": "Science",
-      "title": " 10 most astonishing artifacts of 2026 — from Neanderthal crystal tools to an ancient Egyptian dress ",
-      "source": " Latest from Live Science ",
-      "date": "Sun, 27 Dec 2026 16:05:00 +0000",
-      "summary": "These are the top 10 artifacts that our readers found most astonishing in 2026.",
-      "url": "https://www.livescience.com/archaeology/10-most-astonishing-artifacts-of-2026-from-neanderthal-crystal-tools-to-an-ancient-egyptian-dress"
-    },
-    {
-      "category": "Science",
-      "title": "Vanishing beavers may have helped spread the ancestral language of Finnish and Hungarian",
+      "title": "Survey results offer paths to overcoming resistance to edible insects as a sustainable food alternative",
       "source": "Phys.org - latest science and technology news stories",
-      "date": "Sun, 27 Dec 2026 10:00:01 EST",
-      "summary": "Around 4,200 years ago, a climate event known as the 4.2 ka event reshaped landscapes and cultures across Eurasia. It may also help explain the early spread of the ancestral Uralic languages that would give rise to Finnish, Hungarian and dozens of other languages.",
-      "url": "https://phys.org/news/2026-12-beavers-ancestral-language-finnish-hungarian.html"
+      "date": "Mon, 28 Dec 2026 15:00:04 EST",
+      "summary": "A study by the University of Granada (UGR), published in the journal International Journal of Gastronomy and Food Science, examines how to encourage the acceptance of edible insects as a sustainable food alternative in Spain.",
+      "url": "https://phys.org/news/2026-12-survey-results-paths-resistance-edible.html"
+    },
+    {
+      "category": "AI",
+      "title": "Tell HN: Read more \"noob\" stories and comments",
+      "source": "Hacker News: Front Page",
+      "date": "Mon, 28 Dec 2026 19:55:10 +0000",
+      "summary": "Sometimes submissions from new accounts are more interesting than from old accounts. There's a trick to view them.\nStories from new accounts (\"noobs\"):\nhttps://news.ycombinator.com/noobstories\nComments from new accounts:\nhttps://news.ycombinator.com/noobcomments\nComments URL: https://news.ycombinator.com/item?id=51093184\nPoints: 9\n# Comments: 4",
+      "url": "https://news.ycombinator.com/item?id=51093184"
+    },
+    {
+      "category": "AI",
+      "title": "Old cRPGs on a Cheap Plastic Handheld",
+      "source": "Hacker News: Front Page",
+      "date": "Mon, 28 Dec 2026 19:48:43 +0000",
+      "summary": "Article URL: https://max.engineer/miyoo-flip-crpgs\nComments URL: https://news.ycombinator.com/item?id=51093092\nPoints: 6\n# Comments: 3",
+      "url": "https://max.engineer/miyoo-flip-crpgs"
+    },
+    {
+      "category": "AI",
+      "title": "What will enter the public domain in 2027?",
+      "source": "Hacker News: Front Page",
+      "date": "Mon, 28 Dec 2026 19:39:32 +0000",
+      "summary": "Article URL: https://publicdomainreview.org/features/entering-the-public-domain/2027/\nComments URL: https://news.ycombinator.com/item?id=51092981\nPoints: 66\n# Comments: 9",
+      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/"
+    },
+    {
+      "category": "AI",
+      "title": "Scientists turned fish cells into lasers",
+      "source": "Ars Technica",
+      "date": "Mon, 28 Dec 2026 19:35:02 +0000",
+      "summary": "No word on whether the fish were ill-tempered, before or after the lasers.",
+      "url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/"
+    },
+    {
+      "category": "History",
+      "title": "L’Enfant and Covert Battles for the City of Washington: A Straw Too Much",
+      "source": "Journal of the American Revolution",
+      "date": "Mon, 28 Dec 2026 18:43:45 +0000",
+      "summary": "France lost extensive North American territories following defeat in the Seven Years’ War. During the war, French writers called their American and British foes “barbaric, dishonorable, uncouth enemies.” When America declared independence from Britain, France desperately wanted to help. However, French perception of Americans needed to change. France created a fake, supposedly Dutch gazette which […]\nThe post L’Enfant and Covert Battles for the City of Washington: A Straw Too Much appeared first on Journal of the American Revolution.",
+      "url": "https://allthingsliberty.com/2026/12/lenfant-and-covert-battles-for-the-city-of-washington-a-straw-too-much/"
     },
     {
       "category": "Science",
-      "title": " Is this our earliest known human relative? ",
+      "title": " Evolution keeps returning to a simple leaf shape — but it's not why you think ",
       "source": " Latest from Live Science ",
-      "date": "Sun, 27 Dec 2026 15:00:00 +0000",
-      "summary": "The way Sahelanthropus tchadensis moved has long been debated. The discovery of a small bump on the front of the thigh bone is \"beyond convincing\" evidence this ape was bipedal.",
-      "url": "https://www.livescience.com/archaeology/human-evolution/is-this-our-earliest-known-human-relative"
+      "date": "Mon, 28 Dec 2026 18:00:00 +0000",
+      "summary": "For the last 150 million years, plant species have developed complex leaf shapes, but then reverted to simple shapes. Some scientists think they know why.",
+      "url": "https://www.livescience.com/planet-earth/plants/evolution-keeps-returning-to-a-simple-leaf-shape-but-its-not-why-you-think"
+    },
+    {
+      "category": "AI",
+      "title": "Why zombie-ant corpses linger longer",
+      "source": "Ars Technica",
+      "date": "Mon, 28 Dec 2026 17:05:07 +0000",
+      "summary": "Infected ant cadavers lasted months longer than other infected arthropod remains.",
+      "url": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/"
+    },
+    {
+      "category": "Science",
+      "title": " 'It was an extremely inactive season': What happened to all the Atlantic hurricanes this year? ",
+      "source": " Latest from Live Science ",
+      "date": "Mon, 28 Dec 2026 16:00:00 +0000",
+      "summary": "Climate change is supercharging hurricanes, yet the Atlantic was basically dead this year, thanks to an assist from El Niño.",
+      "url": "https://www.livescience.com/planet-earth/weather/it-was-an-extremely-inactive-season-what-happened-to-all-the-atlantic-hurricanes-this-year"
     },
     {
       "category": "Space",
-      "title": " Our 6 favorite astrophotos of 2026, captured by you ",
-      "source": " Latest from Space.com ",
-      "date": "Sun, 27 Dec 2026 13:00:00 +0000",
-      "summary": "From northern lights dancing above a Boeing Dreamliner to totality over Greenland, we celebrate some of the most spectacular images shared by our readers and contributors this year.",
-      "url": "https://www.space.com/stargazing/astrophotography/our-6-favorite-astrophotos-of-2026-captured-by-you"
-    },
-    {
-      "category": "Space",
-      "title": " Astronauts remove and replace failed coolant pump module on ISS spacewalk ",
-      "source": " Latest from Space.com ",
-      "date": "Sun, 27 Dec 2026 11:00:00 +0000",
-      "summary": "Two astronauts continued their work restoring the International Space Station's cooling system during a spacewalk on Sunday, Dec. 27, 2026.",
-      "url": "https://www.space.com/space-exploration/international-space-station/watch-2-astronauts-take-a-year-end-spacewalk-to-repair-vital-iss-cooling-system-today"
-    },
-    {
-      "category": "Space",
-      "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
+      "title": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
       "source": "NASA",
-      "date": "Sun, 27 Dec 2026 05:05:00 +0000",
-      "summary": "APOD Science APOD APOD: 2026 December 27:… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated Geminid Meteors over […]",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/"
+      "date": "Mon, 28 Dec 2026 15:25:51 +0000",
+      "summary": "CSDA’s Subject Matter Expert-led, evaluation process ensures that commercial satellite data are expertly assessed for accuracy and utility.",
+      "url": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/"
+    },
+    {
+      "category": "AI",
+      "title": "Big scientific publisher down for five days due to cybersecurity incident",
+      "source": "Ars Technica",
+      "date": "Mon, 28 Dec 2026 15:13:05 +0000",
+      "summary": "So far, no details on what's gone wrong, or schedule for restoring access.",
+      "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/"
+    },
+    {
+      "category": "Space",
+      "title": "Webb Telescope Brings Hidden Stars to Light",
+      "source": "NASA",
+      "date": "Mon, 28 Dec 2026 15:13:01 +0000",
+      "summary": "NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec. 18 image from NASA’s James Webb Space Telescope. This region likely began its star-formation journey 8 million years ago, when two shells of hydrogen gas crashed into one another. The first stars here began to shine 4 or 5 million […]",
+      "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/"
+    },
+    {
+      "category": "Science",
+      "title": " These are some of the world's best wildlife photos from 2026 ",
+      "source": " Latest from Live Science ",
+      "date": "Mon, 28 Dec 2026 15:00:00 +0000",
+      "summary": "The Wildlife Photographer of Year 2026 showcased amazing photos this year — and Live Science got a first look at all the finalists.",
+      "url": "https://www.livescience.com/animals/these-are-some-of-the-worlds-best-wildlife-photos-from-2026"
+    },
+    {
+      "category": "Space",
+      "title": " 'Short stack' of giant SLS rocket rolls out | Space photo of the day for Dec. 28, 2026 ",
+      "source": " Latest from Space.com ",
+      "date": "Mon, 28 Dec 2026 14:22:49 +0000",
+      "summary": "NASA's Artemis III Space Launch System \"short stack\" is rolled out to Kennedy Space Center's Launch Pad 39B for a tanking test on Dec. 28, 2026.",
+      "url": "https://www.space.com/space-exploration/artemis/short-stack-of-giant-sls-rocket-rolls-out-space-photo-of-the-day-for-dec-28-2026"
+    },
+    {
+      "category": "Space",
+      "title": " The 10 best sci-fi movies of 2026: From 'Dune' to 'Project Hail Mary' ",
+      "source": " Latest from Space.com ",
+      "date": "Mon, 28 Dec 2026 14:00:00 +0000",
+      "summary": "Our favorite sci-fi cinematic offerings of the last 12 months.",
+      "url": "https://www.space.com/entertainment/space-movies-shows/the-10-best-sci-fi-movies-of-2026-from-dune-to-project-hail-mary"
+    },
+    {
+      "category": "Space",
+      "title": " AI agents helped researchers beat human competitors in top cosmology contest ",
+      "source": " Latest from Space.com ",
+      "date": "Mon, 28 Dec 2026 13:00:00 +0000",
+      "summary": "With human help, AI agents built a machine learning model that can analyze deep-space images so well that it won in a competition.",
+      "url": "https://www.space.com/technology/ai-agents-helped-researchers-beat-human-competitors-in-top-cosmology-contest"
+    },
+    {
+      "category": "Biblical Studies",
+      "title": "Top 10 Biblical Archaeology Stories of 2026",
+      "source": "Biblical Archaeology Society",
+      "date": "Mon, 28 Dec 2026 11:45:43 +0000",
+      "summary": "From remarkable archaeological discoveries to new insights into familiar biblical figures and events, 2026 produced much to be excited about. Excavations, newly deciphered inscriptions, and […]\nThe post Top 10 Biblical Archaeology Stories of 2026 appeared first on Biblical Archaeology Society.",
+      "url": "https://www.biblicalarchaeology.org/daily/archaeology-today/top-10-biblical-archaeology-stories-of-2026/"
+    },
+    {
+      "category": "Biblical Studies",
+      "title": "Digging Through Time at Chorazin",
+      "source": "Biblical Archaeology Society",
+      "date": "Mon, 28 Dec 2026 11:00:39 +0000",
+      "summary": "If you find yourself navigating the winding roads north of the Sea of Galilee, past the familiar markers of Capernaum and the Mount of Beatitudes, […]\nThe post Digging Through Time at Chorazin appeared first on Biblical Archaeology Society.",
+      "url": "https://www.biblicalarchaeology.org/daily/biblical-sites-places/biblical-archaeology-sites/digging-through-time-at-chorazin/"
+    },
+    {
+      "category": "Space",
+      "title": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
+      "source": "NASA",
+      "date": "Mon, 28 Dec 2026 05:05:00 +0000",
+      "summary": "APOD Science APOD APOD: 2026 December 28 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Moon Corona, Halo, […]",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/"
+    },
+    {
+      "category": "Theology",
+      "title": "Virtue Is for Ordinary Christians",
+      "source": "The Gospel Coalition",
+      "date": "Mon, 28 Dec 2026 05:02:00 +0000",
+      "summary": "In ‘The Pursuit of Character,’ Arbo offers Christians a useful introduction to cardinal and theological virtues that ensures those virtues remain grounded in a robust Christian theology.",
+      "url": "https://www.thegospelcoalition.org/reviews/virtue-ordinary-christians/"
+    },
+    {
+      "category": "Theology",
+      "title": "My Favorite Movies of 2026",
+      "source": "The Gospel Coalition",
+      "date": "Mon, 28 Dec 2026 05:00:00 +0000",
+      "summary": "Brett McCracken shares his list of favorite movies and documentaries released in 2026.",
+      "url": "https://www.thegospelcoalition.org/article/favorite-movies-2026/"
+    },
+    {
+      "category": "Biblical Studies",
+      "title": "How the Serpent in the Garden Became Satan",
+      "source": "Biblical Archaeology Society",
+      "date": "Sun, 27 Dec 2026 12:00:59 +0000",
+      "summary": "The serpent in the Garden of Eden is portrayed as just that: a serpent. The story in Genesis 2–3 contains no hint that he embodies the devil, Satan or any other evil power. So where does the devil come into the details of Eden? Biblical scholar Shawna Dolansky examines how the serpent became Satan.\nThe post How the Serpent in the Garden Became Satan appeared first on Biblical Archaeology Society.",
+      "url": "https://www.biblicalarchaeology.org/daily/biblical-topics/bible-interpretation/how-the-serpent-in-the-garden-became-satan/"
     },
     {
       "category": "Theology",
@@ -115,92 +203,12 @@
       "url": "https://www.thegospelcoalition.org/article/better-apologetics-discipleship/"
     },
     {
-      "category": "Space",
-      "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
-      "source": "NASA",
-      "date": "Sat, 26 Dec 2026 05:05:00 +0000",
-      "summary": "APOD Science APOD APOD: 2026 December 26 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Starry Night by […]",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/"
-    },
-    {
-      "category": "Theology",
-      "title": "Young Moms, Don’t Miss Out on Getting to Church Early",
-      "source": "The Gospel Coalition",
-      "date": "Sat, 26 Dec 2026 05:00:00 +0000",
-      "summary": "Being early to church isn’t as easy as one may think. But it soon became clear that I gave up a mere 20 minutes to gain a glimpse of earth as it is in heaven.",
-      "url": "https://www.thegospelcoalition.org/article/young-moms-church-early/"
-    },
-    {
-      "category": "Biblical Studies",
-      "title": "The Nativity According to Luke",
-      "source": "Biblical Archaeology Society",
-      "date": "Fri, 25 Dec 2026 11:45:02 +0000",
-      "summary": "The Christmas portions of the gospel are, perhaps, the most beloved, and the most belabored, texts in the New Testament. Like works of art that […]\nThe post The Nativity According to Luke appeared first on Biblical Archaeology Society.",
-      "url": "https://www.biblicalarchaeology.org/daily/biblical-topics/bible-interpretation/the-nativity-according-to-luke/"
-    },
-    {
-      "category": "AI",
-      "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
-      "source": "Ars Technica",
-      "date": "Fri, 25 Dec 2026 11:00:28 +0000",
-      "summary": "This holiday season, give the gift of repairability.",
-      "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/"
-    },
-    {
-      "category": "Space",
-      "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
-      "source": "NASA",
-      "date": "Fri, 25 Dec 2026 05:05:00 +0000",
-      "summary": "APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Star Forming Region […]",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/"
-    },
-    {
-      "category": "Theology",
-      "title": "Christmas in Dark Places",
-      "source": "The Gospel Coalition",
-      "date": "Fri, 25 Dec 2026 05:02:00 +0000",
-      "summary": "Real Christmas shines in the darkest of places.",
-      "url": "https://www.thegospelcoalition.org/podcasts/tgc-podcast/christmas-dark-places/"
-    },
-    {
-      "category": "AI",
-      "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
-      "source": "Ars Technica",
-      "date": "Thu, 24 Dec 2026 18:44:38 +0000",
-      "summary": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs",
-      "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/"
-    },
-    {
-      "category": "AI",
-      "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
-      "source": "Ars Technica",
-      "date": "Thu, 24 Dec 2026 15:00:23 +0000",
-      "summary": "Watching Earth from spacecraft to understand what living planets look like.",
-      "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/"
-    },
-    {
       "category": "Science",
       "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
       "source": "All Top News -- ScienceDaily",
       "date": "Thu, 24 Dec 2026 06:11:57 EST",
       "summary": "A five-minute conversation with an AI chatbot convinced nearly one in three participants to abandon a false belief. Surprisingly, the chatbot was most persuasive when people thought they were speaking with a human expert.",
       "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm"
-    },
-    {
-      "category": "Biblical Studies",
-      "title": "Do Ancient Amulets Preserve the Earliest Christian Texts?",
-      "source": "Biblical Archaeology Society",
-      "date": "Wed, 23 Dec 2026 11:45:46 +0000",
-      "summary": "Sometime in the fifth century CE, in the Egyptian town of Oxyrhynchus, a woman named Joannia, daughter of Anastasia, was suffering from recurring fevers and […]\nThe post Do Ancient Amulets Preserve the Earliest Christian Texts? appeared first on Biblical Archaeology Society.",
-      "url": "https://www.biblicalarchaeology.org/daily/biblical-topics/bible-versions-and-translations/do-ancient-amulets-preserve-the-earliest-christian-texts/"
-    },
-    {
-      "category": "Biblical Studies",
-      "title": "Top Ten Biblical Archaeology Stories of 2025",
-      "source": "Biblical Archaeology Society",
-      "date": "Wed, 23 Dec 2026 11:00:33 +0000",
-      "summary": "What were the top ten biblical archaeology stories of 2025? As the year winds down, we look back at some of the most popular news stories published […]\nThe post Top Ten Biblical Archaeology Stories of 2025 appeared first on Biblical Archaeology Society.",
-      "url": "https://www.biblicalarchaeology.org/daily/archaeology-today/top-ten-biblical-archaeology-stories-of-2025/"
     },
     {
       "category": "AI",
@@ -273,14 +281,6 @@
       "date": "Thu, 17 Dec 2026 13:01:50 +0000",
       "summary": "Thomas Jefferson is really the Godfather of American philosophy. Responsible for such treatises as the Declaration of Independence, Notes on the State of Virginia, A Summary View of the Rights of British America, and the Virginia Statute for Religious Freedom, his writings have influenced generations of Americans. A protégé of the Enlightenment, inspired by the […]\nThe post Would He Do It Again? Thomas Jefferson on Aging appeared first on Journal of the American Revolution.",
       "url": "https://allthingsliberty.com/2026/12/would-he-do-it-again-thomas-jefferson-on-aging/"
-    },
-    {
-      "category": "History",
-      "title": "Worldwide Review: Invisible Lives: British Soldiers’ Wives in the American Revolution",
-      "source": "Journal of the American Revolution",
-      "date": "Wed, 16 Dec 2026 15:21:37 +0000",
-      "summary": "In today’s (December 16) issue of the Wall Street Journal, Invisible Lives: British Soldiers’ Wives in the American Revolution by Don N.Hagist, managing editor of the Journal of the American Revolution, was reviewed. Based on years of detailed primary source research, Don’s book is the first in-depth history of the many thousands of women who […]\nThe post Worldwide Review: Invisible Lives: British Soldiers’ Wives in the American Revolution appeared first on Journal of the American Revolution.",
-      "url": "https://allthingsliberty.com/2026/12/worldwide-review-invisible-lives-british-soldiers-wives-in-the-american-revolution/"
     },
     {
       "category": "Theology",
