@@ -1,7 +1,55 @@
 {
-  "lastUpdated": "2026-12-27T16:45:13.957Z",
+  "lastUpdated": "2026-12-28T01:52:02.312Z",
   "articleCount": 39,
   "articles": [
+    {
+      "category": "AI",
+      "title": "Ask HN: What are you building in your Christmas holidays?",
+      "source": "Hacker News: Front Page",
+      "date": "Mon, 28 Dec 2026 01:14:56 +0000",
+      "summary": "I've started working on my Commander Keen FPS puzzle quake like platformer remake, and it's tons of fun to work on!\nStill early stage, lots of bugs included, but that's what we're building things like this for, right?\nVideo: https://www.youtube.com/watch?v=cS_yhG3PGwI\nPS: Also, belated Merry Christmas everyone!\nComments URL: https://news.ycombinator.com/item?id=51080177\nPoints: 16\n# Comments: 17",
+      "url": "https://news.ycombinator.com/item?id=51080177"
+    },
+    {
+      "category": "AI",
+      "title": "M4 Max on Linux: up to 2.8× the battery life",
+      "source": "Hacker News: Front Page",
+      "date": "Mon, 28 Dec 2026 00:56:44 +0000",
+      "summary": "Article URL: https://axxzywastaken.github.io/aurora-feed/\nComments URL: https://news.ycombinator.com/item?id=51080048\nPoints: 54\n# Comments: 20",
+      "url": "https://axxzywastaken.github.io/aurora-feed/"
+    },
+    {
+      "category": "AI",
+      "title": "I want my MTV Rewind",
+      "source": "Hacker News: Front Page",
+      "date": "Mon, 28 Dec 2026 00:54:50 +0000",
+      "summary": "Article URL: https://wantmymtv.org/\nComments URL: https://news.ycombinator.com/item?id=51080029\nPoints: 3\n# Comments: 0",
+      "url": "https://wantmymtv.org/"
+    },
+    {
+      "category": "Science",
+      "title": "Kea parrots and dolphins may use play calls to express joy beyond play",
+      "source": "Phys.org - latest science and technology news stories",
+      "date": "Sun, 27 Dec 2026 17:00:01 EST",
+      "summary": "Research from the \"Joyful by Nature\" project compares expressions of joy in three distantly related, socially complex species. The study, published in the Proceedings of the National Academy of Sciences, is led by researchers from the University of California, Santa Barbara; the University of South Alabama; the University of Canterbury; Indiana University Bloomington; the University of St Andrews; and Universitat Autònoma de Barcelona.",
+      "url": "https://phys.org/news/2026-12-kea-parrots-dolphins-play-joy.html"
+    },
+    {
+      "category": "Science",
+      "title": "Sex change could protect anemonefish populations against extinction risk, study finds",
+      "source": "Phys.org - latest science and technology news stories",
+      "date": "Sun, 27 Dec 2026 15:20:01 EST",
+      "summary": "Anemonefish, also known as clownfish, are small, brightly colored fish that inhabit coral reefs in the Indo-Pacific. These fish live in organized social hierarchies, where only the two highest-ranking individuals breed.",
+      "url": "https://phys.org/news/2026-12-sex-anemonefish-populations-extinction.html"
+    },
+    {
+      "category": "Science",
+      "title": " A 'rectal explosion,' an eel in a man's colon, and disembodied voices predicting brain tumors: The strangest medical cases we covered in 2026 ",
+      "source": " Latest from Live Science ",
+      "date": "Sun, 27 Dec 2026 18:00:00 +0000",
+      "summary": "A dozen cases from the medical literature highlight myriad unusual conditions and the great lengths doctors took to diagnose them.",
+      "url": "https://www.livescience.com/health/a-rectal-explosion-an-eel-in-a-mans-colon-and-disembodied-voices-predicting-brain-tumors-the-strangest-medical-cases-we-covered-in-2026"
+    },
     {
       "category": "Space",
       "title": " On this day in space! Dec. 27, 1984: Scientists discovery infamous Mars meteorite Allan Hills 84001 in Antarctica ",
@@ -17,22 +65,6 @@
       "date": "Sun, 27 Dec 2026 16:05:00 +0000",
       "summary": "These are the top 10 artifacts that our readers found most astonishing in 2026.",
       "url": "https://www.livescience.com/archaeology/10-most-astonishing-artifacts-of-2026-from-neanderthal-crystal-tools-to-an-ancient-egyptian-dress"
-    },
-    {
-      "category": "AI",
-      "title": "Model_Citizens: 40th Chaos Communication Congress",
-      "source": "Hacker News: Front Page",
-      "date": "Sun, 27 Dec 2026 15:05:27 +0000",
-      "summary": "Article URL: https://events.ccc.de/congress/2026/infos/startpage.html\nComments URL: https://news.ycombinator.com/item?id=51074580\nPoints: 38\n# Comments: 1",
-      "url": "https://events.ccc.de/congress/2026/infos/startpage.html"
-    },
-    {
-      "category": "AI",
-      "title": "Dedicated Cryptanalysis Safeguards for Gemini",
-      "source": "Hacker News: Front Page",
-      "date": "Sun, 27 Dec 2026 15:01:07 +0000",
-      "summary": "Article URL: https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/\nComments URL: https://news.ycombinator.com/item?id=51074534\nPoints: 82\n# Comments: 90",
-      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
     },
     {
       "category": "Science",
@@ -51,22 +83,6 @@
       "url": "https://www.livescience.com/archaeology/human-evolution/is-this-our-earliest-known-human-relative"
     },
     {
-      "category": "AI",
-      "title": "Rust's LLM policy doesn't work",
-      "source": "Hacker News: Front Page",
-      "date": "Sun, 27 Dec 2026 14:29:52 +0000",
-      "summary": "Article URL: https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/\nComments URL: https://news.ycombinator.com/item?id=51074176\nPoints: 23\n# Comments: 30",
-      "url": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/"
-    },
-    {
-      "category": "Science",
-      "title": " What does 'Wallace Line' mean? ",
-      "source": " Latest from Live Science ",
-      "date": "Sun, 27 Dec 2026 14:00:00 +0000",
-      "summary": "Pronunciation: WAH'-liss line",
-      "url": "https://www.livescience.com/planet-earth/science-word-of-the-day-wallace-line"
-    },
-    {
       "category": "Space",
       "title": " Our 6 favorite astrophotos of 2026, captured by you ",
       "source": " Latest from Space.com ",
@@ -76,10 +92,10 @@
     },
     {
       "category": "Space",
-      "title": " Watch 2 astronauts take a year-end spacewalk to repair vital ISS cooling system today ",
+      "title": " Astronauts remove and replace failed coolant pump module on ISS spacewalk ",
       "source": " Latest from Space.com ",
       "date": "Sun, 27 Dec 2026 11:00:00 +0000",
-      "summary": "Two astronauts will continue to work on restoring the International Space Station's cooling system during a spacewalk on Sunday, Dec. 27, 2026.",
+      "summary": "Two astronauts continued their work restoring the International Space Station's cooling system during a spacewalk on Sunday, Dec. 27, 2026.",
       "url": "https://www.space.com/space-exploration/international-space-station/watch-2-astronauts-take-a-year-end-spacewalk-to-repair-vital-iss-cooling-system-today"
     },
     {
@@ -97,22 +113,6 @@
       "date": "Sun, 27 Dec 2026 05:00:00 +0000",
       "summary": "If our discipleship of people stops with giving them arguments, we risk producing half-formed disciples: Christians who can defend the faith intellectually but struggle to embody it faithfully.",
       "url": "https://www.thegospelcoalition.org/article/better-apologetics-discipleship/"
-    },
-    {
-      "category": "Science",
-      "title": "Brazil swelters under intense Christmas Day heat wave",
-      "source": "Phys.org - latest science and technology news stories",
-      "date": "Sat, 26 Dec 2026 16:10:01 EST",
-      "summary": "Residents of Brazil's major cities celebrated Christmas on Friday by visiting beaches and seeking to cool off amid a heat wave that has prompted authorities to issue public health warnings.",
-      "url": "https://phys.org/news/2026-12-brazil-swelters-intense-christmas-day.html"
-    },
-    {
-      "category": "Science",
-      "title": "El Niño–linked flooding, landslides kill 17 in Ecuador",
-      "source": "Phys.org - latest science and technology news stories",
-      "date": "Sat, 26 Dec 2026 15:52:43 EST",
-      "summary": "Powerful floods and landslides have killed at least 17 people in Ecuador, government officials said Friday, after torrential rains linked to the El Niño weather phenomenon.",
-      "url": "https://phys.org/news/2026-12-el-niolinked-landslides-ecuador.html"
     },
     {
       "category": "Space",
