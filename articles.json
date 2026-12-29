@@ -1,54 +1,174 @@
 {
-  "lastUpdated": "2026-12-29T04:05:09.222Z",
+  "lastUpdated": "2026-12-29T17:38:40.525Z",
   "articleCount": 39,
   "articles": [
     {
       "category": "AI",
-      "title": "A rare look inside the shuttered San Francisco Centre mall",
+      "title": "I put a 2048 game in front of fake admin routes; bots play it",
       "source": "Hacker News: Front Page",
-      "date": "Tue, 29 Dec 2026 03:28:32 +0000",
-      "summary": "Article URL: https://www.mrericsir.com/blog/local/its-christmas-lets-visit-the-westfield-san-francisco-centre-mall/\nComments URL: https://news.ycombinator.com/item?id=51098444\nPoints: 3\n# Comments: 0",
-      "url": "https://www.mrericsir.com/blog/local/its-christmas-lets-visit-the-westfield-san-francisco-centre-mall/"
+      "date": "Tue, 29 Dec 2026 17:03:22 +0000",
+      "summary": "Article URL: https://imasters.com/inteligencia-artificial/the-magician-who-fools-robots-how-i-turned-my-website-into-an-ai-trap\nComments URL: https://news.ycombinator.com/item?id=51106526\nPoints: 5\n# Comments: 0",
+      "url": "https://imasters.com/inteligencia-artificial/the-magician-who-fools-robots-how-i-turned-my-website-into-an-ai-trap"
+    },
+    {
+      "category": "Science",
+      "title": "Researchers develop 4D polarization holography, redefining ecological risk assessment of nanoplastics",
+      "source": "Phys.org - latest science and technology news stories",
+      "date": "Tue, 29 Dec 2026 12:00:03 EST",
+      "summary": "A research team led by Professor Edmund Lam of the Department of Electrical and Computer Engineering in the Faculty of Engineering at the University of Hong Kong (HKU) has developed Polarization Holographic Imaging Microscopy (PHIM), a four-dimensional (4D) imaging platform that redefines how the ecological risks of nanoplastics are assessed. The findings are published in Advanced Science.",
+      "url": "https://phys.org/news/2026-12-4d-polarization-holography-redefining-ecological.html"
     },
     {
       "category": "AI",
-      "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+      "title": "Europe's Electricity, Live",
       "source": "Hacker News: Front Page",
-      "date": "Tue, 29 Dec 2026 02:34:20 +0000",
-      "summary": "Article URL: https://facebookresearch.github.io/DeFormer/\nComments URL: https://news.ycombinator.com/item?id=51098063\nPoints: 5\n# Comments: 1",
-      "url": "https://facebookresearch.github.io/DeFormer/"
-    },
-    {
-      "category": "Science",
-      "title": "AI models boost early warning of grasshopper plagues",
-      "source": "Phys.org - latest science and technology news stories",
-      "date": "Mon, 28 Dec 2026 21:20:01 EST",
-      "summary": "Researchers have developed two new machine-learning frameworks that integrate grasshopper developmental mechanisms to improve outbreak prediction accuracy and practical usability, addressing key limitations of existing early-warning models.",
-      "url": "https://phys.org/news/2026-12-ai-boost-early-grasshopper-plagues.html"
+      "date": "Tue, 29 Dec 2026 16:56:17 +0000",
+      "summary": "Article URL: https://380kv.eu/\nComments URL: https://news.ycombinator.com/item?id=51106419\nPoints: 28\n# Comments: 2",
+      "url": "https://380kv.eu/"
     },
     {
       "category": "AI",
-      "title": "OpenRouter for Uncensored Models",
+      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
       "source": "Hacker News: Front Page",
-      "date": "Tue, 29 Dec 2026 01:30:04 +0000",
-      "summary": "Article URL: https://openuncensored.com\nComments URL: https://news.ycombinator.com/item?id=51097527\nPoints: 32\n# Comments: 13",
-      "url": "https://openuncensored.com"
+      "date": "Tue, 29 Dec 2026 16:35:56 +0000",
+      "summary": "Article URL: https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/\nComments URL: https://news.ycombinator.com/item?id=51106096\nPoints: 4\n# Comments: 0",
+      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/"
     },
     {
       "category": "Science",
-      "title": "Ordered gold nanoparticles spread optical enhancement beyond isolated hot spots",
+      "title": "Aircraft emissions leave a growing sulfur and aerosol footprint in the stratosphere",
       "source": "Phys.org - latest science and technology news stories",
-      "date": "Mon, 28 Dec 2026 18:40:01 EST",
-      "summary": "A new study has achieved large-area and spatially uniform surface plasmon field enhancement by assembling ultrasmall gold nanoparticles into ordered monolayer superlattices. Led by Professor Yang Liangbao from the Hefei Institutes of Physical Science of the Chinese Academy of Sciences, the study was published in Nano Letters on Dec. 21.",
-      "url": "https://phys.org/news/2026-12-gold-nanoparticles-optical-isolated-hot.html"
+      "date": "Tue, 29 Dec 2026 11:20:04 EST",
+      "summary": "Commercial aviation is altering the chemistry of the lower stratosphere in ways that could have implications for climate and the ozone layer. A new study drawing on a decade of airborne measurements has found that sulfur dioxide (SO2) from aircraft emissions—a byproduct of combustion of standard jet fuel—accumulates in the northern lower stratosphere, reaching concentrations more than five times higher than typically found elsewhere in the stratosphere.",
+      "url": "https://phys.org/news/2026-12-aircraft-emissions-sulfur-aerosol-footprint.html"
     },
     {
       "category": "Science",
-      "title": "The Double Cluster in Perseus isn't a true binary after all",
+      "title": "Why do we ignore the people right in front of us to look at our phones?",
       "source": "Phys.org - latest science and technology news stories",
-      "date": "Mon, 28 Dec 2026 17:40:01 EST",
-      "summary": "For decades before the Gaia era, the Double Cluster in Perseus—h and χ Persei (NGC 869 and NGC 884)—was the only known example of a binary open cluster. If you look up between Perseus and Cassiopeia on a clear, dark night, you can see them side by side. For a long time, they looked like cosmic twins: similar ages, shared sky positions and comparable motions, making them a magnet for observers and astronomers.",
-      "url": "https://phys.org/news/2026-12-cluster-perseus-isnt-true-binary.html"
+      "date": "Tue, 29 Dec 2026 11:20:02 EST",
+      "summary": "Have you ever picked up your phone, started scrolling and then realized you can't quite remember why you reached for it? With time away from work over the holidays, perhaps you were sitting on the sofa with your partner, having dinner with friends or even attending a social gathering. You weren't expecting an important message. Yet somehow, your phone was in your hand.",
+      "url": "https://phys.org/news/2026-12-people-front.html"
+    },
+    {
+      "category": "Science",
+      "title": " 10 of the biggest findings about the first Americans in 2026 ",
+      "source": " Latest from Live Science ",
+      "date": "Tue, 29 Dec 2026 16:00:00 +0000",
+      "summary": "Here are the biggest findings from 2026 about the first Americans who arrived during the last ice age.",
+      "url": "https://www.livescience.com/archaeology/americas/10-of-the-biggest-findings-about-the-first-americans-in-2026"
+    },
+    {
+      "category": "Space",
+      "title": "Dramatic, Colorful Scene in Orion A",
+      "source": "NASA",
+      "date": "Tue, 29 Dec 2026 15:23:02 +0000",
+      "summary": "Orion A, a giant cloud of interstellar gas and dust, is featured in this image released on Dec. 16, 2026. Clouds like this are ideal locations for star formation. X-rays from the Chandra X-ray Observatory and ESA’s (European Space Agency) XMM-Newton (pink and purple) reveal young stars that send bursts of X-rays and strong winds out […]",
+      "url": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/"
+    },
+    {
+      "category": "Science",
+      "title": " How China is engineering its way out of a water crisis ",
+      "source": " Latest from Live Science ",
+      "date": "Tue, 29 Dec 2026 15:00:00 +0000",
+      "summary": "Facing a severe water crisis, especially in its arid northern regions, China has embarked on some of the world's most ambitious engineering projects.",
+      "url": "https://www.livescience.com/planet-earth/how-china-is-engineering-its-way-out-of-a-water-crisis"
+    },
+    {
+      "category": "Space",
+      "title": " Birds of a different feather | Space photo of the day for Dec. 29, 2026 ",
+      "source": " Latest from Space.com ",
+      "date": "Tue, 29 Dec 2026 14:47:07 +0000",
+      "summary": "An osprey rests in the grass as NASA's Artemis III SLS (Space Launch System) \"short stack\" rocket rolls out to Kennedy Space Center's Launch Pad 39B in Florida on Dec. 28, 2026.",
+      "url": "https://www.space.com/space-exploration/artemis/birds-of-a-different-feather-space-photo-of-the-day-for-dec-29-2026"
+    },
+    {
+      "category": "Science",
+      "title": " What does 'deuterium' mean? ",
+      "source": " Latest from Live Science ",
+      "date": "Tue, 29 Dec 2026 14:00:00 +0000",
+      "summary": "Pronunciation: doo-TEER'-ee-uhm",
+      "url": "https://www.livescience.com/chemistry/science-word-of-the-day-deuterium"
+    },
+    {
+      "category": "Space",
+      "title": " The 10 best sci-fi TV shows of 2026: Star Trek, Fallout, For All Mankind & more ",
+      "source": " Latest from Space.com ",
+      "date": "Tue, 29 Dec 2026 14:00:00 +0000",
+      "summary": "Blast into the new year with our roundup of 2026's science fiction favorites and see who heads the list!",
+      "url": "https://www.space.com/entertainment/space-movies-shows/the-10-best-sci-fi-tv-shows-of-2026-star-trek-fallout-for-all-mankind-and-more"
+    },
+    {
+      "category": "AI",
+      "title": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
+      "source": "Ars Technica",
+      "date": "Tue, 29 Dec 2026 13:00:18 +0000",
+      "summary": "There's plenty to look forward to, despite RFK Jr.'s anti-vaccine agenda.",
+      "url": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/"
+    },
+    {
+      "category": "Space",
+      "title": " What has SpaceX become? How Elon Musk's company changed in a transformative 2026 ",
+      "source": " Latest from Space.com ",
+      "date": "Tue, 29 Dec 2026 13:00:00 +0000",
+      "summary": "In 2026, SpaceX caught both stages of its Starship megarocket, went public and made more money from AI than from rockets and satellites.",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/what-has-spacex-become-how-elon-musks-company-changed-in-a-transformative-2026"
+    },
+    {
+      "category": "Biblical Studies",
+      "title": "Herod’s Death, Jesus’ Birth and a Lunar Eclipse",
+      "source": "Biblical Archaeology Society",
+      "date": "Tue, 29 Dec 2026 12:00:41 +0000",
+      "summary": "Read letters published in the Q&C section of BAR debating the dates of Herod’s death, Jesus’ birth and to which lunar eclipse Josephus was referring.\nThe post Herod’s Death, Jesus’ Birth and a Lunar Eclipse appeared first on Biblical Archaeology Society.",
+      "url": "https://www.biblicalarchaeology.org/daily/people-cultures-in-the-bible/jesus-historical-jesus/herods-death-jesus-birth-and-a-lunar-eclipse/"
+    },
+    {
+      "category": "Biblical Studies",
+      "title": "The Betrothal of Mary and Joseph in the Bible",
+      "source": "Biblical Archaeology Society",
+      "date": "Tue, 29 Dec 2026 12:00:38 +0000",
+      "summary": "With Christmas around the corner, many people read the Nativity stories in Matthew 1–2 and Luke 1–2. Tucked into these narratives are the engagement and […]\nThe post The Betrothal of Mary and Joseph in the Bible appeared first on Biblical Archaeology Society.",
+      "url": "https://www.biblicalarchaeology.org/daily/biblical-topics/new-testament/mary-and-joseph-in-the-bible/"
+    },
+    {
+      "category": "AI",
+      "title": "Film Technica: Our top picks for the best films of 2026",
+      "source": "Ars Technica",
+      "date": "Tue, 29 Dec 2026 12:00:15 +0000",
+      "summary": "Comedy, drama, romcom, biopic, documentary, sci-fi, horror... 2026 gave us a little bit of everything.",
+      "url": "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/"
+    },
+    {
+      "category": "Space",
+      "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
+      "source": "NASA",
+      "date": "Tue, 29 Dec 2026 05:05:00 +0000",
+      "summary": "APOD Science APOD APOD: 2026 December 29 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated The […]",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/"
+    },
+    {
+      "category": "Theology",
+      "title": "The Best of ‘Gospelbound’: Looking Back on 200 Episodes",
+      "source": "The Gospel Coalition",
+      "date": "Tue, 29 Dec 2026 05:04:07 +0000",
+      "summary": "Collin Hansen celebrates the 200th episode of ‘Gospelbound’ by looking back at his favorite episodes from the last six years.",
+      "url": "https://www.thegospelcoalition.org/podcasts/gospelbound/looking-back-200-episodes/"
+    },
+    {
+      "category": "Space",
+      "title": "Counting Down to 2027: Three",
+      "source": "NASA",
+      "date": "Tue, 29 Dec 2026 05:00:00 +0000",
+      "summary": "The edge of Iceland’s Vatnajökull ice cap curves like the number “3” beside lava that erupted in 2014 and 2015.",
+      "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/"
+    },
+    {
+      "category": "Theology",
+      "title": "Cross-References Will Sharpen Your Preaching",
+      "source": "The Gospel Coalition",
+      "date": "Tue, 29 Dec 2026 05:00:00 +0000",
+      "summary": "See these connections as doorways, as opportunities to travel to a new world: the world of the Bible.",
+      "url": "https://www.thegospelcoalition.org/article/cross-references-sharpen-preaching/"
     },
     {
       "category": "AI",
@@ -67,100 +187,12 @@
       "url": "https://www.9marks.org/article/expanding-your-rhetorical-range-in-preaching/?utm_source=rss&utm_medium=rss&utm_campaign=expanding-your-rhetorical-range-in-preaching"
     },
     {
-      "category": "Space",
-      "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration ",
-      "source": "NASA",
-      "date": "Mon, 28 Dec 2026 20:58:44 +0000",
-      "summary": "NASA will head into 2027 with 40% of the world’s nations working with the agency through the Artemis Accords to advance transparent, peaceful, responsible, and safe space exploration. With this growth, about two-thirds of the countries that are parties to the 1967 Outer Space Treaty also have signed the Artemis Accords.  A record 20 nations […]",
-      "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/"
-    },
-    {
-      "category": "AI",
-      "title": "Scientists turned fish cells into lasers",
-      "source": "Ars Technica",
-      "date": "Mon, 28 Dec 2026 19:35:02 +0000",
-      "summary": "No word on whether the fish were ill-tempered, before or after the lasers.",
-      "url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/"
-    },
-    {
       "category": "History",
       "title": "L’Enfant and Covert Battles for the City of Washington: A Straw Too Much",
       "source": "Journal of the American Revolution",
       "date": "Mon, 28 Dec 2026 18:43:45 +0000",
       "summary": "France lost extensive North American territories following defeat in the Seven Years’ War. During the war, French writers called their American and British foes “barbaric, dishonorable, uncouth enemies.” When America declared independence from Britain, France desperately wanted to help. However, French perception of Americans needed to change. France created a fake, supposedly Dutch gazette which […]\nThe post L’Enfant and Covert Battles for the City of Washington: A Straw Too Much appeared first on Journal of the American Revolution.",
       "url": "https://allthingsliberty.com/2026/12/lenfant-and-covert-battles-for-the-city-of-washington-a-straw-too-much/"
-    },
-    {
-      "category": "Science",
-      "title": " Evolution keeps returning to a simple leaf shape — but it's not why you think ",
-      "source": " Latest from Live Science ",
-      "date": "Mon, 28 Dec 2026 18:00:00 +0000",
-      "summary": "For the last 150 million years, plant species have developed complex leaf shapes, but then reverted to simple shapes. Some scientists think they know why.",
-      "url": "https://www.livescience.com/planet-earth/plants/evolution-keeps-returning-to-a-simple-leaf-shape-but-its-not-why-you-think"
-    },
-    {
-      "category": "AI",
-      "title": "Why zombie-ant corpses linger longer",
-      "source": "Ars Technica",
-      "date": "Mon, 28 Dec 2026 17:05:07 +0000",
-      "summary": "Infected ant cadavers lasted months longer than other infected arthropod remains.",
-      "url": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/"
-    },
-    {
-      "category": "Science",
-      "title": " 'It was an extremely inactive season': What happened to all the Atlantic hurricanes this year? ",
-      "source": " Latest from Live Science ",
-      "date": "Mon, 28 Dec 2026 16:00:00 +0000",
-      "summary": "Climate change is supercharging hurricanes, yet the Atlantic was basically dead this year, thanks to an assist from El Niño.",
-      "url": "https://www.livescience.com/planet-earth/weather/it-was-an-extremely-inactive-season-what-happened-to-all-the-atlantic-hurricanes-this-year"
-    },
-    {
-      "category": "Space",
-      "title": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
-      "source": "NASA",
-      "date": "Mon, 28 Dec 2026 15:25:51 +0000",
-      "summary": "CSDA’s Subject Matter Expert-led, evaluation process ensures that commercial satellite data are expertly assessed for accuracy and utility.",
-      "url": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/"
-    },
-    {
-      "category": "Space",
-      "title": "Webb Telescope Brings Hidden Stars to Light",
-      "source": "NASA",
-      "date": "Mon, 28 Dec 2026 15:13:01 +0000",
-      "summary": "NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec. 18 image from NASA’s James Webb Space Telescope. This region likely began its star-formation journey 8 million years ago, when two shells of hydrogen gas crashed into one another. The first stars here began to shine 4 or 5 million […]",
-      "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/"
-    },
-    {
-      "category": "Science",
-      "title": " These are some of the world's best wildlife photos from 2026 ",
-      "source": " Latest from Live Science ",
-      "date": "Mon, 28 Dec 2026 15:00:00 +0000",
-      "summary": "The Wildlife Photographer of Year 2026 showcased amazing photos this year — and Live Science got a first look at all the finalists.",
-      "url": "https://www.livescience.com/animals/these-are-some-of-the-worlds-best-wildlife-photos-from-2026"
-    },
-    {
-      "category": "Space",
-      "title": " 'Short stack' of giant SLS rocket rolls out | Space photo of the day for Dec. 28, 2026 ",
-      "source": " Latest from Space.com ",
-      "date": "Mon, 28 Dec 2026 14:22:49 +0000",
-      "summary": "NASA's Artemis III Space Launch System \"short stack\" is rolled out to Kennedy Space Center's Launch Pad 39B for a tanking test on Dec. 28, 2026.",
-      "url": "https://www.space.com/space-exploration/artemis/short-stack-of-giant-sls-rocket-rolls-out-space-photo-of-the-day-for-dec-28-2026"
-    },
-    {
-      "category": "Space",
-      "title": " The 10 best sci-fi movies of 2026: From 'Dune' to 'Project Hail Mary' ",
-      "source": " Latest from Space.com ",
-      "date": "Mon, 28 Dec 2026 14:00:00 +0000",
-      "summary": "Our favorite sci-fi cinematic offerings of the last 12 months.",
-      "url": "https://www.space.com/entertainment/space-movies-shows/the-10-best-sci-fi-movies-of-2026-from-dune-to-project-hail-mary"
-    },
-    {
-      "category": "Space",
-      "title": " AI agents helped researchers beat human competitors in top cosmology contest ",
-      "source": " Latest from Space.com ",
-      "date": "Mon, 28 Dec 2026 13:00:00 +0000",
-      "summary": "With human help, AI agents built a machine learning model that can analyze deep-space images so well that it won in a competition.",
-      "url": "https://www.space.com/technology/ai-agents-helped-researchers-beat-human-competitors-in-top-cosmology-contest"
     },
     {
       "category": "Biblical Studies",
@@ -171,44 +203,12 @@
       "url": "https://www.biblicalarchaeology.org/daily/archaeology-today/top-10-biblical-archaeology-stories-of-2026/"
     },
     {
-      "category": "Biblical Studies",
-      "title": "Digging Through Time at Chorazin",
-      "source": "Biblical Archaeology Society",
-      "date": "Mon, 28 Dec 2026 11:00:39 +0000",
-      "summary": "If you find yourself navigating the winding roads north of the Sea of Galilee, past the familiar markers of Capernaum and the Mount of Beatitudes, […]\nThe post Digging Through Time at Chorazin appeared first on Biblical Archaeology Society.",
-      "url": "https://www.biblicalarchaeology.org/daily/biblical-sites-places/biblical-archaeology-sites/digging-through-time-at-chorazin/"
-    },
-    {
       "category": "Theology",
       "title": "Virtue Is for Ordinary Christians",
       "source": "The Gospel Coalition",
       "date": "Mon, 28 Dec 2026 05:02:00 +0000",
       "summary": "In ‘The Pursuit of Character,’ Arbo offers Christians a useful introduction to cardinal and theological virtues that ensures those virtues remain grounded in a robust Christian theology.",
       "url": "https://www.thegospelcoalition.org/reviews/virtue-ordinary-christians/"
-    },
-    {
-      "category": "Theology",
-      "title": "My Favorite Movies of 2026",
-      "source": "The Gospel Coalition",
-      "date": "Mon, 28 Dec 2026 05:00:00 +0000",
-      "summary": "Brett McCracken shares his list of favorite movies and documentaries released in 2026.",
-      "url": "https://www.thegospelcoalition.org/article/favorite-movies-2026/"
-    },
-    {
-      "category": "Biblical Studies",
-      "title": "How the Serpent in the Garden Became Satan",
-      "source": "Biblical Archaeology Society",
-      "date": "Sun, 27 Dec 2026 12:00:59 +0000",
-      "summary": "The serpent in the Garden of Eden is portrayed as just that: a serpent. The story in Genesis 2–3 contains no hint that he embodies the devil, Satan or any other evil power. So where does the devil come into the details of Eden? Biblical scholar Shawna Dolansky examines how the serpent became Satan.\nThe post How the Serpent in the Garden Became Satan appeared first on Biblical Archaeology Society.",
-      "url": "https://www.biblicalarchaeology.org/daily/biblical-topics/bible-interpretation/how-the-serpent-in-the-garden-became-satan/"
-    },
-    {
-      "category": "Theology",
-      "title": "Better Apologetics Begins with Better Discipleship",
-      "source": "The Gospel Coalition",
-      "date": "Sun, 27 Dec 2026 05:00:00 +0000",
-      "summary": "If our discipleship of people stops with giving them arguments, we risk producing half-formed disciples: Christians who can defend the faith intellectually but struggle to embody it faithfully.",
-      "url": "https://www.thegospelcoalition.org/article/better-apologetics-discipleship/"
     },
     {
       "category": "Science",
