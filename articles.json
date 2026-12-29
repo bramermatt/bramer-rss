@@ -1,54 +1,78 @@
 {
-  "lastUpdated": "2026-12-28T20:30:10.672Z",
+  "lastUpdated": "2026-12-29T04:05:09.222Z",
   "articleCount": 39,
   "articles": [
     {
-      "category": "Science",
-      "title": "Surveillance cameras more focused on diverse communities, study reveals",
-      "source": "Phys.org - latest science and technology news stories",
-      "date": "Mon, 28 Dec 2026 15:28:43 EST",
-      "summary": "Drive to Home Depot to pick up some paint, drop off your children at school or head across town for a doctor's appointment, and chances are your movements are being recorded in a database accessible to police.",
-      "url": "https://phys.org/news/2026-12-surveillance-cameras-focused-diverse-communities.html"
-    },
-    {
-      "category": "Science",
-      "title": "New framework guides responsible use of generative AI in online higher education",
-      "source": "Phys.org - latest science and technology news stories",
-      "date": "Mon, 28 Dec 2026 15:20:01 EST",
-      "summary": "Scholars from University of Phoenix have published a peer-reviewed study examining how higher education institutions can responsibly integrate generative artificial intelligence (AI) into online teaching and learning. The article, \"Harnessing ChatGPT in online higher education: Implications and teaching strategies through the lens of the diffusion of innovations theory,\" published in Artificial Intelligence in Education, offers research-informed recommendations for instructional design, faculty development, assessment practices and institutional policy.",
-      "url": "https://phys.org/news/2026-12-framework-responsible-generative-ai-online.html"
-    },
-    {
-      "category": "Science",
-      "title": "Survey results offer paths to overcoming resistance to edible insects as a sustainable food alternative",
-      "source": "Phys.org - latest science and technology news stories",
-      "date": "Mon, 28 Dec 2026 15:00:04 EST",
-      "summary": "A study by the University of Granada (UGR), published in the journal International Journal of Gastronomy and Food Science, examines how to encourage the acceptance of edible insects as a sustainable food alternative in Spain.",
-      "url": "https://phys.org/news/2026-12-survey-results-paths-resistance-edible.html"
+      "category": "AI",
+      "title": "A rare look inside the shuttered San Francisco Centre mall",
+      "source": "Hacker News: Front Page",
+      "date": "Tue, 29 Dec 2026 03:28:32 +0000",
+      "summary": "Article URL: https://www.mrericsir.com/blog/local/its-christmas-lets-visit-the-westfield-san-francisco-centre-mall/\nComments URL: https://news.ycombinator.com/item?id=51098444\nPoints: 3\n# Comments: 0",
+      "url": "https://www.mrericsir.com/blog/local/its-christmas-lets-visit-the-westfield-san-francisco-centre-mall/"
     },
     {
       "category": "AI",
-      "title": "Tell HN: Read more \"noob\" stories and comments",
+      "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
       "source": "Hacker News: Front Page",
-      "date": "Mon, 28 Dec 2026 19:55:10 +0000",
-      "summary": "Sometimes submissions from new accounts are more interesting than from old accounts. There's a trick to view them.\nStories from new accounts (\"noobs\"):\nhttps://news.ycombinator.com/noobstories\nComments from new accounts:\nhttps://news.ycombinator.com/noobcomments\nComments URL: https://news.ycombinator.com/item?id=51093184\nPoints: 9\n# Comments: 4",
-      "url": "https://news.ycombinator.com/item?id=51093184"
+      "date": "Tue, 29 Dec 2026 02:34:20 +0000",
+      "summary": "Article URL: https://facebookresearch.github.io/DeFormer/\nComments URL: https://news.ycombinator.com/item?id=51098063\nPoints: 5\n# Comments: 1",
+      "url": "https://facebookresearch.github.io/DeFormer/"
+    },
+    {
+      "category": "Science",
+      "title": "AI models boost early warning of grasshopper plagues",
+      "source": "Phys.org - latest science and technology news stories",
+      "date": "Mon, 28 Dec 2026 21:20:01 EST",
+      "summary": "Researchers have developed two new machine-learning frameworks that integrate grasshopper developmental mechanisms to improve outbreak prediction accuracy and practical usability, addressing key limitations of existing early-warning models.",
+      "url": "https://phys.org/news/2026-12-ai-boost-early-grasshopper-plagues.html"
     },
     {
       "category": "AI",
-      "title": "Old cRPGs on a Cheap Plastic Handheld",
+      "title": "OpenRouter for Uncensored Models",
       "source": "Hacker News: Front Page",
-      "date": "Mon, 28 Dec 2026 19:48:43 +0000",
-      "summary": "Article URL: https://max.engineer/miyoo-flip-crpgs\nComments URL: https://news.ycombinator.com/item?id=51093092\nPoints: 6\n# Comments: 3",
-      "url": "https://max.engineer/miyoo-flip-crpgs"
+      "date": "Tue, 29 Dec 2026 01:30:04 +0000",
+      "summary": "Article URL: https://openuncensored.com\nComments URL: https://news.ycombinator.com/item?id=51097527\nPoints: 32\n# Comments: 13",
+      "url": "https://openuncensored.com"
+    },
+    {
+      "category": "Science",
+      "title": "Ordered gold nanoparticles spread optical enhancement beyond isolated hot spots",
+      "source": "Phys.org - latest science and technology news stories",
+      "date": "Mon, 28 Dec 2026 18:40:01 EST",
+      "summary": "A new study has achieved large-area and spatially uniform surface plasmon field enhancement by assembling ultrasmall gold nanoparticles into ordered monolayer superlattices. Led by Professor Yang Liangbao from the Hefei Institutes of Physical Science of the Chinese Academy of Sciences, the study was published in Nano Letters on Dec. 21.",
+      "url": "https://phys.org/news/2026-12-gold-nanoparticles-optical-isolated-hot.html"
+    },
+    {
+      "category": "Science",
+      "title": "The Double Cluster in Perseus isn't a true binary after all",
+      "source": "Phys.org - latest science and technology news stories",
+      "date": "Mon, 28 Dec 2026 17:40:01 EST",
+      "summary": "For decades before the Gaia era, the Double Cluster in Perseus—h and χ Persei (NGC 869 and NGC 884)—was the only known example of a binary open cluster. If you look up between Perseus and Cassiopeia on a clear, dark night, you can see them side by side. For a long time, they looked like cosmic twins: similar ages, shared sky positions and comparable motions, making them a magnet for observers and astronomers.",
+      "url": "https://phys.org/news/2026-12-cluster-perseus-isnt-true-binary.html"
     },
     {
       "category": "AI",
-      "title": "What will enter the public domain in 2027?",
-      "source": "Hacker News: Front Page",
-      "date": "Mon, 28 Dec 2026 19:39:32 +0000",
-      "summary": "Article URL: https://publicdomainreview.org/features/entering-the-public-domain/2027/\nComments URL: https://news.ycombinator.com/item?id=51092981\nPoints: 66\n# Comments: 9",
-      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/"
+      "title": "Trump's attempts to prop up coal aren't working",
+      "source": "Ars Technica",
+      "date": "Mon, 28 Dec 2026 21:06:04 +0000",
+      "summary": "Coal is down over 6% from a year ago, with wind and solar still expanding.",
+      "url": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/"
+    },
+    {
+      "category": "Theology",
+      "title": "Expanding Your Rhetorical Range in Preaching",
+      "source": "9Marks",
+      "date": "Mon, 28 Dec 2026 21:02:52 +0000",
+      "summary": "Faithful preaching involves more than teaching and application. It must include persuasion.\nThe post Expanding Your Rhetorical Range in Preaching appeared first on 9Marks.",
+      "url": "https://www.9marks.org/article/expanding-your-rhetorical-range-in-preaching/?utm_source=rss&utm_medium=rss&utm_campaign=expanding-your-rhetorical-range-in-preaching"
+    },
+    {
+      "category": "Space",
+      "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration ",
+      "source": "NASA",
+      "date": "Mon, 28 Dec 2026 20:58:44 +0000",
+      "summary": "NASA will head into 2027 with 40% of the world’s nations working with the agency through the Artemis Accords to advance transparent, peaceful, responsible, and safe space exploration. With this growth, about two-thirds of the countries that are parties to the 1967 Outer Space Treaty also have signed the Artemis Accords.  A record 20 nations […]",
+      "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/"
     },
     {
       "category": "AI",
@@ -97,14 +121,6 @@
       "date": "Mon, 28 Dec 2026 15:25:51 +0000",
       "summary": "CSDA’s Subject Matter Expert-led, evaluation process ensures that commercial satellite data are expertly assessed for accuracy and utility.",
       "url": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/"
-    },
-    {
-      "category": "AI",
-      "title": "Big scientific publisher down for five days due to cybersecurity incident",
-      "source": "Ars Technica",
-      "date": "Mon, 28 Dec 2026 15:13:05 +0000",
-      "summary": "So far, no details on what's gone wrong, or schedule for restoring access.",
-      "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/"
     },
     {
       "category": "Space",
@@ -161,14 +177,6 @@
       "date": "Mon, 28 Dec 2026 11:00:39 +0000",
       "summary": "If you find yourself navigating the winding roads north of the Sea of Galilee, past the familiar markers of Capernaum and the Mount of Beatitudes, […]\nThe post Digging Through Time at Chorazin appeared first on Biblical Archaeology Society.",
       "url": "https://www.biblicalarchaeology.org/daily/biblical-sites-places/biblical-archaeology-sites/digging-through-time-at-chorazin/"
-    },
-    {
-      "category": "Space",
-      "title": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
-      "source": "NASA",
-      "date": "Mon, 28 Dec 2026 05:05:00 +0000",
-      "summary": "APOD Science APOD APOD: 2026 December 28 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Moon Corona, Halo, […]",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/"
     },
     {
       "category": "Theology",
@@ -281,14 +289,6 @@
       "date": "Thu, 17 Dec 2026 13:01:50 +0000",
       "summary": "Thomas Jefferson is really the Godfather of American philosophy. Responsible for such treatises as the Declaration of Independence, Notes on the State of Virginia, A Summary View of the Rights of British America, and the Virginia Statute for Religious Freedom, his writings have influenced generations of Americans. A protégé of the Enlightenment, inspired by the […]\nThe post Would He Do It Again? Thomas Jefferson on Aging appeared first on Journal of the American Revolution.",
       "url": "https://allthingsliberty.com/2026/12/would-he-do-it-again-thomas-jefferson-on-aging/"
-    },
-    {
-      "category": "Theology",
-      "title": "What Can an Ancient Pope Teach Us about Pastoral Ministry Today?",
-      "source": "9Marks",
-      "date": "Fri, 11 Dec 2026 21:45:58 +0000",
-      "summary": "Pastoral ministry isn’t for every man, but for those men who are qualified and competent, it must be approached with fear and trembling. \nThe post What Can an Ancient Pope Teach Us about Pastoral Ministry Today? appeared first on 9Marks.",
-      "url": "https://www.9marks.org/review/what-can-an-ancient-pope-teach-us-about-pastoral-ministry-today/?utm_source=rss&utm_medium=rss&utm_campaign=what-can-an-ancient-pope-teach-us-about-pastoral-ministry-today"
     },
     {
       "category": "History",
