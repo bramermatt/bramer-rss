@@ -1,54 +1,102 @@
 {
-  "lastUpdated": "2026-12-29T17:38:40.525Z",
+  "lastUpdated": "2026-12-30T02:21:08.171Z",
   "articleCount": 39,
   "articles": [
     {
-      "category": "AI",
-      "title": "I put a 2048 game in front of fake admin routes; bots play it",
-      "source": "Hacker News: Front Page",
-      "date": "Tue, 29 Dec 2026 17:03:22 +0000",
-      "summary": "Article URL: https://imasters.com/inteligencia-artificial/the-magician-who-fools-robots-how-i-turned-my-website-into-an-ai-trap\nComments URL: https://news.ycombinator.com/item?id=51106526\nPoints: 5\n# Comments: 0",
-      "url": "https://imasters.com/inteligencia-artificial/the-magician-who-fools-robots-how-i-turned-my-website-into-an-ai-trap"
-    },
-    {
       "category": "Science",
-      "title": "Researchers develop 4D polarization holography, redefining ecological risk assessment of nanoplastics",
+      "title": "How white dwarf magnetism could power alien habitability",
       "source": "Phys.org - latest science and technology news stories",
-      "date": "Tue, 29 Dec 2026 12:00:03 EST",
-      "summary": "A research team led by Professor Edmund Lam of the Department of Electrical and Computer Engineering in the Faculty of Engineering at the University of Hong Kong (HKU) has developed Polarization Holographic Imaging Microscopy (PHIM), a four-dimensional (4D) imaging platform that redefines how the ecological risks of nanoplastics are assessed. The findings are published in Advanced Science.",
-      "url": "https://phys.org/news/2026-12-4d-polarization-holography-redefining-ecological.html"
+      "date": "Tue, 29 Dec 2026 20:20:02 EST",
+      "summary": "The criteria for planetary habitability have considerably shifted in the last few decades. For the longest time, scientists theorized that a planet's orbit within a star's habitable zone—the region where temperatures are just right for liquid water to exist—was sufficient for life to emerge.",
+      "url": "https://phys.org/news/2026-12-white-dwarf-magnetism-power-alien.html"
     },
     {
       "category": "AI",
-      "title": "Europe's Electricity, Live",
+      "title": "ChatGPT is not your friend",
       "source": "Hacker News: Front Page",
-      "date": "Tue, 29 Dec 2026 16:56:17 +0000",
-      "summary": "Article URL: https://380kv.eu/\nComments URL: https://news.ycombinator.com/item?id=51106419\nPoints: 28\n# Comments: 2",
-      "url": "https://380kv.eu/"
+      "date": "Wed, 30 Dec 2026 01:09:28 +0000",
+      "summary": "Article URL: http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html\nComments URL: https://news.ycombinator.com/item?id=51112813\nPoints: 39\n# Comments: 16",
+      "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html"
     },
     {
       "category": "AI",
-      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "title": "Oooops they did it again",
       "source": "Hacker News: Front Page",
-      "date": "Tue, 29 Dec 2026 16:35:56 +0000",
-      "summary": "Article URL: https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/\nComments URL: https://news.ycombinator.com/item?id=51106096\nPoints: 4\n# Comments: 0",
-      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/"
+      "date": "Wed, 30 Dec 2026 00:04:58 +0000",
+      "summary": "Article URL: https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6\nComments URL: https://news.ycombinator.com/item?id=51112272\nPoints: 19\n# Comments: 5",
+      "url": "https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6"
     },
     {
       "category": "Science",
-      "title": "Aircraft emissions leave a growing sulfur and aerosol footprint in the stratosphere",
+      "title": "New AI method turns rock scans into 3D models with less manual work",
       "source": "Phys.org - latest science and technology news stories",
-      "date": "Tue, 29 Dec 2026 11:20:04 EST",
-      "summary": "Commercial aviation is altering the chemistry of the lower stratosphere in ways that could have implications for climate and the ozone layer. A new study drawing on a decade of airborne measurements has found that sulfur dioxide (SO2) from aircraft emissions—a byproduct of combustion of standard jet fuel—accumulates in the northern lower stratosphere, reaching concentrations more than five times higher than typically found elsewhere in the stratosphere.",
-      "url": "https://phys.org/news/2026-12-aircraft-emissions-sulfur-aerosol-footprint.html"
+      "date": "Tue, 29 Dec 2026 18:40:04 EST",
+      "summary": "Scientists from Skoltech—a VEB.RF Group institution—have taught a neural network to build comprehensive three-dimensional digital models of rock cores for a section of rock comparable in size to a well's diameter. The team used unsupervised learning: Costly expert data labeling, which was previously mandatory, is now needed only at the final step and only for a small amount of data. Compared with a fully supervised counterpart, the new approach cut the error in estimating rock permeability by about a factor of four.",
+      "url": "https://phys.org/news/2026-12-ai-method-scans-3d-manual.html"
+    },
+    {
+      "category": "AI",
+      "title": "Happy 17th Birthday to Krebsonsecurity.com",
+      "source": "Hacker News: Front Page",
+      "date": "Tue, 29 Dec 2026 23:33:38 +0000",
+      "summary": "Article URL: https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/\nComments URL: https://news.ycombinator.com/item?id=51111927\nPoints: 122\n# Comments: 7",
+      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/"
     },
     {
       "category": "Science",
-      "title": "Why do we ignore the people right in front of us to look at our phones?",
+      "title": "The zombie fungus that inspired “The Last of Us” has a disturbing new secret",
+      "source": "All Top News -- ScienceDaily",
+      "date": "Tue, 29 Dec 2026 18:18:10 EST",
+      "summary": "Scientists have discovered that the zombie fungus behind The Last of Us can leave dead ants clinging to plants for at least 10 months. These remarkably persistent corpses often form eerie “graveyards” that could make fungal outbreaks appear more widespread than they really are.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261229020627.htm"
+    },
+    {
+      "category": "Science",
+      "title": "Climate warming reshapes soil organic carbon composition, global study finds",
       "source": "Phys.org - latest science and technology news stories",
-      "date": "Tue, 29 Dec 2026 11:20:02 EST",
-      "summary": "Have you ever picked up your phone, started scrolling and then realized you can't quite remember why you reached for it? With time away from work over the holidays, perhaps you were sitting on the sofa with your partner, having dinner with friends or even attending a social gathering. You weren't expecting an important message. Yet somehow, your phone was in your hand.",
-      "url": "https://phys.org/news/2026-12-people-front.html"
+      "date": "Tue, 29 Dec 2026 16:40:01 EST",
+      "summary": "Climate warming can alter the composition of soil organic carbon (SOC), even when changes in total SOC stocks remain relatively small, according to a global synthesis of field warming experiments. The study was published in PNAS.",
+      "url": "https://phys.org/news/2026-12-climate-reshapes-soil-carbon-composition.html"
+    },
+    {
+      "category": "Space",
+      "title": "NASA Awards Program Analysis, Support Services Contract",
+      "source": "NASA",
+      "date": "Tue, 29 Dec 2026 21:05:59 +0000",
+      "summary": "NASA has selected X3M Systems, LLC for the award of the Program Analysis and Control (PAAC) VI support services contract. The indefinite-delivery/indefinite-quantity basic contract with cost-plus-fixed-fee task orders has a minimum ordering value of $1 million and a maximum ordering value of $495 million. The contract’s five-year ordering period is anticipated to begin April 1, […]",
+      "url": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/"
+    },
+    {
+      "category": "AI",
+      "title": "Politics overrules personal experience: partisanship and antidepressants",
+      "source": "Ars Technica",
+      "date": "Tue, 29 Dec 2026 20:41:40 +0000",
+      "summary": "Reading people info on RFK Jr.'s statements makes an existing polarization worse.",
+      "url": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/"
+    },
+    {
+      "category": "Space",
+      "title": " On this day in space! Dec. 29, 1777: Captain James Cook observes an annular solar eclipse while searching for the Northwest Passage ",
+      "source": " Latest from Space.com ",
+      "date": "Tue, 29 Dec 2026 20:11:35 +0000",
+      "summary": "On Dec. 29, 1777, Captain James Cook observed an annular solar eclipse, also known as a ring of fire in the sky.  Here's why it mattered.",
+      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-29-2026"
+    },
+    {
+      "category": "AI",
+      "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
+      "source": "Ars Technica",
+      "date": "Tue, 29 Dec 2026 18:10:01 +0000",
+      "summary": "Five out of six times, the egg (including the yolk) was still intact after impact.",
+      "url": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/"
+    },
+    {
+      "category": "Science",
+      "title": " Orcas blowing up sunfish and chimp 'civil war': The wildest animal videos of 2026 ",
+      "source": " Latest from Live Science ",
+      "date": "Tue, 29 Dec 2026 18:00:00 +0000",
+      "summary": "Researchers and the public shared a stream of astonishing animal videos in 2026, capturing plenty of never-before-seen behaviors and scientific firsts. Here are 10 of the best examples we covered at Live Science.",
+      "url": "https://www.livescience.com/animals/orcas-blowing-up-sunfish-and-chimp-civil-war-the-wildest-animal-videos-of-2026"
     },
     {
       "category": "Science",
@@ -83,14 +131,6 @@
       "url": "https://www.space.com/space-exploration/artemis/birds-of-a-different-feather-space-photo-of-the-day-for-dec-29-2026"
     },
     {
-      "category": "Science",
-      "title": " What does 'deuterium' mean? ",
-      "source": " Latest from Live Science ",
-      "date": "Tue, 29 Dec 2026 14:00:00 +0000",
-      "summary": "Pronunciation: doo-TEER'-ee-uhm",
-      "url": "https://www.livescience.com/chemistry/science-word-of-the-day-deuterium"
-    },
-    {
       "category": "Space",
       "title": " The 10 best sci-fi TV shows of 2026: Star Trek, Fallout, For All Mankind & more ",
       "source": " Latest from Space.com ",
@@ -105,14 +145,6 @@
       "date": "Tue, 29 Dec 2026 13:00:18 +0000",
       "summary": "There's plenty to look forward to, despite RFK Jr.'s anti-vaccine agenda.",
       "url": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/"
-    },
-    {
-      "category": "Space",
-      "title": " What has SpaceX become? How Elon Musk's company changed in a transformative 2026 ",
-      "source": " Latest from Space.com ",
-      "date": "Tue, 29 Dec 2026 13:00:00 +0000",
-      "summary": "In 2026, SpaceX caught both stages of its Starship megarocket, went public and made more money from AI than from rockets and satellites.",
-      "url": "https://www.space.com/space-exploration/launches-spacecraft/what-has-spacex-become-how-elon-musks-company-changed-in-a-transformative-2026"
     },
     {
       "category": "Biblical Studies",
@@ -131,14 +163,6 @@
       "url": "https://www.biblicalarchaeology.org/daily/biblical-topics/new-testament/mary-and-joseph-in-the-bible/"
     },
     {
-      "category": "AI",
-      "title": "Film Technica: Our top picks for the best films of 2026",
-      "source": "Ars Technica",
-      "date": "Tue, 29 Dec 2026 12:00:15 +0000",
-      "summary": "Comedy, drama, romcom, biopic, documentary, sci-fi, horror... 2026 gave us a little bit of everything.",
-      "url": "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/"
-    },
-    {
       "category": "Space",
       "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
       "source": "NASA",
@@ -155,28 +179,12 @@
       "url": "https://www.thegospelcoalition.org/podcasts/gospelbound/looking-back-200-episodes/"
     },
     {
-      "category": "Space",
-      "title": "Counting Down to 2027: Three",
-      "source": "NASA",
-      "date": "Tue, 29 Dec 2026 05:00:00 +0000",
-      "summary": "The edge of Iceland’s Vatnajökull ice cap curves like the number “3” beside lava that erupted in 2014 and 2015.",
-      "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/"
-    },
-    {
       "category": "Theology",
       "title": "Cross-References Will Sharpen Your Preaching",
       "source": "The Gospel Coalition",
       "date": "Tue, 29 Dec 2026 05:00:00 +0000",
       "summary": "See these connections as doorways, as opportunities to travel to a new world: the world of the Bible.",
       "url": "https://www.thegospelcoalition.org/article/cross-references-sharpen-preaching/"
-    },
-    {
-      "category": "AI",
-      "title": "Trump's attempts to prop up coal aren't working",
-      "source": "Ars Technica",
-      "date": "Mon, 28 Dec 2026 21:06:04 +0000",
-      "summary": "Coal is down over 6% from a year ago, with wind and solar still expanding.",
-      "url": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/"
     },
     {
       "category": "Theology",
@@ -241,14 +249,6 @@
       "date": "Tue, 22 Dec 2026 19:00:00 GMT",
       "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
       "url": "https://openai.com/index/chatgpt-financial-services-updates"
-    },
-    {
-      "category": "Science",
-      "title": "A bizarre contagious cancer is spreading from fish to fish",
-      "source": "All Top News -- ScienceDaily",
-      "date": "Tue, 22 Dec 2026 13:40:30 EST",
-      "summary": "Scientists have discovered a remarkably unusual cancer that spreads directly between catfish, with living tumor cells behaving like infectious parasites. The disease may have existed for centuries and suggests that contagious cancers could be more widespread in nature than previously thought.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm"
     },
     {
       "category": "Science",
