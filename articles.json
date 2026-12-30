@@ -1,70 +1,190 @@
 {
-  "lastUpdated": "2026-12-30T02:21:08.171Z",
+  "lastUpdated": "2026-12-30T20:01:42.502Z",
   "articleCount": 39,
   "articles": [
     {
       "category": "Science",
-      "title": "How white dwarf magnetism could power alien habitability",
+      "title": "Microscopic tooth marks reveal mixed diet of mysterious extinct South African caprin",
       "source": "Phys.org - latest science and technology news stories",
-      "date": "Tue, 29 Dec 2026 20:20:02 EST",
-      "summary": "The criteria for planetary habitability have considerably shifted in the last few decades. For the longest time, scientists theorized that a planet's orbit within a star's habitable zone—the region where temperatures are just right for liquid water to exist—was sufficient for life to emerge.",
-      "url": "https://phys.org/news/2026-12-white-dwarf-magnetism-power-alien.html"
+      "date": "Wed, 30 Dec 2026 15:00:02 EST",
+      "summary": "Thousands of years ago, an extinct goat relative called a caprin roamed the rugged mountains of South Africa. Its teeth had long suggested it ate grasses, but a closer look at microscopic pits and scratches reveals it often ate leaves and shrubs instead.",
+      "url": "https://phys.org/news/2026-12-microscopic-tooth-reveal-diet-mysterious.html"
     },
     {
       "category": "AI",
-      "title": "ChatGPT is not your friend",
+      "title": "SpaceX reportedly used Anthropic's models to train Grok without permission",
       "source": "Hacker News: Front Page",
-      "date": "Wed, 30 Dec 2026 01:09:28 +0000",
-      "summary": "Article URL: http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html\nComments URL: https://news.ycombinator.com/item?id=51112813\nPoints: 39\n# Comments: 16",
-      "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html"
+      "date": "Wed, 30 Dec 2026 19:30:25 +0000",
+      "summary": "Article URL: https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/\nComments URL: https://news.ycombinator.com/item?id=51123056\nPoints: 12\n# Comments: 0",
+      "url": "https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/"
     },
     {
       "category": "AI",
-      "title": "Oooops they did it again",
+      "title": "Past Imperfect: The art of telling the full story",
       "source": "Hacker News: Front Page",
-      "date": "Wed, 30 Dec 2026 00:04:58 +0000",
-      "summary": "Article URL: https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6\nComments URL: https://news.ycombinator.com/item?id=51112272\nPoints: 19\n# Comments: 5",
-      "url": "https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6"
-    },
-    {
-      "category": "Science",
-      "title": "New AI method turns rock scans into 3D models with less manual work",
-      "source": "Phys.org - latest science and technology news stories",
-      "date": "Tue, 29 Dec 2026 18:40:04 EST",
-      "summary": "Scientists from Skoltech—a VEB.RF Group institution—have taught a neural network to build comprehensive three-dimensional digital models of rock cores for a section of rock comparable in size to a well's diameter. The team used unsupervised learning: Costly expert data labeling, which was previously mandatory, is now needed only at the final step and only for a small amount of data. Compared with a fully supervised counterpart, the new approach cut the error in estimating rock permeability by about a factor of four.",
-      "url": "https://phys.org/news/2026-12-ai-method-scans-3d-manual.html"
-    },
-    {
-      "category": "AI",
-      "title": "Happy 17th Birthday to Krebsonsecurity.com",
-      "source": "Hacker News: Front Page",
-      "date": "Tue, 29 Dec 2026 23:33:38 +0000",
-      "summary": "Article URL: https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/\nComments URL: https://news.ycombinator.com/item?id=51111927\nPoints: 122\n# Comments: 7",
-      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/"
-    },
-    {
-      "category": "Science",
-      "title": "The zombie fungus that inspired “The Last of Us” has a disturbing new secret",
-      "source": "All Top News -- ScienceDaily",
-      "date": "Tue, 29 Dec 2026 18:18:10 EST",
-      "summary": "Scientists have discovered that the zombie fungus behind The Last of Us can leave dead ants clinging to plants for at least 10 months. These remarkably persistent corpses often form eerie “graveyards” that could make fungal outbreaks appear more widespread than they really are.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261229020627.htm"
-    },
-    {
-      "category": "Science",
-      "title": "Climate warming reshapes soil organic carbon composition, global study finds",
-      "source": "Phys.org - latest science and technology news stories",
-      "date": "Tue, 29 Dec 2026 16:40:01 EST",
-      "summary": "Climate warming can alter the composition of soil organic carbon (SOC), even when changes in total SOC stocks remain relatively small, according to a global synthesis of field warming experiments. The study was published in PNAS.",
-      "url": "https://phys.org/news/2026-12-climate-reshapes-soil-carbon-composition.html"
+      "date": "Wed, 30 Dec 2026 19:22:42 +0000",
+      "summary": "Article URL: https://yalereview.org/article/yiyun-li-past-imperfect\nComments URL: https://news.ycombinator.com/item?id=51122943\nPoints: 3\n# Comments: 0",
+      "url": "https://yalereview.org/article/yiyun-li-past-imperfect"
     },
     {
       "category": "Space",
-      "title": "NASA Awards Program Analysis, Support Services Contract",
+      "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained ",
       "source": "NASA",
-      "date": "Tue, 29 Dec 2026 21:05:59 +0000",
-      "summary": "NASA has selected X3M Systems, LLC for the award of the Program Analysis and Control (PAAC) VI support services contract. The indefinite-delivery/indefinite-quantity basic contract with cost-plus-fixed-fee task orders has a minimum ordering value of $1 million and a maximum ordering value of $495 million. The contract’s five-year ordering period is anticipated to begin April 1, […]",
-      "url": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/"
+      "date": "Wed, 30 Dec 2026 19:21:39 +0000",
+      "summary": "Before the Artemis III mission sends NASA astronauts Randy Bresnik, Andre Douglas, Frank Rubio and ESA (European Space Agency) astronaut Luca Parmitano to test a series of rendezvous and docking objectives in low Earth orbit with test versions of commercial human landing systems, the launch team at NASA’s Kennedy Space Center in Florida and supporting […]",
+      "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/"
+    },
+    {
+      "category": "AI",
+      "title": "Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale",
+      "source": "Hacker News: Front Page",
+      "date": "Wed, 30 Dec 2026 19:16:35 +0000",
+      "summary": "Article URL: https://strict.ai/blog/peer-to-peer-mac-screen-sharing\nComments URL: https://news.ycombinator.com/item?id=51122864\nPoints: 5\n# Comments: 0",
+      "url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing"
+    },
+    {
+      "category": "Space",
+      "title": "TB 26-11: Woven Fabric for Use in a High Oxygen Environment",
+      "source": "NASA",
+      "date": "Wed, 30 Dec 2026 19:07:59 +0000",
+      "summary": "For more information, contact Kamili J. Shaw, Langley Research Center, kamili.j.shaw@nasa.gov. Download PDF here Flammability test results are reported for a commercial off-the-shelf (COTS) woven fabric for use in elevated oxygen environments anticipated for future lunar and Martian missions. A grey twill woven fabric from Techs Santanderina in Spain composed of 93% Teijin Aramid Teijinconex® […]",
+      "url": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/"
+    },
+    {
+      "category": "Science",
+      "title": "A simple model could explain why some plant roots grow in waves",
+      "source": "Phys.org - latest science and technology news stories",
+      "date": "Wed, 30 Dec 2026 13:20:01 EST",
+      "summary": "As plants develop, their roots do not always grow straight downward. Instead, some roots follow wavy paths, changing directions often as they grow. The reasons why these wavy roots emerge in some plants but not others are not yet fully clear.",
+      "url": "https://phys.org/news/2026-12-simple-roots.html"
+    },
+    {
+      "category": "Science",
+      "title": "Unusual high-energy nuclear recoil leads to a theory that proposes a new fundamental force",
+      "source": "Phys.org - latest science and technology news stories",
+      "date": "Wed, 30 Dec 2026 12:00:01 EST",
+      "summary": "Dark matter has mostly been an explanation for the universe's excess gravity, which cannot be explained by the observed ordinary matter. So far, no experiments have actually found dark matter particles.",
+      "url": "https://phys.org/news/2026-12-unusual-high-energy-nuclear-recoil.html"
+    },
+    {
+      "category": "Space",
+      "title": " On this day in space! Dec. 30, 1930: US Army balloonist snaps 1st photo of the curvature of the Earth ",
+      "source": " Latest from Space.com ",
+      "date": "Wed, 30 Dec 2026 16:44:32 +0000",
+      "summary": "On Dec. 30, 1930, the first-ever photo of the Earth's curvature was taken by a US Army Air Corps balloonist. Here's why it mattered.",
+      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-30-2026"
+    },
+    {
+      "category": "Space",
+      "title": "Snowy Chicago",
+      "source": "NASA",
+      "date": "Wed, 30 Dec 2026 16:33:12 +0000",
+      "summary": "A wintry landscape surrounds Chicago, Illinois, along the southern shoreline of Lake Michigan in this Dec. 16, 2026, photograph taken from the International Space Station as it orbited 259 miles above Earth. The Little Kankakee River (right) seemingly cracks through the snow-covered ground. Keep up with space station activity on the International Space Station blog. […]",
+      "url": "https://www.nasa.gov/image-article/snowy-chicago/"
+    },
+    {
+      "category": "Space",
+      "title": " Home of human spaceflight... from space  | Space photo of the day for Dec. 30, 2026 ",
+      "source": " Latest from Space.com ",
+      "date": "Wed, 30 Dec 2026 16:12:32 +0000",
+      "summary": "Houston, Texas, home of the U.S. human spaceflight program and Mission Control, is seen in a photo taken during a Dec. 27, 2026 spacewalk outside of the International Space Station.",
+      "url": "https://www.space.com/space-exploration/international-space-station/home-of-human-spaceflight-from-space-space-photo-of-the-day-for-dec-30-2026"
+    },
+    {
+      "category": "Space",
+      "title": " Best spaceflight photos of 2026: 12 unforgettable moments from Artemis II to Mars and beyond ",
+      "source": " Latest from Space.com ",
+      "date": "Wed, 30 Dec 2026 16:00:00 +0000",
+      "summary": "As these 12 photos show, 2026 was a year of historic firsts, ambitious rocket demonstrations and breathtaking views of our planet and the worlds beyond.",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/best-spaceflight-photos-of-2026-12-unforgettable-moments-from-artemis-ii-to-mars-and-beyond"
+    },
+    {
+      "category": "Science",
+      "title": "Life on Mars could be hiding just millimeters beneath the surface",
+      "source": "All Top News -- ScienceDaily",
+      "date": "Wed, 30 Dec 2026 10:49:22 EST",
+      "summary": "Life on Mars could be hiding just millimeters beneath the surface, drawing water from the air and remaining dormant for nearly the entire Martian year. Scientists have outlined five remarkable survival strategies that could help guide the search for living Martian microbes.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261230080907.htm"
+    },
+    {
+      "category": "Science",
+      "title": " Do cats meow more at men than women? ",
+      "source": " Latest from Live Science ",
+      "date": "Wed, 30 Dec 2026 15:00:00 +0000",
+      "summary": "A small study reveals that cats greet male owners more vocally than female ones. But the findings could be a result of cultural norms among the participants, rather than a universal cat behavior, scientists say.",
+      "url": "https://www.livescience.com/animals/cats/do-cats-meow-more-at-men-than-women"
+    },
+    {
+      "category": "Science",
+      "title": "Do New Year’s resolutions really work? Scientists have a surprising answer",
+      "source": "All Top News -- ScienceDaily",
+      "date": "Wed, 30 Dec 2026 09:13:57 EST",
+      "summary": "Nearly six in ten people who responded to a yearlong study were still sticking to their New Year’s resolutions, challenging the popular belief that most inevitably fail. Surprisingly, traditional goal-setting advice made little difference, suggesting that a more flexible, long-term approach may be worth considering.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm"
+    },
+    {
+      "category": "Science",
+      "title": " What does 'radioactivity' mean? ",
+      "source": " Latest from Live Science ",
+      "date": "Wed, 30 Dec 2026 14:00:00 +0000",
+      "summary": "Pronunciation: ray-dee-oh-ak-TIV'-uh-tee",
+      "url": "https://www.livescience.com/physics-mathematics/particle-physics/science-word-of-the-day-radioactivity"
+    },
+    {
+      "category": "Science",
+      "title": "Scientists discover how discarded strawberry leaves could help fight Parkinson’s",
+      "source": "All Top News -- ScienceDaily",
+      "date": "Wed, 30 Dec 2026 08:40:21 EST",
+      "summary": "Strawberry leaves contain more antioxidant polyphenols than the fruit itself and may help protect brain cells against damage linked to Parkinson’s disease. Researchers found that strawberry leaf extract improved movement and reduced nerve cell damage in mice with Parkinson’s-like symptoms.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261230080901.htm"
+    },
+    {
+      "category": "AI",
+      "title": "Customers paid the price for smart gadget companies’ growing pains in 2026",
+      "source": "Ars Technica",
+      "date": "Wed, 30 Dec 2026 13:00:27 +0000",
+      "summary": "Op-ed: A fridge should keep food cold, even without the latest software.",
+      "url": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/"
+    },
+    {
+      "category": "Science",
+      "title": " Smallpox is the only disease we’ve ever eradicated — but it could come back, and we're not prepared ",
+      "source": " Latest from Live Science ",
+      "date": "Wed, 30 Dec 2026 13:00:00 +0000",
+      "summary": "Smallpox was eradicated decades ago, but it could be possible to resurrect it, and we are not fully prepared for that outcome.",
+      "url": "https://www.livescience.com/health/viruses-infections-disease/smallpox-is-the-only-disease-weve-ever-eradicated-but-it-could-come-back-and-were-not-prepared"
+    },
+    {
+      "category": "AI",
+      "title": "Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.",
+      "source": "Ars Technica",
+      "date": "Wed, 30 Dec 2026 12:00:04 +0000",
+      "summary": "One court after another rejects claim that sports event contracts aren't gambling.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/"
+    },
+    {
+      "category": "Biblical Studies",
+      "title": "A New Survey of Ancient Jerusalem",
+      "source": "Biblical Archaeology Society",
+      "date": "Wed, 30 Dec 2026 11:45:17 +0000",
+      "summary": "A Historical Archaeology of Jerusalem Bronze and Iron Ages By Yuval Gadot (Atlanta: SBL Press, 2026), 404 pp., 100 color illustrations and maps; $82.00 (hardback), […]\nThe post A New Survey of Ancient Jerusalem appeared first on Biblical Archaeology Society.",
+      "url": "https://www.biblicalarchaeology.org/reviews/a-new-survey-of-ancient-jerusalem/"
+    },
+    {
+      "category": "Theology",
+      "title": "Empowering Creative Ideas with Strong Finances (with Tim Naddy)",
+      "source": "The Gospel Coalition",
+      "date": "Wed, 30 Dec 2026 05:04:41 +0000",
+      "summary": "Tim Naddy helped turn the Savannah Bananas into a six-team league. The CPA and SCAD professor explains why “fans first” is really the Golden Rule applied to baseball, why execution matters more than ideas, and what churches can learn.",
+      "url": "https://www.thegospelcoalition.org/podcasts/your-corner-of-the-world/empowering-creative-ideas-with-strong-finances-w-tim-naddy/"
+    },
+    {
+      "category": "Theology",
+      "title": "How to Teach Women with Years of Bible Study Experience",
+      "source": "The Gospel Coalition",
+      "date": "Wed, 30 Dec 2026 05:00:00 +0000",
+      "summary": "For many women, the biggest barrier to Bible study might not be apathy or lack of knowledge—it might be familiarity.",
+      "url": "https://www.thegospelcoalition.org/article/teach-women-study-experience/"
     },
     {
       "category": "AI",
@@ -73,78 +193,6 @@
       "date": "Tue, 29 Dec 2026 20:41:40 +0000",
       "summary": "Reading people info on RFK Jr.'s statements makes an existing polarization worse.",
       "url": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/"
-    },
-    {
-      "category": "Space",
-      "title": " On this day in space! Dec. 29, 1777: Captain James Cook observes an annular solar eclipse while searching for the Northwest Passage ",
-      "source": " Latest from Space.com ",
-      "date": "Tue, 29 Dec 2026 20:11:35 +0000",
-      "summary": "On Dec. 29, 1777, Captain James Cook observed an annular solar eclipse, also known as a ring of fire in the sky.  Here's why it mattered.",
-      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-29-2026"
-    },
-    {
-      "category": "AI",
-      "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
-      "source": "Ars Technica",
-      "date": "Tue, 29 Dec 2026 18:10:01 +0000",
-      "summary": "Five out of six times, the egg (including the yolk) was still intact after impact.",
-      "url": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/"
-    },
-    {
-      "category": "Science",
-      "title": " Orcas blowing up sunfish and chimp 'civil war': The wildest animal videos of 2026 ",
-      "source": " Latest from Live Science ",
-      "date": "Tue, 29 Dec 2026 18:00:00 +0000",
-      "summary": "Researchers and the public shared a stream of astonishing animal videos in 2026, capturing plenty of never-before-seen behaviors and scientific firsts. Here are 10 of the best examples we covered at Live Science.",
-      "url": "https://www.livescience.com/animals/orcas-blowing-up-sunfish-and-chimp-civil-war-the-wildest-animal-videos-of-2026"
-    },
-    {
-      "category": "Science",
-      "title": " 10 of the biggest findings about the first Americans in 2026 ",
-      "source": " Latest from Live Science ",
-      "date": "Tue, 29 Dec 2026 16:00:00 +0000",
-      "summary": "Here are the biggest findings from 2026 about the first Americans who arrived during the last ice age.",
-      "url": "https://www.livescience.com/archaeology/americas/10-of-the-biggest-findings-about-the-first-americans-in-2026"
-    },
-    {
-      "category": "Space",
-      "title": "Dramatic, Colorful Scene in Orion A",
-      "source": "NASA",
-      "date": "Tue, 29 Dec 2026 15:23:02 +0000",
-      "summary": "Orion A, a giant cloud of interstellar gas and dust, is featured in this image released on Dec. 16, 2026. Clouds like this are ideal locations for star formation. X-rays from the Chandra X-ray Observatory and ESA’s (European Space Agency) XMM-Newton (pink and purple) reveal young stars that send bursts of X-rays and strong winds out […]",
-      "url": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/"
-    },
-    {
-      "category": "Science",
-      "title": " How China is engineering its way out of a water crisis ",
-      "source": " Latest from Live Science ",
-      "date": "Tue, 29 Dec 2026 15:00:00 +0000",
-      "summary": "Facing a severe water crisis, especially in its arid northern regions, China has embarked on some of the world's most ambitious engineering projects.",
-      "url": "https://www.livescience.com/planet-earth/how-china-is-engineering-its-way-out-of-a-water-crisis"
-    },
-    {
-      "category": "Space",
-      "title": " Birds of a different feather | Space photo of the day for Dec. 29, 2026 ",
-      "source": " Latest from Space.com ",
-      "date": "Tue, 29 Dec 2026 14:47:07 +0000",
-      "summary": "An osprey rests in the grass as NASA's Artemis III SLS (Space Launch System) \"short stack\" rocket rolls out to Kennedy Space Center's Launch Pad 39B in Florida on Dec. 28, 2026.",
-      "url": "https://www.space.com/space-exploration/artemis/birds-of-a-different-feather-space-photo-of-the-day-for-dec-29-2026"
-    },
-    {
-      "category": "Space",
-      "title": " The 10 best sci-fi TV shows of 2026: Star Trek, Fallout, For All Mankind & more ",
-      "source": " Latest from Space.com ",
-      "date": "Tue, 29 Dec 2026 14:00:00 +0000",
-      "summary": "Blast into the new year with our roundup of 2026's science fiction favorites and see who heads the list!",
-      "url": "https://www.space.com/entertainment/space-movies-shows/the-10-best-sci-fi-tv-shows-of-2026-star-trek-fallout-for-all-mankind-and-more"
-    },
-    {
-      "category": "AI",
-      "title": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
-      "source": "Ars Technica",
-      "date": "Tue, 29 Dec 2026 13:00:18 +0000",
-      "summary": "There's plenty to look forward to, despite RFK Jr.'s anti-vaccine agenda.",
-      "url": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/"
     },
     {
       "category": "Biblical Studies",
@@ -163,28 +211,12 @@
       "url": "https://www.biblicalarchaeology.org/daily/biblical-topics/new-testament/mary-and-joseph-in-the-bible/"
     },
     {
-      "category": "Space",
-      "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
-      "source": "NASA",
-      "date": "Tue, 29 Dec 2026 05:05:00 +0000",
-      "summary": "APOD Science APOD APOD: 2026 December 29 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated The […]",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/"
-    },
-    {
       "category": "Theology",
       "title": "The Best of ‘Gospelbound’: Looking Back on 200 Episodes",
       "source": "The Gospel Coalition",
       "date": "Tue, 29 Dec 2026 05:04:07 +0000",
       "summary": "Collin Hansen celebrates the 200th episode of ‘Gospelbound’ by looking back at his favorite episodes from the last six years.",
       "url": "https://www.thegospelcoalition.org/podcasts/gospelbound/looking-back-200-episodes/"
-    },
-    {
-      "category": "Theology",
-      "title": "Cross-References Will Sharpen Your Preaching",
-      "source": "The Gospel Coalition",
-      "date": "Tue, 29 Dec 2026 05:00:00 +0000",
-      "summary": "See these connections as doorways, as opportunities to travel to a new world: the world of the Bible.",
-      "url": "https://www.thegospelcoalition.org/article/cross-references-sharpen-preaching/"
     },
     {
       "category": "Theology",
@@ -201,30 +233,6 @@
       "date": "Mon, 28 Dec 2026 18:43:45 +0000",
       "summary": "France lost extensive North American territories following defeat in the Seven Years’ War. During the war, French writers called their American and British foes “barbaric, dishonorable, uncouth enemies.” When America declared independence from Britain, France desperately wanted to help. However, French perception of Americans needed to change. France created a fake, supposedly Dutch gazette which […]\nThe post L’Enfant and Covert Battles for the City of Washington: A Straw Too Much appeared first on Journal of the American Revolution.",
       "url": "https://allthingsliberty.com/2026/12/lenfant-and-covert-battles-for-the-city-of-washington-a-straw-too-much/"
-    },
-    {
-      "category": "Biblical Studies",
-      "title": "Top 10 Biblical Archaeology Stories of 2026",
-      "source": "Biblical Archaeology Society",
-      "date": "Mon, 28 Dec 2026 11:45:43 +0000",
-      "summary": "From remarkable archaeological discoveries to new insights into familiar biblical figures and events, 2026 produced much to be excited about. Excavations, newly deciphered inscriptions, and […]\nThe post Top 10 Biblical Archaeology Stories of 2026 appeared first on Biblical Archaeology Society.",
-      "url": "https://www.biblicalarchaeology.org/daily/archaeology-today/top-10-biblical-archaeology-stories-of-2026/"
-    },
-    {
-      "category": "Theology",
-      "title": "Virtue Is for Ordinary Christians",
-      "source": "The Gospel Coalition",
-      "date": "Mon, 28 Dec 2026 05:02:00 +0000",
-      "summary": "In ‘The Pursuit of Character,’ Arbo offers Christians a useful introduction to cardinal and theological virtues that ensures those virtues remain grounded in a robust Christian theology.",
-      "url": "https://www.thegospelcoalition.org/reviews/virtue-ordinary-christians/"
-    },
-    {
-      "category": "Science",
-      "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
-      "source": "All Top News -- ScienceDaily",
-      "date": "Thu, 24 Dec 2026 06:11:57 EST",
-      "summary": "A five-minute conversation with an AI chatbot convinced nearly one in three participants to abandon a false belief. Surprisingly, the chatbot was most persuasive when people thought they were speaking with a human expert.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm"
     },
     {
       "category": "AI",
@@ -249,14 +257,6 @@
       "date": "Tue, 22 Dec 2026 19:00:00 GMT",
       "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
       "url": "https://openai.com/index/chatgpt-financial-services-updates"
-    },
-    {
-      "category": "Science",
-      "title": "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
-      "source": "All Top News -- ScienceDaily",
-      "date": "Tue, 22 Dec 2026 08:59:40 EST",
-      "summary": "Scientists analyzing Apollo 17 samples discovered a mysterious sulfur signature unlike anything found on Earth. It could reveal evidence of the Moon’s ancient atmosphere or preserve chemical traces of the planetary collision that created it.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm"
     },
     {
       "category": "History",
