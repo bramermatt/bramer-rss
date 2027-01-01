@@ -1,7 +1,55 @@
 {
-  "lastUpdated": "2026-12-31T17:38:47.066Z",
-  "articleCount": 36,
+  "lastUpdated": "2027-01-01T02:20:10.128Z",
+  "articleCount": 39,
   "articles": [
+    {
+      "category": "AI",
+      "title": "Interesting Research from 1926",
+      "source": "Hacker News: Front Page",
+      "date": "Fri, 01 Jan 2027 01:27:11 +0000",
+      "summary": "Article URL: https://bcmullins.github.io/research-from-1926/\nComments URL: https://news.ycombinator.com/item?id=51141396\nPoints: 9\n# Comments: 1",
+      "url": "https://bcmullins.github.io/research-from-1926/"
+    },
+    {
+      "category": "AI",
+      "title": "From Requests to Programs: Agent-Aware Scheduling in vLLM-Router",
+      "source": "Hacker News: Front Page",
+      "date": "Fri, 01 Jan 2027 01:24:45 +0000",
+      "summary": "Article URL: https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling\nComments URL: https://news.ycombinator.com/item?id=51141363\nPoints: 3\n# Comments: 0",
+      "url": "https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling"
+    },
+    {
+      "category": "AI",
+      "title": "Open Game Master – Self Hosted D&D Server with AI DM",
+      "source": "Hacker News: Front Page",
+      "date": "Fri, 01 Jan 2027 01:22:38 +0000",
+      "summary": "Article URL: https://opengamemaster.com/\nComments URL: https://news.ycombinator.com/item?id=51141341\nPoints: 8\n# Comments: 5",
+      "url": "https://opengamemaster.com/"
+    },
+    {
+      "category": "Science",
+      "title": " Can 'slow earthquakes' help scientists predict where the next mega-quake will hit? ",
+      "source": " Latest from Live Science ",
+      "date": "Thu, 31 Dec 2026 19:00:00 +0000",
+      "summary": "Monitoring these silent movements of tectonic plates is enabling seismologists to determine the precise location — and the approximate magnitude — of future major earthquakes",
+      "url": "https://www.livescience.com/planet-earth/earthquakes/can-slow-earthquakes-help-scientists-predict-where-the-next-mega-quake-will-hit"
+    },
+    {
+      "category": "Science",
+      "title": "Turning plants into efficient biofactories",
+      "source": "Phys.org - latest science and technology news stories",
+      "date": "Thu, 31 Dec 2026 13:00:01 EST",
+      "summary": "One major advantage of chloroplast genetic engineering is the ability to introduce several synthetic genes into chloroplasts at once as a single piece of DNA. This offers considerable potential for using plants as production platforms for biomaterials, high-value proteins and pharmaceuticals.",
+      "url": "https://phys.org/news/2026-12-efficient-biofactories.html"
+    },
+    {
+      "category": "Science",
+      "title": "California storms force Rose Parade delay as worst yet to come",
+      "source": "Phys.org - latest science and technology news stories",
+      "date": "Thu, 31 Dec 2026 12:40:01 EST",
+      "summary": "Heavy rains and blinding mountain blizzards were slamming wide swaths of California on Wednesday, storms that threatened to dampen the New Year's holiday as organizers postponed the state's iconic Rose Parade.",
+      "url": "https://phys.org/news/2026-12-california-storms-rose-parade-delay.html"
+    },
     {
       "category": "Science",
       "title": "Eggs survive a 4-story drop with less than half an inch of gel-soaked sponge",
@@ -11,36 +59,12 @@
       "url": "https://phys.org/news/2026-12-eggs-survive-story-inch-gel.html"
     },
     {
-      "category": "Science",
-      "title": "A cry of anger can sound like fear from one culture to another",
-      "source": "Phys.org - latest science and technology news stories",
-      "date": "Thu, 31 Dec 2026 11:40:01 EST",
-      "summary": "In a study of fear and anger vocalizations, when Hadza volunteers in Tanzania imagined charging into battle and gave an angry cry, French listeners often got the scene backward. They had to decide whether the cry came from the attacker or the person afraid of being attacked. They chose fear 62% of the time. When French volunteers played the attacker, the same listeners made that mistake just 25% of the time.",
-      "url": "https://phys.org/news/2026-12-cry-anger-culture.html"
-    },
-    {
-      "category": "AI",
-      "title": "Nimony 6.0.0 – The final evolution of Nim",
-      "source": "Hacker News: Front Page",
-      "date": "Thu, 31 Dec 2026 16:39:45 +0000",
-      "summary": "Article URL: https://nimony.org/version_6_0_0.html\nComments URL: https://news.ycombinator.com/item?id=51135159\nPoints: 29\n# Comments: 1",
-      "url": "https://nimony.org/version_6_0_0.html"
-    },
-    {
-      "category": "AI",
-      "title": "Microsoft's AI Chief: 15 predictions for 2027",
-      "source": "Hacker News: Front Page",
-      "date": "Thu, 31 Dec 2026 16:34:00 +0000",
-      "summary": "We are living through the arrival of a force completely unlike us, an alien intelligence that’s on track to be far smarter and more capable than any human by the end of 2027. It’s hard to describe it as anything else, and even harder to take in what it really means for the future.\nAs I reflect on how surreal this year has been, I’ve been agonizing about my own role in it all over the last 17 years. While I’m still optimistic and hopeful, and a firm believer that technology has been, and will continue to be, the engine of human progress, I also feel deeply shaken by what we’re seeing. I’m completely committed to doing whatever it takes to make superintelligence safe, aligned and contained. I really feel that this coming year, nothing else matters.\nTo have a chance of getting this right, in 2027, everyone working in AI will have to do things that will feel very unnatural. It’ll require a deeply open mind, egos set to one side, and extreme focus on prioritizing the mission of safety above all else. We will have to cooperate across labs in unprecedented ways, and do things which look anti-commercial in the short term.\nWe’ll have to work with governments like never before. Governments will have to step out of their comfort zones. And we in America and the West more widely will, like it or not, have to get more collaborative with China and other nations on AI safety.\nI cannot stress enough that this really is the greatest challenge our species has ever faced. It’s a battle not between companies and nations, but a far more consequential one between humanity and AIs that we’ll struggle to control. The more divided we remain, the more likely we’ll lose control of superintelligence.\nThe fears and the danger are real, but so is the promise. Superintelligence really can deliver a much better life for all of us. And so every person alive has a stake in the AI training and deployment decisions that are made in 2027. If we get them right, the best medical care on Earth could reach everyone and major breakthroughs in the sciences will transform everything. It’ll leave us more time to be human; to dance, to love and to argue over dinner.\nI still believe that this future is within reach. We will get there by dissolving old battle lines and finding that against uncontrolled AIs, we humans are actually all on the same side.\n(continued in the comment section, due to HN 4k character limit in the description).\nFrom: https://x.com/mustafasuleyman/status/2137942334503370810\nComments URL: https://news.ycombinator.com/item?id=51135083\nPoints: 18\n# Comments: 14",
-      "url": "https://x.com/mustafasuleyman/status/2137942334503370810"
-    },
-    {
-      "category": "Science",
-      "title": "Molecular map reveals how a West African plant hijacks the biology of sweet taste",
-      "source": "Phys.org - latest science and technology news stories",
-      "date": "Thu, 31 Dec 2026 11:00:01 EST",
-      "summary": "Sweetness isn't just for sugars. Proteins can have a sugary taste as well, including thaumatin, a sweet protein made by a West African fruit. Molecule for molecule, it's more than 100,000 times sweeter than common table sugar.",
-      "url": "https://phys.org/news/2026-12-molecular-reveals-west-african-hijacks.html"
+      "category": "Space",
+      "title": "What’s Up: January 2027 Skywatching Tips from NASA",
+      "source": "NASA",
+      "date": "Thu, 31 Dec 2026 17:00:05 +0000",
+      "summary": "A Supermoon, a Meteor Shower, and a Comet Find Venus near the crescent Moon, catch the Quadrantid meteor shower, and explore two craters on the year’s closest full Moon. Then, look for comet Encke! Skywatching Highlights Transcript Venus shines near the crescent Moon before dawn, the first meteors of the new year, a supermoon, and […]",
+      "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/"
     },
     {
       "category": "Science",
@@ -67,12 +91,12 @@
       "url": "https://www.space.com/space-exploration/artemis/party-at-the-artemis-launch-pad-space-photo-of-the-day-for-dec-31-2026"
     },
     {
-      "category": "AI",
-      "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
-      "source": "Hacker News: Front Page",
-      "date": "Thu, 31 Dec 2026 15:09:24 +0000",
-      "summary": "Article URL: https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/\nComments URL: https://news.ycombinator.com/item?id=51133791\nPoints: 113\n# Comments: 100",
-      "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/"
+      "category": "Space",
+      "title": "Artemis III SLS Short Stack Rolls Out",
+      "source": "NASA",
+      "date": "Thu, 31 Dec 2026 15:38:20 +0000",
+      "summary": "NASA’s Artemis III SLS (Space Launch System) rocket is seen in this Dec. 28, 2026, photo in its short stack configuration as it rolls out of the Vehicle Assembly Building to Launch Complex 39B at NASA’s Kennedy Space Center in Florida. The short stack, consisting of the rocket’s core stage and twin solid rocket boosters, […]",
+      "url": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/"
     },
     {
       "category": "Space",
@@ -89,14 +113,6 @@
       "date": "Thu, 31 Dec 2026 15:00:00 +0000",
       "summary": "New simulations suggest our galaxy's history is far more complex than it looks today.",
       "url": "https://www.livescience.com/space/is-this-how-the-milky-way-was-born"
-    },
-    {
-      "category": "Science",
-      "title": " What does 'exothermic' mean? ",
-      "source": " Latest from Live Science ",
-      "date": "Thu, 31 Dec 2026 14:00:00 +0000",
-      "summary": "Pronunciation: ek-soh-THUR'-mik",
-      "url": "https://www.livescience.com/chemistry/science-word-of-the-day-exothermic"
     },
     {
       "category": "AI",
@@ -129,6 +145,14 @@
       "date": "Thu, 31 Dec 2026 12:00:03 +0000",
       "summary": "Here are the vehicles that pushed our buttons this year—in a good way.",
       "url": "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/"
+    },
+    {
+      "category": "Space",
+      "title": "APOD: 2026 December 31 – A Year of Launches",
+      "source": "NASA",
+      "date": "Thu, 31 Dec 2026 05:05:00 +0000",
+      "summary": "APOD Science APOD APOD: 2026 December 31 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. A Year […]",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/"
     },
     {
       "category": "Theology",
