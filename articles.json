@@ -1,126 +1,150 @@
 {
-  "lastUpdated": "2027-01-01T02:20:10.128Z",
-  "articleCount": 39,
+  "lastUpdated": "2027-01-01T17:51:22.638Z",
+  "articleCount": 36,
   "articles": [
     {
-      "category": "AI",
-      "title": "Interesting Research from 1926",
-      "source": "Hacker News: Front Page",
-      "date": "Fri, 01 Jan 2027 01:27:11 +0000",
-      "summary": "Article URL: https://bcmullins.github.io/research-from-1926/\nComments URL: https://news.ycombinator.com/item?id=51141396\nPoints: 9\n# Comments: 1",
-      "url": "https://bcmullins.github.io/research-from-1926/"
-    },
-    {
-      "category": "AI",
-      "title": "From Requests to Programs: Agent-Aware Scheduling in vLLM-Router",
-      "source": "Hacker News: Front Page",
-      "date": "Fri, 01 Jan 2027 01:24:45 +0000",
-      "summary": "Article URL: https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling\nComments URL: https://news.ycombinator.com/item?id=51141363\nPoints: 3\n# Comments: 0",
-      "url": "https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling"
-    },
-    {
-      "category": "AI",
-      "title": "Open Game Master – Self Hosted D&D Server with AI DM",
-      "source": "Hacker News: Front Page",
-      "date": "Fri, 01 Jan 2027 01:22:38 +0000",
-      "summary": "Article URL: https://opengamemaster.com/\nComments URL: https://news.ycombinator.com/item?id=51141341\nPoints: 8\n# Comments: 5",
-      "url": "https://opengamemaster.com/"
-    },
-    {
       "category": "Science",
-      "title": " Can 'slow earthquakes' help scientists predict where the next mega-quake will hit? ",
-      "source": " Latest from Live Science ",
-      "date": "Thu, 31 Dec 2026 19:00:00 +0000",
-      "summary": "Monitoring these silent movements of tectonic plates is enabling seismologists to determine the precise location — and the approximate magnitude — of future major earthquakes",
-      "url": "https://www.livescience.com/planet-earth/earthquakes/can-slow-earthquakes-help-scientists-predict-where-the-next-mega-quake-will-hit"
-    },
-    {
-      "category": "Science",
-      "title": "Turning plants into efficient biofactories",
+      "title": "Emperor penguin bone found in Antwerp dock may trace back to 1890s Belgian Antarctic expedition",
       "source": "Phys.org - latest science and technology news stories",
-      "date": "Thu, 31 Dec 2026 13:00:01 EST",
-      "summary": "One major advantage of chloroplast genetic engineering is the ability to introduce several synthetic genes into chloroplasts at once as a single piece of DNA. This offers considerable potential for using plants as production platforms for biomaterials, high-value proteins and pharmaceuticals.",
-      "url": "https://phys.org/news/2026-12-efficient-biofactories.html"
-    },
-    {
-      "category": "Science",
-      "title": "California storms force Rose Parade delay as worst yet to come",
-      "source": "Phys.org - latest science and technology news stories",
-      "date": "Thu, 31 Dec 2026 12:40:01 EST",
-      "summary": "Heavy rains and blinding mountain blizzards were slamming wide swaths of California on Wednesday, storms that threatened to dampen the New Year's holiday as organizers postponed the state's iconic Rose Parade.",
-      "url": "https://phys.org/news/2026-12-california-storms-rose-parade-delay.html"
-    },
-    {
-      "category": "Science",
-      "title": "Eggs survive a 4-story drop with less than half an inch of gel-soaked sponge",
-      "source": "Phys.org - latest science and technology news stories",
-      "date": "Thu, 31 Dec 2026 12:20:03 EST",
-      "summary": "Impact protection is important for things like packaging for fragile goods, sports equipment, workwear and many industrial applications. And although these materials have improved over the years, hard-enough impacts still cause damage.",
-      "url": "https://phys.org/news/2026-12-eggs-survive-story-inch-gel.html"
-    },
-    {
-      "category": "Space",
-      "title": "What’s Up: January 2027 Skywatching Tips from NASA",
-      "source": "NASA",
-      "date": "Thu, 31 Dec 2026 17:00:05 +0000",
-      "summary": "A Supermoon, a Meteor Shower, and a Comet Find Venus near the crescent Moon, catch the Quadrantid meteor shower, and explore two craters on the year’s closest full Moon. Then, look for comet Encke! Skywatching Highlights Transcript Venus shines near the crescent Moon before dawn, the first meteors of the new year, a supermoon, and […]",
-      "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/"
-    },
-    {
-      "category": "Science",
-      "title": " The 'mono' virus — a key trigger for MS — may push immune cells into overdrive ",
-      "source": " Latest from Live Science ",
-      "date": "Thu, 31 Dec 2026 16:00:00 +0000",
-      "summary": "The mono virus hides inside immune cells for life and, in some cases, triggers multiple sclerosis. Now, scientists are exploring whether the infection switches immune cells into overdrive.",
-      "url": "https://www.livescience.com/health/immune-system/the-mono-virus-a-key-trigger-for-ms-may-push-immune-cells-into-overdrive"
-    },
-    {
-      "category": "Space",
-      "title": " NASA's OSIRIS-APEX probe used Earth as a stand-in to practice hunting for habitable planets ",
-      "source": " Latest from Space.com ",
-      "date": "Thu, 31 Dec 2026 16:00:00 +0000",
-      "summary": "NASA's OSIRIS-APEX studied Earth as if it were a distant exoplanet, using sunlight glinting off the oceans to help scientists search for habitable worlds.",
-      "url": "https://www.space.com/astronomy/earth/nasas-osiris-apex-probe-used-earth-as-a-stand-in-to-practice-hunting-for-habitable-planets"
-    },
-    {
-      "category": "Space",
-      "title": " Party at the Artemis launch pad | Space photo of the day for Dec. 31, 2026 ",
-      "source": " Latest from Space.com ",
-      "date": "Thu, 31 Dec 2026 15:52:16 +0000",
-      "summary": "NASA's employees and their families came out to celebrate the Artemis team’s accomplishments in 2026 on Tuesday, Dec. 29 at the Kennedy Space Center Launch Complex 39B in Florida.",
-      "url": "https://www.space.com/space-exploration/artemis/party-at-the-artemis-launch-pad-space-photo-of-the-day-for-dec-31-2026"
-    },
-    {
-      "category": "Space",
-      "title": "Artemis III SLS Short Stack Rolls Out",
-      "source": "NASA",
-      "date": "Thu, 31 Dec 2026 15:38:20 +0000",
-      "summary": "NASA’s Artemis III SLS (Space Launch System) rocket is seen in this Dec. 28, 2026, photo in its short stack configuration as it rolls out of the Vehicle Assembly Building to Launch Complex 39B at NASA’s Kennedy Space Center in Florida. The short stack, consisting of the rocket’s core stage and twin solid rocket boosters, […]",
-      "url": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/"
-    },
-    {
-      "category": "Space",
-      "title": " On this day in space! Dec. 31, 2004: NASA's Cassini spacecraft flies by Saturn's walnut moon Iapetus ",
-      "source": " Latest from Space.com ",
-      "date": "Thu, 31 Dec 2026 15:07:30 +0000",
-      "summary": "On Dec. 31, 2004, NASA's Cassini spacecraft flew by Iapetus, Saturn's third largest moon. Here's why the flyby mattered.",
-      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-31-2026"
-    },
-    {
-      "category": "Science",
-      "title": " Is this how the Milky Way was born? ",
-      "source": " Latest from Live Science ",
-      "date": "Thu, 31 Dec 2026 15:00:00 +0000",
-      "summary": "New simulations suggest our galaxy's history is far more complex than it looks today.",
-      "url": "https://www.livescience.com/space/is-this-how-the-milky-way-was-born"
+      "date": "Fri, 01 Jan 2027 12:20:01 EST",
+      "summary": "In 2008, fossil collector Klaus Weiß was surveying the dredged sediments of the Churchill Dock in Antwerp, Belgium, when he came across an unusual bone: the large neck vertebra of an emperor penguin (Aptenodytes forsteri).",
+      "url": "https://phys.org/news/2026-12-emperor-penguin-bone-antwerp-dock.html"
     },
     {
       "category": "AI",
-      "title": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
+      "title": "I Built an Image Forensics Tool. Then It Lost a Boat",
+      "source": "Hacker News: Front Page",
+      "date": "Fri, 01 Jan 2027 17:17:01 +0000",
+      "summary": "Article URL: https://www.argeliuslabs.com/i-built-an-image-forensics-tool-then-it-lost-a-boat/\nComments URL: https://news.ycombinator.com/item?id=51149053\nPoints: 3\n# Comments: 1",
+      "url": "https://www.argeliuslabs.com/i-built-an-image-forensics-tool-then-it-lost-a-boat/"
+    },
+    {
+      "category": "AI",
+      "title": "TRELLIS.3",
+      "source": "Hacker News: Front Page",
+      "date": "Fri, 01 Jan 2027 17:06:58 +0000",
+      "summary": "Article URL: https://microsoft.github.io/TRELLIS.3/\nComments URL: https://news.ycombinator.com/item?id=51148915\nPoints: 25\n# Comments: 7",
+      "url": "https://microsoft.github.io/TRELLIS.3/"
+    },
+    {
+      "category": "AI",
+      "title": "A list of disposable email domains",
+      "source": "Hacker News: Front Page",
+      "date": "Fri, 01 Jan 2027 17:06:39 +0000",
+      "summary": "Article URL: https://github.com/disposable-email-domains/disposable-email-domains\nComments URL: https://news.ycombinator.com/item?id=51148908\nPoints: 8\n# Comments: 4",
+      "url": "https://github.com/disposable-email-domains/disposable-email-domains"
+    },
+    {
+      "category": "AI",
+      "title": "Bacterial debris can reset cells' internal clocks",
       "source": "Ars Technica",
-      "date": "Thu, 31 Dec 2026 13:00:55 +0000",
-      "summary": "Misidentified as fungus, humans apparently prepared them and stored them in the soil.",
-      "url": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/"
+      "date": "Fri, 01 Jan 2027 17:01:02 +0000",
+      "summary": "Different cells respond differently, and we don't know what mediates the effect.",
+      "url": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/"
+    },
+    {
+      "category": "Space",
+      "title": " On this day in space! Jan. 1, 1801: Sicilian astronomer Giuseppe Piazzi discovers dwarf planet Ceres, the largest asteroid in the asteroid belt ",
+      "source": " Latest from Space.com ",
+      "date": "Fri, 01 Jan 2027 16:33:36 +0000",
+      "summary": "On January 1, 1801, a Sicilian astronomer named Giuseppe Piazzi discovered the dwarf planet Ceres orbiting the sun between Mars and Jupiter. Here's why it mattered.",
+      "url": "https://www.space.com/space-exploration/on-this-day-in-space-january-1-2027"
+    },
+    {
+      "category": "AI",
+      "title": "Meet the NSA's top secret hidden figures: the Queens of Code",
+      "source": "Ars Technica",
+      "date": "Fri, 01 Jan 2027 16:21:15 +0000",
+      "summary": "Eileen Buckholtz's new book tells the stories of NSA's computing women from the '60s, '70s, and '80s",
+      "url": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/"
+    },
+    {
+      "category": "Space",
+      "title": " New Year's fireworks from space | Space photo of the day for Jan. 1, 2027 ",
+      "source": " Latest from Space.com ",
+      "date": "Fri, 01 Jan 2027 16:07:40 +0000",
+      "summary": "Amid the shining night lights from cities across Europe, astronauts on the International Space Station could see the sparkle of fireworks in celebration of the New Year.",
+      "url": "https://www.space.com/space-exploration/international-space-station/new-years-fireworks-from-space-space-photo-of-the-day-for-jan-1-2027"
+    },
+    {
+      "category": "Science",
+      "title": " Artemis III to Chang'e-7: The biggest space missions coming in 2027 ",
+      "source": " Latest from Live Science ",
+      "date": "Fri, 01 Jan 2027 16:00:00 +0000",
+      "summary": "Next year is shaping up to be an important time for space exploration, so let's look ahead to the biggest space missions coming in 2027.",
+      "url": "https://www.livescience.com/space/space-exploration/artemis-iii-to-change-7-the-biggest-space-missions-coming-in-2027"
+    },
+    {
+      "category": "Space",
+      "title": " Venus, Mars and Jupiter put on a show this January — here's when to see them ",
+      "source": " Latest from Space.com ",
+      "date": "Fri, 01 Jan 2027 16:00:00 +0000",
+      "summary": "From a dazzling Venus in the morning sky to Mars and Jupiter brightening ahead of opposition, January is a rewarding month for planet watchers.",
+      "url": "https://www.space.com/stargazing/venus-mars-and-jupiter-put-on-a-show-this-january-heres-when-to-see-them"
+    },
+    {
+      "category": "Science",
+      "title": "Early farmers in Spain baked stone to make blades 7,400 years ago",
+      "source": "Phys.org - latest science and technology news stories",
+      "date": "Fri, 01 Jan 2027 10:00:01 EST",
+      "summary": "Early farmers in northeastern Spain had access to plenty of stone for making blades. Their problem was getting it to break where they wanted it to. About 7,400 years ago, they were already solving that problem by baking the rock partway through the job.",
+      "url": "https://phys.org/news/2026-12-early-farmers-spain-stone-blades.html"
+    },
+    {
+      "category": "Science",
+      "title": " Fluffy, elusive, and one of the world's oldest felines ",
+      "source": " Latest from Live Science ",
+      "date": "Fri, 01 Jan 2027 15:00:00 +0000",
+      "summary": "Researchers think Pallas' cat is one of the oldest living cat species in the world, having diverged 5.2 million years ago from a leopard ancestor.",
+      "url": "https://www.livescience.com/animals/cats/fluffy-elusive-and-one-of-the-worlds-oldest-felines"
+    },
+    {
+      "category": "AI",
+      "title": "Disney rings in the new year with full trailer for Ahsoka S2",
+      "source": "Ars Technica",
+      "date": "Fri, 01 Jan 2027 14:11:07 +0000",
+      "summary": "\"I had a vision. I saw gods, wars, and the dark side.\"",
+      "url": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/"
+    },
+    {
+      "category": "Science",
+      "title": " What does 'perihelion' mean? ",
+      "source": " Latest from Live Science ",
+      "date": "Fri, 01 Jan 2027 14:00:00 +0000",
+      "summary": "Pronunciation: per-uh-HEE'-lee-uhn",
+      "url": "https://www.livescience.com/space/science-word-of-the-day-perihelion"
+    },
+    {
+      "category": "Science",
+      "title": "Rethinking AC electrosynthesis: Direct current can be just as selective and more efficient",
+      "source": "Phys.org - latest science and technology news stories",
+      "date": "Fri, 01 Jan 2027 08:20:01 EST",
+      "summary": "For more than a century, chemists who use electricity to drive chemical reactions have relied primarily on direct current (DC), in which electricity flows in one direction and each electrode maintains a fixed role. More recently, alternating current (AC), which periodically reverses direction, has attracted attention for its potential to control chemical reactions more precisely.",
+      "url": "https://phys.org/news/2026-12-rethinking-ac-electrosynthesis-current-efficient.html"
+    },
+    {
+      "category": "Biblical Studies",
+      "title": "New Year’s Celebrations, Then and Now",
+      "source": "Biblical Archaeology Society",
+      "date": "Fri, 01 Jan 2027 11:45:23 +0000",
+      "summary": "Every New Year’s Eve, we count down, watch the ball drop, and resolve to do better. In ancient Babylon, the New Year’s festival—or akitu festival—also […]\nThe post New Year’s Celebrations, Then and Now appeared first on Biblical Archaeology Society.",
+      "url": "https://www.biblicalarchaeology.org/daily/ancient-cultures/new-years-celebrations-then-and-now/"
+    },
+    {
+      "category": "Theology",
+      "title": "The Gospel and New Fault Lines in Western Culture",
+      "source": "The Gospel Coalition",
+      "date": "Fri, 01 Jan 2027 05:02:00 +0000",
+      "summary": "Lesslie Newbigin believed that the church needs to have a missionary encounter with modern Western culture.",
+      "url": "https://www.thegospelcoalition.org/podcasts/tgc-podcast/gospel-fault-lines-western-culture/"
+    },
+    {
+      "category": "Theology",
+      "title": "You Can’t Hack Holiness",
+      "source": "The Gospel Coalition",
+      "date": "Fri, 01 Jan 2027 05:00:00 +0000",
+      "summary": "Our culture has given us remarkably sophisticated tools for self-improvement, and at times, we’ve baptized them as instruments for sanctification.",
+      "url": "https://www.thegospelcoalition.org/article/cant-hack-holiness/"
     },
     {
       "category": "Biblical Studies",
@@ -139,44 +163,12 @@
       "url": "https://www.biblicalarchaeology.org/daily/biblical-topics/bible-versions-and-translations/the-sayings-of-jesus-in-the-gospel-of-thomas/"
     },
     {
-      "category": "AI",
-      "title": "The best cars Ars Technica drove in 2026",
-      "source": "Ars Technica",
-      "date": "Thu, 31 Dec 2026 12:00:03 +0000",
-      "summary": "Here are the vehicles that pushed our buttons this year—in a good way.",
-      "url": "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/"
-    },
-    {
-      "category": "Space",
-      "title": "APOD: 2026 December 31 – A Year of Launches",
-      "source": "NASA",
-      "date": "Thu, 31 Dec 2026 05:05:00 +0000",
-      "summary": "APOD Science APOD APOD: 2026 December 31 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. A Year […]",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/"
-    },
-    {
       "category": "Theology",
       "title": "Your Church Needs More than Good Preaching",
       "source": "The Gospel Coalition",
       "date": "Thu, 31 Dec 2026 05:02:00 +0000",
       "summary": "‘Let the Word Dwell Richly’ promotes a church-wide vision of ministry that encourages all believers to use ordinary words, saturated with God’s Word, to help others grow in Christ.",
       "url": "https://www.thegospelcoalition.org/reviews/let-word-dwell-richly/"
-    },
-    {
-      "category": "Theology",
-      "title": "Is Your Life a Ministry Worth Funding?",
-      "source": "The Gospel Coalition",
-      "date": "Thu, 31 Dec 2026 05:00:00 +0000",
-      "summary": "Every Christian should be able to write a support newsletter.",
-      "url": "https://www.thegospelcoalition.org/article/life-ministry-worth-funding/"
-    },
-    {
-      "category": "AI",
-      "title": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
-      "source": "Ars Technica",
-      "date": "Wed, 30 Dec 2026 21:07:58 +0000",
-      "summary": "\"Dozens of people spontaneously combust each year; it's just not widely reported.\"",
-      "url": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/"
     },
     {
       "category": "Science",
@@ -201,22 +193,6 @@
       "date": "Wed, 30 Dec 2026 08:40:21 EST",
       "summary": "Strawberry leaves contain more antioxidant polyphenols than the fruit itself and may help protect brain cells against damage linked to Parkinson’s disease. Researchers found that strawberry leaf extract improved movement and reduced nerve cell damage in mice with Parkinson’s-like symptoms.",
       "url": "https://www.sciencedaily.com/releases/2026/12/261230080901.htm"
-    },
-    {
-      "category": "Biblical Studies",
-      "title": "A New Survey of Ancient Jerusalem",
-      "source": "Biblical Archaeology Society",
-      "date": "Wed, 30 Dec 2026 11:45:17 +0000",
-      "summary": "A Historical Archaeology of Jerusalem Bronze and Iron Ages By Yuval Gadot (Atlanta: SBL Press, 2026), 404 pp., 100 color illustrations and maps; $82.00 (hardback), […]\nThe post A New Survey of Ancient Jerusalem appeared first on Biblical Archaeology Society.",
-      "url": "https://www.biblicalarchaeology.org/reviews/a-new-survey-of-ancient-jerusalem/"
-    },
-    {
-      "category": "Theology",
-      "title": "Empowering Creative Ideas with Strong Finances (with Tim Naddy)",
-      "source": "The Gospel Coalition",
-      "date": "Wed, 30 Dec 2026 05:04:41 +0000",
-      "summary": "Tim Naddy helped turn the Savannah Bananas into a six-team league. The CPA and SCAD professor explains why “fans first” is really the Golden Rule applied to baseball, why execution matters more than ideas, and what churches can learn.",
-      "url": "https://www.thegospelcoalition.org/podcasts/your-corner-of-the-world/empowering-creative-ideas-with-strong-finances-w-tim-naddy/"
     },
     {
       "category": "Theology",
